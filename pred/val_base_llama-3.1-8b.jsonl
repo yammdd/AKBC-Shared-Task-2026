@@ -98,7 +98,7 @@
 {"SubjectEntity": "Grande Terre", "Relation": "hasArea", "ObjectEntities": ["1050"]}
 {"SubjectEntity": "Nusa Penida", "Relation": "hasArea", "ObjectEntities": ["42.46"]}
 {"SubjectEntity": "Belgium", "Relation": "hasArea", "ObjectEntities": ["30528"]}
-{"SubjectEntity": "Q10276978 in Pernambuco", "Relation": "hasCapacity", "ObjectEntities": ["10276978"]}
+{"SubjectEntity": "Q10276978 in Pernambuco", "Relation": "hasCapacity", "ObjectEntities": ["27697"]}
 {"SubjectEntity": "University Stadium in Georgia", "Relation": "hasCapacity", "ObjectEntities": ["92746"]}
 {"SubjectEntity": "Bakhshi Stadium in Srinagar", "Relation": "hasCapacity", "ObjectEntities": ["10000"]}
 {"SubjectEntity": "Melaleuca Field in Idaho", "Relation": "hasCapacity", "ObjectEntities": ["8300"]}
@@ -108,9 +108,9 @@
 {"SubjectEntity": "Jinshan Sports Centre in Shanghai", "Relation": "hasCapacity", "ObjectEntities": ["12000"]}
 {"SubjectEntity": "Nuevo Estadio Azul in Mexico City", "Relation": "hasCapacity", "ObjectEntities": ["33042"]}
 {"SubjectEntity": "Spartan Stadium in Michigan", "Relation": "hasCapacity", "ObjectEntities": ["107519"]}
-{"SubjectEntity": "Q5848493 in Quito", "Relation": "hasCapacity", "ObjectEntities": ["5848493"]}
+{"SubjectEntity": "Q5848493 in Quito", "Relation": "hasCapacity", "ObjectEntities": ["84849"]}
 {"SubjectEntity": "Zhuzhou Stadium in Zhuzhou", "Relation": "hasCapacity", "ObjectEntities": ["58500"]}
-{"SubjectEntity": "Q122017547 in Hamburg", "Relation": "hasCapacity", "ObjectEntities": ["122017547"]}
+{"SubjectEntity": "Q122017547 in Hamburg", "Relation": "hasCapacity", "ObjectEntities": ["2201754"]}
 {"SubjectEntity": "Q9255216 in Goi\u00e1s", "Relation": "hasCapacity", "ObjectEntities": ["25000"]}
 {"SubjectEntity": "Walt Driggers Field in Texas", "Relation": "hasCapacity", "ObjectEntities": ["1000"]}
 {"SubjectEntity": "Teladan Stadium in Medan", "Relation": "hasCapacity", "ObjectEntities": ["35000"]}
@@ -179,7 +179,7 @@
 {"SubjectEntity": "Blacktown Baseball Stadium in Sydney", "Relation": "hasCapacity", "ObjectEntities": ["5000"]}
 {"SubjectEntity": "Percy Perry Stadium in British Columbia", "Relation": "hasCapacity", "ObjectEntities": ["4500"]}
 {"SubjectEntity": "Changshu Stadium in Changshu", "Relation": "hasCapacity", "ObjectEntities": ["40000"]}
-{"SubjectEntity": "Q5848323 in Paraguay", "Relation": "hasCapacity", "ObjectEntities": ["5848323"]}
+{"SubjectEntity": "Q5848323 in Paraguay", "Relation": "hasCapacity", "ObjectEntities": ["84832"]}
 {"SubjectEntity": "Sabuj Sathi Krirangan in Howrah", "Relation": "hasCapacity", "ObjectEntities": ["10000"]}
 {"SubjectEntity": "Netball SA Stadium in South Australia", "Relation": "hasCapacity", "ObjectEntities": ["53583"]}
 {"SubjectEntity": "Wuyuan River Stadium in Haikou", "Relation": "hasCapacity", "ObjectEntities": ["58000"]}
@@ -189,11 +189,11 @@
 {"SubjectEntity": "CenturyLink Center in Louisiana", "Relation": "hasCapacity", "ObjectEntities": ["17273"]}
 {"SubjectEntity": "St Andrew's in Birmingham", "Relation": "hasCapacity", "ObjectEntities": ["12765"]}
 {"SubjectEntity": "Stade des Jeunes in Kananga", "Relation": "hasCapacity", "ObjectEntities": ["20000"]}
-{"SubjectEntity": "Q5848217 in Lima", "Relation": "hasCapacity", "ObjectEntities": ["5848217"]}
+{"SubjectEntity": "Q5848217 in Lima", "Relation": "hasCapacity", "ObjectEntities": ["84821"]}
 {"SubjectEntity": "Yakubu Gowon Stadium in Port Harcourt", "Relation": "hasCapacity", "ObjectEntities": ["40000"]}
-{"SubjectEntity": "Q9255203 in Alagoas", "Relation": "hasCapacity", "ObjectEntities": ["9255203"]}
-{"SubjectEntity": "Q9255421 in Alagoas", "Relation": "hasCapacity", "ObjectEntities": ["9255421"]}
-{"SubjectEntity": "Q921743 in Alagoas", "Relation": "hasCapacity", "ObjectEntities": ["921743"]}
+{"SubjectEntity": "Q9255203 in Alagoas", "Relation": "hasCapacity", "ObjectEntities": ["25520"]}
+{"SubjectEntity": "Q9255421 in Alagoas", "Relation": "hasCapacity", "ObjectEntities": ["25542"]}
+{"SubjectEntity": "Q921743 in Alagoas", "Relation": "hasCapacity", "ObjectEntities": ["2174"]}
 {"SubjectEntity": "Zayyarthiri Stadium in Naypyidaw", "Relation": "hasCapacity", "ObjectEntities": ["32000"]}
 {"SubjectEntity": "Bailey Memorial Stadium in South Carolina", "Relation": "hasCapacity", "ObjectEntities": ["6500"]}
 {"SubjectEntity": "Taichung Baseball Field in Taichung", "Relation": "hasCapacity", "ObjectEntities": ["40000"]}
