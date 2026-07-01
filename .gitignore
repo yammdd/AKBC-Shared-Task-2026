@@ -1,0 +1,97 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+*.egg-info/
+*.egg
+MANIFEST
+
+# PyInstaller
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+.coverage
+.coverage.*
+.cache/
+htmlcov/
+.pytest_cache/
+.hypothesis/
+.tox/
+.nox/
+.ruff_cache/
+
+# Type checking / linting
+.mypy_cache/
+.pyre/
+.pylint.d/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Jupyter notebooks
+.ipynb_checkpoints/
+
+# IDE / editor settings
+.vscode/
+.idea/
+*.code-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Logs and runtime dumps
+*.log
+*.out
+*.err
+*.pid
+*.pid.lock
+*.stackdump
+
+# Local environment / secrets
+.env
+.env.*
+*.local
+
+# ML / model artifacts
+checkpoints/
+models/
+outputs/
+runs/
+wandb/
+lightning_logs/
+mlruns/
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.safetensors
+
+# Miscellaneous caches
+.scannerwork/
