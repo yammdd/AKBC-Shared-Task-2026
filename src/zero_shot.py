@@ -15,7 +15,6 @@ from postprocess import (
     clean_parentheses,
 )
 
-
 def parse_zero_shot(relation, raw):
     raw = raw.strip()
     if relation in ("hasArea", "hasCapacity"):

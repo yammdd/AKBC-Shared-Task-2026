@@ -15,17 +15,19 @@ AWARD_MAIN = """You are a historian of awards and prizes.
 Task: Write a comprehensive historical overview of the award "{subject}".
 
 Instructions:
-- Discuss the history of the award and list as many notable recipients/winners as you can recall from its founding to the present.
-- Write naturally. You can use paragraphs or bullet points, but focus on recalling as many exact names as possible.
+- Discuss the history of the award and list as many notable recipients/winners (people, groups, organizations, projects) as you can recall from its founding to the present.
+- If a creative work (book, album, film, song, etc.) won the award, recall the author, artist, director, or creator of that work instead of its title.
+- Focus on recalling as many exact names as possible to make a verified-complete list of winners.
+- Write naturally. You can use paragraphs or bullet points.
 
 Write your text below:"""
 
 AWARD_DECADE_PROMPTS = [
-    """Write a historical account of the early recipients of "{subject}" from its founding through the 1970s. Mention as many specific winners from this era as you can.""",
-    """Write a historical account of the recipients of "{subject}" during the 1980s and 1990s. Mention as many specific winners from this era as you can.""",
-    """Write a historical account of the recipients of "{subject}" during the 2000s and 2010s. Mention as many specific winners from this era as you can.""",
-    """Write an account of the most recent recipients of "{subject}" from 2020 to the present day. Mention as many specific winners as you can.""",
-    """Write a paragraph highlighting some of the lesser-known, non-Western, or organizational recipients of "{subject}" that are often overlooked.""",
+    """Write a historical account of the early recipients of "{subject}" from its founding through the 1970s. Mention as many specific winners/creators from this era as you can. If a work won, mention its author/artist.""",
+    """Write a historical account of the recipients of "{subject}" during the 1980s and 1990s. Mention as many specific winners/creators from this era as you can. If a work won, mention its author/artist.""",
+    """Write a historical account of the recipients of "{subject}" during the 2000s and 2010s. Mention as many specific winners/creators from this era as you can. If a work won, mention its author/artist.""",
+    """Write an account of the most recent recipients of "{subject}" from 2020 to the present day. Mention as many specific winners/creators as you can. If a work won, mention its author/artist.""",
+    """Write a paragraph highlighting some of the lesser-known, non-Western, or organizational recipients of "{subject}" that are often overlooked. Mention specific people, groups, or creators.""",
 ]
 
 PROMPT_BORDERS = """You are a geography encyclopedia.
@@ -54,7 +56,7 @@ Task: List ALL stock exchanges where "{subject}" is currently listed and traded.
 
 Instructions:
 - Use the FULL name of each stock exchange (e.g. "New York Stock Exchange", "Tokyo Stock Exchange", "Nasdaq").
-- If the company is private, defunct, subsidiary, or not publicly traded -> answer NONE.
+- If the company is private, defunct, or not publicly traded -> answer NONE.
 - Include both primary and secondary listings.
 - Common exchanges: New York Stock Exchange, Nasdaq, London Stock Exchange, Tokyo Stock Exchange, Hong Kong Stock Exchange, Toronto Stock Exchange, Frankfurt Stock Exchange, Bombay Stock Exchange, Shanghai Stock Exchange, etc.
 
@@ -95,19 +97,15 @@ When asked for the area of a place in square kilometres, reason step by step:
 
 STEP 1 - IDENTIFY the entity precisely (country? island? city? lake?).
 STEP 2 - RECALL the approximate area you know.
-STEP 3 - CONFIDENCE CHECK: Is this a well-known figure you are confident about?
-   - If YES -> proceed to output.
-   - If NO  -> output FINAL_ANSWER: []  (never hallucinate a number).
-STEP 4 - UNIT CHECK: Make sure your number is in km2 (not mi2, not hectares).
-STEP 5 - OUTPUT a single integer or decimal, no units, no commas.
+STEP 3 - UNIT CHECK: Make sure your number is in km2 (not mi2, not hectares).
+STEP 4 - OUTPUT a single integer or decimal, no units, no commas.
 
 Example reasoning:
 Q: What is the area of Morocco in square kilometers?
 Step 1: Morocco is a sovereign country located in the Maghreb region of North Africa.
 Step 2: I recall Morocco has a land area of approximately 446,550 km2 (excluding disputed territories).
-Step 3: This figure is standard for the internationally recognized borders of Morocco - confident.
-Step 4: 446550 is already in km2.
-Step 5: Output 446550.
+Step 3: 446550 is already in km2.
+Step 4: Output 446550.
 FINAL_ANSWER: [\"446550\"]
 
 {_SHARED_FOOTER}""",
@@ -115,21 +113,19 @@ FINAL_ANSWER: [\"446550\"]
     "hasCapacity": f"""You are a sports-venue and events expert.
 When asked for the capacity of a venue, reason step by step:
 
-STEP 1 - IDENTIFY the venue type (stadium, arena, concert hall, …) and location.
+STEP 1 - IDENTIFY the venue type (stadium, arena, concert hall, etc.) and location.
 STEP 2 - DISAMBIGUATION CHECK: Check if the venue is a minor/local stadium that might be confused with a larger, more famous stadium of a similar name or in the same city.
    - Example: Jack Spinks Stadium in Mississippi (capacity 22,500). Do not confuse it with Davis Wade Stadium in Mississippi (capacity 61,337).
    - Ensure you do not use the capacity of the famous stadium.
 STEP 3 - RECALL the capacity figure.
-STEP 4 - CONFIDENCE CHECK: Are you 100% sure about the capacity of this specific minor venue? If you are guessing or unsure, or if it is an obscure venue, you MUST output FINAL_ANSWER: [].
-STEP 5 - OUTPUT a single integer, no units, no commas.
+STEP 4 - OUTPUT a single integer, no units, no commas.
 
 Example reasoning:
 Q: What is the capacity of the Shanghai Indoor Stadium in Shanghai?
 Step 1: The Shanghai Indoor Stadium is a major indoor arena located in Shanghai, China.
 Step 2: Disambiguation - Not easily confused with the much larger Shanghai Stadium (capacity 72,000) which is a separate outdoor arena.
 Step 3: I recall its seating capacity for sporting events and concerts is approximately 10,000.
-Step 4: This figure is consistent with the arena's standard configuration - confident.
-Step 5: Output 10000.
+Step 4: Output 10000.
 FINAL_ANSWER: [\"10000\"]
 
 {_SHARED_FOOTER}""",
@@ -144,9 +140,8 @@ STEP 3 - RECALL how and approximately when they died (if known).
 STEP 4 - RECALL the specific city of death.
 STEP 5 - CONFIDENCE CHECK:
    - If confident in the city -> output it.
-   - If the person is still alive -> FINAL_ANSWER: []
-   - If you do not know the city of death -> FINAL_ANSWER: []
-   - NEVER guess or confuse birth city with death city.
+   - If the person is still alive or if you do not know the city of death -> FINAL_ANSWER: []
+   - Do not guess or confuse birth city with death city.
 STEP 6 - OUTPUT the city name only (most common English name).
 
 Example reasoning:
@@ -167,6 +162,7 @@ Step 3-4: I do not have reliable information on his death location.
 Step 5: Unknown -> output empty.
 FINAL_ANSWER: []
 
+
 {_SHARED_FOOTER}""",
 }
 
@@ -177,9 +173,9 @@ USER_TEMPLATES = {
 }
 
 COT_MAX_TOKENS = {
-    "hasArea": 256,
-    "hasCapacity": 256,
-    "personHasCityOfDeath": 512,
+    "hasArea": 512,
+    "hasCapacity": 512,
+    "personHasCityOfDeath": 768,
 }
 
 EXTRACTOR_SYSTEM = (
@@ -187,7 +183,6 @@ EXTRACTOR_SYSTEM = (
     "You read evidence text and extract the requested information. "
     "You MUST output ONLY a valid JSON array of strings. "
     "No explanations, no markdown, no extra text - just the JSON array. "
-    "If the information is not available or you are uncertain, return []."
 )
 
 EXTRACTOR_PROMPTS = {
@@ -197,9 +192,9 @@ EXTRACTOR_PROMPTS = {
 Rules:
 - ONLY land borders. No maritime/sea borders.
 - Return a JSON array of country names, e.g. ["France", "Germany", "Belgium"].
-- Use the most common English name for each country (e.g. "China" not "People's Republic of China", "Russia" not "Russian Federation").
+- Use the most common English name for each country (e.g. "China", "Russia").
 - If the subject is an island nation with NO land borders, return [].
-- Be exhaustive - list every single bordering country. Missing one is a significant error.
+- Be exhaustive - list every single bordering country.
 - Do NOT include the subject country itself.
 
 Evidence:
@@ -213,7 +208,7 @@ JSON array:""", 256),
 Rules:
 - Return a JSON array of stock exchange FULL names, e.g. ["New York Stock Exchange", "Nasdaq"].
 - Use the FULL official name, not abbreviations (e.g. "New York Stock Exchange" not "NYSE", "London Stock Exchange" not "LSE"). Exception: "Nasdaq" is acceptable as-is.
-- If the company is private, not publicly traded, delisted, or defunct, return [].
+- If the company is private, delisted, or defunct, return [].
 - Include all exchanges where the company has active listings.
 
 Evidence:
@@ -225,17 +220,18 @@ JSON array:""", 128),
 """Read the evidence about "{subject}" and list ALL recipients/winners mentioned.
 
 Rules:
-- Return a JSON array of recipient names (people, organizations, titles, or works), e.g. ["Albert Einstein", "Marie Curie"] or ["Supernatural", "The Black Keys"].
+- Return a JSON array of recipient names (people, groups, organizations, or projects), e.g. ["Albert Einstein", "Marie Curie"] or ["The Black Keys"].
+- Do NOT extract the title of winning works (like books, albums, movies, or songs). Instead, extract the author, artist, director, or creator of that work. (For example, if the text says 'The book [Book Name] by [Author Name] won', you must output '[Author Name]' and NOT '[Book Name]').
+- Be extremely exhaustive. The gold standard is a verified-complete list of all winners. If a person, group, organization, or project won the award or created a winning work, they MUST be included in the output. Do not omit any valid winner mentioned.
 - Use the most commonly known English name for each recipient.
 - Include ALL recipients mentioned in the evidence. Do NOT skip any.
 - Remove year information - just the names.
-- Do NOT include people who are only nominees or who did not win.
-- If no recipients are mentioned, return [].
+- Return as many recipients as possible.
 
 Evidence:
 {evidence}
 
-JSON array:""", 2048),
+JSON array:""", 4096),
 
     "hasArea": (
 """Read the reasoning evidence about the surface area of "{subject}" and extract the single final area value in square kilometers.
@@ -243,7 +239,6 @@ JSON array:""", 2048),
 Rules:
 - Return a JSON array containing ONLY the final numeric value as a string, e.g. ["446550"] or ["74.36"].
 - Do not include units (like km2, sq mi), commas, or any other characters in the string.
-- If the reasoning concludes that the area is unknown or says NONE, return [].
 
 Evidence:
 {evidence}
@@ -256,7 +251,6 @@ JSON array:""", 64),
 Rules:
 - Return a JSON array containing ONLY the final integer value as a string, e.g. ["10000"] or ["75005"].
 - Do not include commas, words, or any other characters in the string.
-- If the reasoning concludes that the capacity is unknown or says NONE, return [].
 
 Evidence:
 {evidence}
@@ -278,7 +272,7 @@ JSON array:""", 64),
 }
 
 MAX_EVIDENCE_CHARS = {"awardWonBy": 17000}
-DEFAULT_MAX_EVIDENCE_CHARS = 5000
+DEFAULT_MAX_EVIDENCE_CHARS = 6000
 
 ZERO_SHOT_SYSTEM = (
     "You are a precise factual assistant. "
@@ -304,9 +298,9 @@ ZERO_SHOT_PROMPTS = {
         'Reply with ONLY the city name, e.g. ["Moscow"], or an empty string "" if unknown or still alive.'
     ),
     "awardWonBy": (
-        "Who has won the {subject}? "
+        "Who has won the exact award {subject}?"
         'Reply with a JSON array of winner names, e.g. ["Ronaldinho","Alfredo Di Stefano"]. '
-        "Include ALL known winners. If unknown reply with []."
+        "Include ALL known winners."
     ),
     "companyTradesAtStockExchange": (
         "On which stock exchange(s) does {subject} currently trade? "

@@ -13,12 +13,12 @@ from postprocess import has_answer_marker
 def _gen_award(lm, subject, top_p):
     evidence = lm.generate(
         prompts.AWARD_MAIN.format(subject=subject),
-        max_new_tokens=2048, temperature=0.8, top_p=top_p,
+        max_new_tokens=4096, temperature=0.8, top_p=top_p,
     )
     for dp in prompts.AWARD_DECADE_PROMPTS:
         more = lm.generate(
             dp.format(subject=subject),
-            max_new_tokens=1024, temperature=0.8, top_p=top_p,
+            max_new_tokens=2048, temperature=0.8, top_p=top_p,
         )
         if more.strip() and len(more.strip()) > 10:
             evidence = evidence + "\n\n" + more

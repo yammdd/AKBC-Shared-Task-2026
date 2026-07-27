@@ -11,7 +11,7 @@ class LanguageModel:
         self.model = AutoModelForCausalLM.from_pretrained(
             model_name,
             device_map=device_map,
-            torch_dtype=dtype,
+            dtype=dtype,
             low_cpu_mem_usage=True,
             trust_remote_code=True,
         )
@@ -61,7 +61,6 @@ class LanguageModel:
         if max_input_tokens is not None:
             tok_kwargs.update(truncation=True, max_length=max_input_tokens)
         inputs = self.tokenizer(formatted, **tok_kwargs).to(self.model.device)
-
         gen_kwargs = dict(
             **inputs,
             max_new_tokens=max_new_tokens,
