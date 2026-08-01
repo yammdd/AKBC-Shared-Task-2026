@@ -1,172 +1,174 @@
-# The Weight of Evidence: Two-Stage Knowledge Base Construction from Language Models
+# From Weights to Knowledge Bases: Eliciting Parametric Knowledge from Language Models via Structured Reasoning
 
-System and code for our submission to the **[AKBC / LM-KBC Shared Task 2026](https://lm-kbc.github.io/challenge2026/)** (co-located with EMNLP 2026). The task is to build knowledge-base entries from language models in a **closed-book** setting: given a `(subject, relation)` pair, predict the *complete* set of correct object entities - which may be **empty, single, or many-valued** - using only the model's parametric knowledge (no web search, no retrieval, no fine-tuning), under a **≤ 32B** parameter budget.
+Official repository for our submission to the **[AKBC / LM-KBC Shared Task 2026](https://lm-kbc.github.io/challenge2026/)** (co-located with EMNLP 2026).
 
----
-
-## 1. Approach at a glance
-
-Our system separates *recalling knowledge* from *formatting the output* with a **two-stage, relation-routed** pipeline:
-
-![pipeline](assets/pipeline.png)
-
-- **Stage 1 - Evidence generation.** The model answers in free form: it lists countries / exchanges, or reasons step-by-step (chain-of-thought) about a number or a city.
-- **Stage 2 - Extraction.** A model reads the evidence and emits a strict JSON array of objects.
-- **Relation routing.** Each relation is assigned to the model + prompt style that suits its cardinality:
-
-| Group | Model | Relations |
-|---|---|---|
-| Many-valued (free-text listing) | Gemma-2-9B-it | `awardWonBy`, `countryLandBordersCountry`, `companyTradesAtStockExchange` |
-| Single-valued (CoT + confidence gate) | Llama-3.1-8B-Instruct | `hasArea`, `hasCapacity`, `personHasCityOfDeath` |
-
-Total inference footprint: **9B + 8B = 17B ≤ 32B**. All relations decode greedily (temperature 0) except `awardWonBy`, which uses sampling (temperature 0.8) with multiple decade-scoped prompts to boost recall.
-
-A **confidence gate** in the CoT prompts lets the model output `FINAL_ANSWER: []` when unsure - so that an empty prediction becomes a valid, correct answer when the ground truth is genuinely empty (a person still alive, an island with no land border, etc.).
+This task evaluates **closed-book knowledge base construction (KBC)**: given a `(subject, relation)` pair, the system must predict the *complete* set of object entities—which may be **empty ($\emptyset$), single (1), or many-valued ($N$)**—using strictly the model's parametric knowledge (**no RAG, no web search, no external data, no model fine-tuning**) under a **$\le 32$ B parameter budget**.
 
 ---
 
-## 2. Repository layout
+## 1. System Architecture at a Glance
+
+Our system, **From Weights to Knowledge Bases**, operates a unified **Two-Stage Pipeline** powered by a single instruction-tuned model (**Mistral Small 24B Instruct**), executed at high throughput on **Kaggle Google Cloud TPU v5e-8** via a lightweight **vLLM API Server**.
+
+![pipeline](assets/new-pipeline.png)
+
+### Key Methodological Components:
+1. **Stage 1 - Relation-Aware Evidence Generation**:
+   - **Chronological Multi-Pass Retrieval (`awardWonBy`)**: 1 main pass + 5 decade-scoped queries ($T=0.7$) to maximize recall for large recipient lists.
+   - **360-Degree Geographic Sweep (`countryLandBordersCountry`)**: Geographical persona inspecting North, South, East, and West to catch exclaves and small neighboring states.
+   - **Step-by-Step CoT + Confidence (Abstention) Gate (`hasArea`, `hasCapacity`, `personHasCityOfDeath`, `companyTradesAtStockExchange`)**: Structured reasoning steps ending with an explicit `FINAL_ANSWER: [...]` or `FINAL_ANSWER: []` (when entities are living, unlisted, or without land borders).
+
+2. **Stage 2 - Direct-Parsing & LLM Extraction**:
+   - **83.7% Direct-Parsing Ratio**: 400 out of 478 validation records are parsed directly from the `FINAL_ANSWER: [...]` lines using regex algorithms, **eliminating over 80% of Stage 2 LLM extraction compute**.
+   - **Fallback LLM Extractor**: Only unparsed or complex evidence (e.g. `awardWonBy` multi-pass evidence) is passed to Stage 2 LLM extraction.
+
+3. **100% Clean Postprocessing (Zero Data Leakage)**:
+   - Rule-based normalization: honorific prefix removal (*Dr.*, *Prof.*, *Sir*), bracketed annotation stripping, float/int regex extraction, and case-insensitive deduplication. No hardcoded city or exchange alias dictionaries.
+
+---
+
+## 2. Repository Structure
 
 ```
-akbc-shared-task-2026/
+AKBC-SHARED-TASK-2026/
 ├── assets/
-├── data/                     # train / val / test JSONL (organizer-provided)
-├── src/
-│   ├── prompts.py            # all prompt templates + per-relation config
-│   ├── language_model.py     # HF model wrapper
-│   ├── data_io.py            # JSONL read/write
-│   ├── postprocess.py        # JSON/number parsing, dedup, FINAL_ANSWER parsing
-│   ├── generate_evidence.py  # Stage 1 CLI
-│   ├── extract.py            # Stage 2 CLI
-│   └── zero_shot.py          # single-prompt baseline (for ablations)
-├── evaluate.py               # official scorer (macro/micro P, R, F1)
+├── data/                             # train / val / test JSONL files
+├── models-results                    # Model outputs
+├── src/                              # Pipeline Source
+│   ├── data_io.py                    # Loading dataset
+│   ├── prompts.py                    # Relation-aware prompt templates & decade configs
+│   ├── postprocess.py                # Regex extraction, clean_values, parse_final_answer
+│   ├── generate_evidence.py          # Stage 1 CLI (Generative)
+│   ├── extract.py                    # Stage 2 CLI (Direct-Parsing + LLM Extractor)
+│   ├── language_model.py             # Loading model
+│   ├── zero_shot.py                  # Single-prompt baseline evaluation CLI
+│   └── vllm-model-serve.ipynb        # Model serving on vLLM TPU
+├── evaluate.py                       # Official scorer (macro/micro P, R, F1)
+├── .gitignore
 ├── requirements.txt
 └── README.md
 ```
 
 ---
 
-## 3. Installation
+## 3. Installation & Setup
 
+### Environment Setup
 ```bash
 pip install -r requirements.txt
 ```
 
-You also need the two open-weight checkpoints (any local path or HF id works):
-
-- `google/gemma-2-9b-it`
-- `meta-llama/Llama-3.1-8B-Instruct`
-
-> **Hardware.** Everything runs on **2× NVIDIA T4 (16 GB each)** (Kaggle GPU for free!). Models are sharded automatically via `device_map="auto"` and loaded in `float16`.
+### High-Throughput Inference Setup (TPU v5e-8 / vLLM)
+Launch a **vLLM API Server** on TPU using `src/vllm-model-serve.ipynb`:
+```bash
+# You will need the Cloudflare URL
+https://xxxxxx.trycloudflare.com
+```
 
 ---
 
-## 4. Reproducing our results
+## 4. Reproducing Results
 
-Run the commands **from inside `src/`** (the modules import each other by relative path). Below, `$GEMMA` and `$LLAMA` are your checkpoint paths.
+Run all commands from within the `src/` directory:
 
-### Step 1 - Generate evidence
+```bash
+cd src
+```
 
-Free-text relations with Gemma:
+### Step 0 - Zero-Shot Baseline
+
+Run the zero-shot baseline on the validation set:
+
+```bash
+python zero_shot.py \
+   -u https://xxxxxx.trycloudflare.com \
+   -i ../data/val.jsonl \
+   -o zero_shot.jsonl \
+   -b 32
+```
+
+### Step 1 - Stage 1: Generate Evidence & CoT Reasoning
+
+Run evidence generation across all 6 relations via batched TPU inference (`-b 32`):
 
 ```bash
 python generate_evidence.py \
-  --model $GEMMA \
-  --input ../data/val.jsonl \
-  --relations generative \
-  --output ev_gen.jsonl
+  -u https://xxxxxx.trycloudflare.com \
+  -i ../data/val.jsonl \
+  -o evidence_val.jsonl \
+  -b 32
 ```
 
-Chain-of-thought relations with Llama:
+### Step 2 - Stage 2: Direct-Parsing & LLM Extraction
 
-```bash
-python generate_evidence.py \
-  --model $LLAMA \
-  --input ../data/val.jsonl \
-  --relations cot \
-  --output ev_cot.jsonl
-```
-
-`--relations` accepts `generative`, `cot`, `all`, or a comma-separated list
-(e.g. `hasArea,hasCapacity`).
-
-### Step 2 - Extract predictions
+Extract predictions from generated evidence (automatically applying Direct-Parsing for $\approx 84\%$ of records):
 
 ```bash
 python extract.py \
-  --model $GEMMA \
-  --input ../data/val.jsonl \
-  --evidence ev_gen.jsonl ev_cot.jsonl \
-  --output predictions.jsonl
+  -u https://xxxxxx.trycloudflare.com \
+  -i ../data/val.jsonl \
+  -e evidence_val.jsonl \
+  -o predictions_val.jsonl \
+  -b 32
 ```
 
-`--evidence` takes **multiple files**; they are merged by `(subject, relation)`.
+### Step 3 — Official Evaluation
 
-### Step 3 - Evaluate
+Evaluate predictions using the official evaluation script:
 
 ```bash
-python evaluate.py -g data/val.jsonl -p predictions.jsonl
+python ../evaluate.py -g ../data/val.jsonl -p predictions_val.jsonl
 ```
-
-That reproduces the routed system (macro-F1 **0.574** on validation).
 
 ---
 
-## 5. Ablations & baseline
+## 5. Experimental Results & Scorecard
 
-**Zero-shot baseline** (one direct prompt per relation, no evidence/CoT — used for the ablation table in the paper):
+### Main Two-Stage Pipeline Comparison (Validation Set)
 
-```bash
-python zero_shot.py --model $GEMMA --input ../data/val.jsonl --output zs_gemma.jsonl
-python zero_shot.py --model $LLAMA --input ../data/val.jsonl --output zs_llama.jsonl
-```
+| Relation | Baseline (Qwen3.5-9B) | Llama-3.1-8B | Gemma-2-9B-it | **Mistral-24B (Ours)** |
+|---|:---:|:---:|:---:|:---:|
+| `awardWonBy` | 0.101 | 0.203 | 0.122 | **0.237** |
+| `companyTradesAtStockExchange` | 0.354 | 0.545 | 0.643 | **0.742** |
+| `countryLandBordersCountry` | 0.665 | 0.871 | **0.971** | 0.960 |
+| `hasArea` | 0.290 | 0.500 | 0.450 | **0.790** |
+| `hasCapacity` | 0.180 | 0.220 | 0.170 | **0.310** |
+| `personHasCityOfDeath` | 0.210 | 0.470 | 0.490 | **0.510** |
+| **Overall Macro-F1** | **0.313** | **0.491** | **0.507** | **0.634** |
 
-**Single-model full pipeline** (run both stages with one model over *all* relations, to justify routing):
+### Zero-Shot vs. Two-Stage Pipeline Comparison
 
-```bash
-python generate_evidence.py --model $GEMMA --input ../data/val.jsonl --relations all --output ev_gemma_all.jsonl
-python extract.py --model $GEMMA --input ../data/val.jsonl --evidence ev_gemma_all.jsonl --output pred_gemma_all.jsonl
-```
+| Model | Zero-Shot Macro-F1 | **Two-Stage Pipeline Macro-F1** | Gain ($\Delta$) |
+|---|:---:|:---:|:---:|
+| Llama-3.1-8B-Instruct | 0.358 | **0.491** | $+0.133$ |
+| Gemma-2-9B-it | 0.416 | **0.507** | $+0.091$ |
+| **Mistral Small 24B Instruct** | 0.419 | **0.634** | **$+0.215$** |
 
-Validation macro-F1 per configuration (from the paper):
-
-| Configuration | award | company | borders | area | capacity | death | **All** |
-|---|---|---|---|---|---|---|---|
-| Baseline (Qwen-3.5-9B) | 0.087 | 0.366 | 0.662 | 0.290 | 0.180 | 0.180 | 0.308 |
-| Gemma-2-9B zero-shot | 0.016 | 0.656 | 0.943 | 0.230 | 0.150 | 0.290 | 0.412 |
-| Llama-3.1-8B zero-shot | 0.026 | 0.550 | 0.668 | 0.280 | 0.080 | 0.300 | 0.349 |
-| Gemma-2-9B full pipeline | 0.133 | 0.723 | 0.981 | 0.470 | 0.160 | 0.310 | 0.490 |
-| Llama-3.1-8B full pipeline | 0.132 | 0.524 | 0.818 | 0.560 | 0.240 | 0.540 | 0.509 |
-| **Gemma + Llama (routing)** | **0.134** | **0.723** | **0.981** | **0.560** | **0.240** | **0.540** | **0.574** |
+> **Key Insight**: Structured reasoning acts as a catalyst across all models, but larger parametric capacity (**Mistral 24B**) is essential for storing long-tail factual knowledge (e.g. obscure islands, regional stadiums, historical award recipients).
 
 ---
 
-## 6. Prediction file format
+## 6. Prediction Format
 
-JSONL, one object per line with at least these fields:
+Outputs are saved in JSONL format with standard fields:
 
 ```json
 {"SubjectEntity": "Dominican Republic", "Relation": "countryLandBordersCountry", "ObjectEntities": ["Haiti"]}
 {"SubjectEntity": "Mauritius", "Relation": "countryLandBordersCountry", "ObjectEntities": []}
-{"SubjectEntity": "Jiaxing Stadium in Jiaxing", "Relation": "hasCapacity", "ObjectEntities": ["35000"]}
+{"SubjectEntity": "Wellington Island", "Relation": "hasArea", "ObjectEntities": ["5556"]}
 ```
 
-- `ObjectEntities` is a list of strings; use `[]` for the empty answer set.
-- Numeric relations (`hasArea`, `hasCapacity`) are scored within **5% relative tolerance**; string relations are normalized (lowercased, diacritics/punctuation stripped) and matched against ground-truth labels **and their aliases**.
-
 ---
 
-## 7. Relation definitions (scoring scope)
+## 7. Relation Scope & Definitions
 
-| Relation | Ground-truth scope |
+| Relation | Ground-Truth Scope |
 |---|---|
-| `countryLandBordersCountry` | Countries sharing a **land** border (maritime excluded); island nations → empty |
-| `personHasCityOfDeath` | The **city** of death; living / unknown → empty |
-| `hasCapacity` | **Maximum** spectator capacity (integer people) |
-| `awardWonBy` | Recipients of the exact award; predecessor/successor awards are distinct |
-| `companyTradesAtStockExchange` | Exchanges where the company is listed; unlisted subsidiaries → empty |
-| `hasArea` | **Total** area (land + inland water), in km² |
+| `countryLandBordersCountry` | Countries sharing a **land** border (maritime excluded; island nations $\to \emptyset$) |
+| `personHasCityOfDeath` | Specific **city** of death (living persons or unknown cities $\to \emptyset$) |
+| `hasCapacity` | Maximum spectator capacity of the venue as an integer (Wikidata P1083) |
+| `awardWonBy` | Entities (persons/organizations) that received the specific award |
+| `companyTradesAtStockExchange` | Stock exchange(s) where shares are publicly traded (private companies $\to \emptyset$) |
+| `hasArea` | Total surface area (land + inland water) in $\text{km}^2$ (Wikidata P2046) |
 
 ---
-
-## 8. Citation
