@@ -1,78 +1,91 @@
-import torch
-from transformers import AutoTokenizer, AutoModelForCausalLM
+import requests
+from tqdm import tqdm
 
 
-class LanguageModel:
-    def __init__(self, model_name, dtype=torch.float16, device_map="auto"):
-        print(f"Loading model: {model_name}")
-        self.tokenizer = AutoTokenizer.from_pretrained(
-            model_name, use_fast=True, trust_remote_code=True
-        )
-        self.model = AutoModelForCausalLM.from_pretrained(
-            model_name,
-            device_map=device_map,
-            dtype=dtype,
-            low_cpu_mem_usage=True,
-            trust_remote_code=True,
-        )
-        self.model.eval()
-        self.supports_system = self._detect_system_support()
-        print(f"Model loaded. system-role supported: {self.supports_system}")
+class TpuClient:
+    def __init__(self, api_url, timeout=1200):
+        base_url = api_url.rstrip("/")
+        for suffix in ("/generate_batch", "/generate"):
+            if base_url.endswith(suffix):
+                base_url = base_url[: -len(suffix)]
+                break
+        self.generate_url = f"{base_url}/generate"
+        self.generate_batch_url = f"{base_url}/generate_batch"
+        self.timeout = timeout
+        self.server_model = self._check_health(base_url)
 
-    def _detect_system_support(self):
+    @staticmethod
+    def _check_health(base_url):
         try:
-            self.tokenizer.apply_chat_template(
-                [
-                    {"role": "system", "content": "x"},
-                    {"role": "user", "content": "y"},
-                ],
-                tokenize=False,
-                add_generation_prompt=True,
-            )
-            return True
-        except Exception:
-            return False
+            resp = requests.get(f"{base_url}/health", timeout=20)
+            resp.raise_for_status()
+            info = resp.json()
+            model = info.get("model", "?")
+            print(f"TPU API client -> {base_url} (server model: {model})")
+            return model
+        except Exception as e:
+            print(f"TPU API client -> {base_url}")
+            print(f"  [warn] /health unreachable ({e}) — check the tunnel URL "
+                  f"and that the server cell is running")
+            return None
 
-    def _format(self, user_text, system_text):
-        if system_text is not None and self.supports_system:
-            messages = [
-                {"role": "system", "content": system_text},
-                {"role": "user", "content": user_text},
+    def _payload(self, user_text, system_text, max_new_tokens, temperature,
+                 top_p, stop, use_chat_template, seed):
+        payload = {
+            "question": user_text,
+            "system_prompt": system_text or "",
+            "max_tokens": max_new_tokens,
+            "temperature": temperature,
+            "top_p": top_p,
+            "repetition_penalty": 1.0,
+            "use_chat_template": use_chat_template,
+            "seed": seed,
+        }
+        if stop:
+            payload["stop"] = stop
+        return payload
+
+    def _generate_single(self, payload):
+        try:
+            resp = requests.post(self.generate_url, json=payload, timeout=self.timeout)
+            resp.raise_for_status()
+            return resp.json().get("answer", "").strip()
+        except Exception as e:
+            print(f"  [warn] /generate failed: {e}")
+            return ""
+
+    def generate_batch(self, user_texts, system_text=None, max_new_tokens=512,
+                       temperature=0.0, top_p=0.95, stop=None,
+                       use_chat_template=False, batch_size=16, seed=None,
+                       desc="generate"):
+        if not user_texts:
+            return []
+
+        results = []
+        pbar = tqdm(total=len(user_texts), desc=desc)
+        for i in range(0, len(user_texts), batch_size):
+            chunk = user_texts[i:i + batch_size]
+            payloads = [
+                self._payload(t, system_text, max_new_tokens, temperature,
+                              top_p, stop, use_chat_template, seed)
+                for t in chunk
             ]
-        elif system_text is not None:
-            messages = [{"role": "user", "content": f"{system_text}\n\n{user_text}"}]
-        else:
-            messages = [{"role": "user", "content": user_text}]
-        return self.tokenizer.apply_chat_template(
-            messages, tokenize=False, add_generation_prompt=True
-        )
+            answers = None
+            try:
+                resp = requests.post(self.generate_batch_url,
+                                     json={"requests": payloads},
+                                     timeout=self.timeout)
+                resp.raise_for_status()
+                answers = resp.json().get("answers", [])
+                if len(answers) != len(chunk):
+                    raise ValueError(
+                        f"batch size mismatch: sent {len(chunk)}, got {len(answers)}")
+            except Exception as e:
+                print(f"  [warn] /generate_batch failed ({e}); "
+                      f"falling back to single requests for this chunk")
+                answers = [self._generate_single(p) for p in payloads]
 
-    def generate(
-        self,
-        user_text,
-        system_text=None,
-        max_new_tokens=256,
-        temperature=0.0,
-        top_p=0.95,
-        max_input_tokens=None,
-    ):
-        formatted = self._format(user_text, system_text)
-        tok_kwargs = {"return_tensors": "pt"}
-        if max_input_tokens is not None:
-            tok_kwargs.update(truncation=True, max_length=max_input_tokens)
-        inputs = self.tokenizer(formatted, **tok_kwargs).to(self.model.device)
-        gen_kwargs = dict(
-            **inputs,
-            max_new_tokens=max_new_tokens,
-            pad_token_id=self.tokenizer.eos_token_id,
-        )
-        if temperature > 0:
-            gen_kwargs.update(do_sample=True, temperature=temperature, top_p=top_p)
-        else:
-            gen_kwargs.update(do_sample=False)
-
-        with torch.no_grad():
-            out = self.model.generate(**gen_kwargs)
-        return self.tokenizer.decode(
-            out[0][inputs["input_ids"].shape[1]:], skip_special_tokens=True
-        ).strip()
+            results.extend(a.strip() for a in answers)
+            pbar.update(len(chunk))
+        pbar.close()
+        return results

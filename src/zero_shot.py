@@ -1,11 +1,8 @@
 import argparse
-import gc
-
-import torch
-from tqdm import tqdm
+import sys
 
 import prompts
-from language_model import LanguageModel
+from language_model import TpuClient
 from data_io import read_jsonl, write_jsonl
 from postprocess import (
     find_json_array,
@@ -41,55 +38,70 @@ def parse_zero_shot(relation, raw):
 
 
 def main():
-    ap = argparse.ArgumentParser(description="Zero-shot baseline predictions.")
+    ap = argparse.ArgumentParser(description="Zero-shot baseline predictions for TPU server or HF model.")
     ap.add_argument("-i", "--input", required=True, help="Input JSONL (rows to predict).")
-    ap.add_argument("-m", "--model", required=True, help="HF model path or name.")
+    ap.add_argument("-u", "--url", help="Cloudflare tunnel URL of the TPU server (e.g. https://xxxx.trycloudflare.com).")
+    ap.add_argument("-m", "--model", help="Local HF model path or name (if not using -u TPU server).")
     ap.add_argument("-o", "--output", required=True, help="Output predictions JSONL.")
-    ap.add_argument("-r", "--relations", default="all",
-                    help="'all' or a comma-separated list of relations.")
+    ap.add_argument("-b", "--batch-size", type=int, default=16)
     ap.add_argument("--max-new-tokens", type=int, default=256)
     args = ap.parse_args()
 
+    if not args.url and not args.model:
+        ap.error("You must specify either -u TPU_SERVER_URL or -m HF_MODEL_PATH")
+
     records = read_jsonl(args.input)
-    if args.relations.strip().lower() != "all":
-        wanted = {r.strip() for r in args.relations.split(",") if r.strip()}
-        records = [r for r in records if r.get("Relation", "").strip() in wanted]
+    records = [r for r in records if r.get("Relation", "").strip() in prompts.ALL_RELATIONS]
     print(f"Loaded {len(records)} records from {args.input}")
 
-    lm = LanguageModel(args.model)
+    if args.url:
+        lm = TpuClient(api_url=args.url)
+        print(f"TPU API Client connected -> {args.url}")
+    else:
+        from language_model import LanguageModel
+        lm = LanguageModel(args.model)
+        print(f"Local HuggingFace model loaded -> {args.model}")
 
-    outputs = []
-    for idx, rec in enumerate(tqdm(records, desc="Zero-shot")):
-        subject = rec["SubjectEntity"].strip()
-        relation = rec["Relation"].strip()
-        template = prompts.ZERO_SHOT_PROMPTS.get(relation)
-        if template is None:
-            outputs.append({"SubjectEntity": subject, "Relation": relation, "ObjectEntities": []})
+    by_relation = {}
+    for idx, rec in enumerate(records):
+        rel = rec.get("Relation", "").strip()
+        subj = rec.get("SubjectEntity", "").strip()
+        if rel and subj:
+            by_relation.setdefault(rel, []).append((idx, subj))
+
+    results = {}
+    for rel in sorted(by_relation):
+        items = by_relation[rel]
+        template = prompts.ZERO_SHOT_PROMPTS.get(rel)
+        if not template:
+            for idx, _ in items:
+                results[idx] = []
             continue
 
-        user_text = template.format(subject=subject)
-        raw = lm.generate(
-            user_text, system_text=prompts.ZERO_SHOT_SYSTEM,
-            max_new_tokens=args.max_new_tokens, temperature=0.0,
+        texts = [template.format(subject=subj) for _, subj in items]
+        raws = lm.generate_batch(
+            texts,
+            system_text=prompts.ZERO_SHOT_SYSTEM,
+            max_new_tokens=args.max_new_tokens,
+            temperature=0.0,
+            use_chat_template=True,
+            batch_size=args.batch_size,
+            desc=f"zero-shot {rel}",
         )
-        values = deduplicate(parse_zero_shot(relation, raw))
+        for (idx, _), raw in zip(items, raws):
+            parsed = parse_zero_shot(rel, raw)
+            results[idx] = deduplicate(clean_parentheses(parsed))
+
+    outputs = []
+    for idx, rec in enumerate(records):
         outputs.append({
-            "SubjectEntity": subject,
-            "Relation": relation,
-            "ObjectEntities": values,
+            "SubjectEntity": rec["SubjectEntity"].strip(),
+            "Relation": rec["Relation"].strip(),
+            "ObjectEntities": results.get(idx, []),
         })
-        if (idx + 1) % 50 == 0:
-            torch.cuda.empty_cache()
-
-    del lm
-    gc.collect()
-    torch.cuda.empty_cache()
-
-    for row in outputs:
-        row["ObjectEntities"] = clean_parentheses(row["ObjectEntities"])
 
     write_jsonl(outputs, args.output)
-    print(f"Wrote {len(outputs)} predictions to {args.output}")
+    print(f"Wrote {len(outputs)} zero-shot predictions to {args.output}")
 
 
 if __name__ == "__main__":

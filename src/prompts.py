@@ -1,44 +1,49 @@
-GENERATIVE_RELATIONS = {
+LIST_RELATIONS = {
     "awardWonBy",
     "countryLandBordersCountry",
-    "companyTradesAtStockExchange",
 }
 
 COT_RELATIONS = {
     "hasArea",
     "hasCapacity",
     "personHasCityOfDeath",
+    "companyTradesAtStockExchange",
 }
 
-AWARD_MAIN = """You are a historian of awards and prizes.
+ALL_RELATIONS = LIST_RELATIONS | COT_RELATIONS
 
-Task: Write a comprehensive historical overview of the award "{subject}".
+AWARD_MAIN = """You are an authority on awards, honors, and prizes.
+
+Task: List ALL notable recipients, honorees, and winners of the award "{subject}" from its founding to present day.
 
 Instructions:
-- Discuss the history of the award and list as many notable recipients/winners (people, groups, organizations, projects) as you can recall from its founding to the present.
+- List specific names of individuals, groups, organizations, and institutions that have received "{subject}".
 - If a creative work (book, album, film, song, etc.) won the award, recall the author, artist, director, or creator of that work instead of its title.
-- Focus on recalling as many exact names as possible to make a verified-complete list of winners.
-- Write naturally. You can use paragraphs or bullet points.
-
-Write your text below:"""
+- Be exhaustive across all decades. Recall as many exact verified names as possible.
+- Write a structured list of recipient names below:"""
 
 AWARD_DECADE_PROMPTS = [
-    """Write a historical account of the early recipients of "{subject}" from its founding through the 1970s. Mention as many specific winners/creators from this era as you can. If a work won, mention its author/artist.""",
-    """Write a historical account of the recipients of "{subject}" during the 1980s and 1990s. Mention as many specific winners/creators from this era as you can. If a work won, mention its author/artist.""",
-    """Write a historical account of the recipients of "{subject}" during the 2000s and 2010s. Mention as many specific winners/creators from this era as you can. If a work won, mention its author/artist.""",
-    """Write an account of the most recent recipients of "{subject}" from 2020 to the present day. Mention as many specific winners/creators as you can. If a work won, mention its author/artist.""",
-    """Write a paragraph highlighting some of the lesser-known, non-Western, or organizational recipients of "{subject}" that are often overlooked. Mention specific people, groups, or creators.""",
+    """List early recipients and winners of "{subject}" from its founding through the 1970s. State the names of specific people, groups, or creators.""",
+    """List recipients and winners of "{subject}" during the 1980s and 1990s. State the names of specific people, groups, or creators.""",
+    """List recipients and winners of "{subject}" during the 2000s and 2010s. State the names of specific people, groups, or creators.""",
+    """List recent recipients and winners of "{subject}" from 2020 to present day. State the names of specific people, groups, or creators.""",
+    """List lesser-known, international, or organizational recipients of "{subject}" that are often overlooked. State specific recipient/creator names.""",
 ]
+
+AWARD_MAIN_MAX_TOKENS = 4096
+AWARD_DECADE_MAX_TOKENS = 2048
+AWARD_TEMPERATURE = 0.7
 
 PROMPT_BORDERS = """You are a geography encyclopedia.
 
 Task: List ALL countries that share a LAND border with "{subject}".
 
 Instructions:
-- ONLY land borders. No maritime/sea borders.
-- Island nations typically have NO land borders -> answer NONE.
-- Use the most common English country name.
-- Be exhaustive - think about each direction (N, S, E, W). Missing one country is a significant error.
+- ONLY land borders count. No maritime/sea borders.
+- Think directionally in a full 360-degree sweep (North, East, South, West) to ensure no neighboring country is omitted.
+- Check all small neighboring land borders, exclaves, and enclaves.
+- Island nations surrounded entirely by sea have NO land borders -> answer NONE.
+- Use common English country names.
 - Do NOT include {subject} itself.
 
 Example: Sierra Leone -> Guinea, Liberia
@@ -50,160 +55,212 @@ BORDERS:
 Or if none:
 BORDERS: NONE"""
 
-PROMPT_STOCK = """You are a financial encyclopedia.
-
-Task: List ALL stock exchanges where "{subject}" is currently listed and traded.
-
-Instructions:
-- Use the FULL name of each stock exchange (e.g. "New York Stock Exchange", "Tokyo Stock Exchange", "Nasdaq").
-- If the company is private, defunct, or not publicly traded -> answer NONE.
-- Include both primary and secondary listings.
-- Common exchanges: New York Stock Exchange, Nasdaq, London Stock Exchange, Tokyo Stock Exchange, Hong Kong Stock Exchange, Toronto Stock Exchange, Frankfurt Stock Exchange, Bombay Stock Exchange, Shanghai Stock Exchange, etc.
-
-EXCHANGES:
-- <Exchange Name>
-...
-Or if not traded:
-EXCHANGES: NONE"""
-
 MARKER_PROMPTS = {
     "countryLandBordersCountry": (PROMPT_BORDERS, 768),
-    "companyTradesAtStockExchange": (PROMPT_STOCK, 512),
 }
 
 FALLBACK = {
-    "countryLandBordersCountry": 'List countries sharing a land border with "{subject}". If island nation, say NONE.\nBORDERS:\n- ',
-    "companyTradesAtStockExchange": 'On which stock exchange(s) does "{subject}" trade? Full names. If private, say NONE.\nEXCHANGES:\n- ',
+    "countryLandBordersCountry": 'List countries sharing a land border with "{subject}". Check all directions. If island nation, say NONE.\nBORDERS:\n- ',
 }
 
 ANSWER_MARKERS = {
     "countryLandBordersCountry": r"BORDERS:",
-    "companyTradesAtStockExchange": r"EXCHANGES:",
 }
 
 _SHARED_FOOTER = """
 IMPORTANT OUTPUT RULES:
 - At the very end of your response, write a line that starts with FINAL_ANSWER:
-- For list answers  : FINAL_ANSWER: [\"value1\", \"value2\", ...]
-- For single value  : FINAL_ANSWER: [\"value\"]
+- For list answers  : FINAL_ANSWER: ["value1", "value2", ...]
+- For single value  : FINAL_ANSWER: ["value"]
 - For no answer     : FINAL_ANSWER: []
 - Use English names only. Do NOT include explanations after FINAL_ANSWER.
 """.strip()
 
-COT_SYSTEMS = {
-
+COT_PROMPTS = {
     "hasArea": f"""You are a geography expert who answers precisely.
-When asked for the area of a place in square kilometres, reason step by step:
+When asked for the surface area of a place in square kilometres (km²), reason step by step:
 
-STEP 1 - IDENTIFY the entity precisely (country? island? city? lake?).
-STEP 2 - RECALL the approximate area you know.
-STEP 3 - UNIT CHECK: Make sure your number is in km2 (not mi2, not hectares).
-STEP 4 - OUTPUT a single integer or decimal, no units, no commas.
+STEP 1 - IDENTIFY TARGET ENTITY: Identify the specific entity precisely (e.g. "Wellington Island is an island in Chile").
+   - CRITICAL: Distinguish the target entity (island/lake/city/region) from its parent country. Do NOT output the area of the parent country.
+STEP 2 - RECALL EXACT AREA: Recall the exact total surface area of the specific target entity directly from memory using "I recall...". State the precise official figure without rounding.
+   - CRITICAL DECIMAL RULE: Verify decimal point placement carefully for small areas (e.g. 0.43 vs 4.3). Preserve exact decimal figures.
+STEP 3 - UNIT CHECK: Make sure your number is in km2 (convert if needed from sq mi, hectares, etc.).
+STEP 4 - OUTPUT the precise number (integer or exact decimal, no units, no commas).
 
-Example reasoning:
+Example 1 (Country):
 Q: What is the area of Morocco in square kilometers?
-Step 1: Morocco is a sovereign country located in the Maghreb region of North Africa.
-Step 2: I recall Morocco has a land area of approximately 446,550 km2 (excluding disputed territories).
-Step 3: 446550 is already in km2.
+Step 1: Morocco is a sovereign country located in North Africa.
+Step 2: I recall Morocco has a total surface area of 446550 km2.
+Step 3: 446550 is in km2.
 Step 4: Output 446550.
-FINAL_ANSWER: [\"446550\"]
+FINAL_ANSWER: ["446550"]
 
-{_SHARED_FOOTER}""",
+Example 2 (Island):
+Q: What is the area of Wellington Island in square kilometers?
+Step 1: Wellington Island is an island in Chile.
+Step 2: I recall Wellington Island has a surface area of 5556 km2.
+Step 3: 5556 is in km2.
+Step 4: Output 5556.
+FINAL_ANSWER: ["5556"]
+
+{_SHARED_FOOTER}
+
+Q: What is the area of {{subject}} in square kilometers?
+Reasoning:
+Step 1:""",
 
     "hasCapacity": f"""You are a sports-venue and events expert.
-When asked for the capacity of a venue, reason step by step:
+When asked for the maximum spectator capacity of a venue, reason step by step:
 
-STEP 1 - IDENTIFY the venue type (stadium, arena, concert hall, etc.) and location.
-STEP 2 - DISAMBIGUATION CHECK: Check if the venue is a minor/local stadium that might be confused with a larger, more famous stadium of a similar name or in the same city.
-   - Example: Jack Spinks Stadium in Mississippi (capacity 22,500). Do not confuse it with Davis Wade Stadium in Mississippi (capacity 61,337).
-   - Ensure you do not use the capacity of the famous stadium.
-STEP 3 - RECALL the capacity figure.
-STEP 4 - OUTPUT a single integer, no units, no commas.
+STEP 1 - IDENTIFY VENUE: Identify venue type (stadium, arena, hall, field) and location.
+STEP 2 - DISAMBIGUATION CHECK: Check if the venue is a minor or college venue that shares a name or city with a much larger venue. Keep Step 2 text-only.
+STEP 3 - RECALL EXACT CAPACITY: Recall the exact official permanent seating capacity figure published in official sports databases for this venue.
+   - For minor/college venues, seating capacity is typically in the 1,000 to 35,000 range.
+   - For major national stadiums, it is in the 35,000 to 100,000 range.
+   - Do not inflate permanent seating capacity with concert standing room.
+STEP 4 - OUTPUT a single integer X, no units, no commas.
 
-Example reasoning:
-Q: What is the capacity of the Shanghai Indoor Stadium in Shanghai?
-Step 1: The Shanghai Indoor Stadium is a major indoor arena located in Shanghai, China.
-Step 2: Disambiguation - Not easily confused with the much larger Shanghai Stadium (capacity 72,000) which is a separate outdoor arena.
-Step 3: I recall its seating capacity for sporting events and concerts is approximately 10,000.
-Step 4: Output 10000.
-FINAL_ANSWER: [\"10000\"]
+Example 1 (Small campus stadium):
+Q: What is the capacity of Concordia Stadium in Montreal?
+Step 1: Concordia Stadium is a small university stadium in Montreal, Quebec, Canada.
+Step 2: Disambiguation - Distinct from the larger Olympic Stadium in Montreal.
+Step 3: I recall the maximum spectator capacity of Concordia Stadium is 4000.
+Step 4: Output 4000.
+FINAL_ANSWER: ["4000"]
 
-{_SHARED_FOOTER}""",
+Example 2 (Minor regional venue):
+Q: What is the capacity of Estadio Revolución Ciudad de Guatemala in Guatemala City?
+Step 1: Estadio Revolución Ciudad de Guatemala is a football stadium in Guatemala City.
+Step 2: Disambiguation - Distinct from larger venues in Guatemala City.
+Step 3: I recall the maximum spectator capacity of Estadio Revolución Ciudad de Guatemala is 5000.
+Step 4: Output 5000.
+FINAL_ANSWER: ["5000"]
+
+{_SHARED_FOOTER}
+
+Q: What is the total capacity of {{subject}}?
+Reasoning:
+Step 1:""",
 
     "personHasCityOfDeath": f"""You are a biographical expert.
-When asked in which city a person died, reason step by step:
+When asked whether a person is deceased and where they died, reason step by step:
 
-STEP 1 - IDENTIFY the person (full name, field, era).
-STEP 2 - LIVING CHECK: Verify if the person is still alive. Many queried individuals are still active and alive.
-   - If they are still alive today, you MUST output FINAL_ANSWER: []
-STEP 3 - RECALL how and approximately when they died (if known).
-STEP 4 - RECALL the specific city of death.
-STEP 5 - CONFIDENCE CHECK:
-   - If confident in the city -> output it.
-   - If the person is still alive or if you do not know the city of death -> FINAL_ANSWER: []
-   - Do not guess or confuse birth city with death city.
-STEP 6 - OUTPUT the city name only (most common English name).
+STEP 1 - IDENTIFY BIOGRAPHY & LIFESPAN STATUS:
+   - State full name, profession, nationality, birth/death years, and death status.
+   - If {{subject}} is confirmed deceased, state "Status: Deceased".
+   - If {{subject}} is currently alive today, state "Living status: ALIVE TODAY (present)".
+STEP 2 - NAME DISAMBIGUATION: Distinguish {{subject}} carefully from other historical or modern figures sharing a similar name.
+STEP 3 - RECALL DEATH CITY: If confirmed deceased, recall the specific official city or municipality where the death occurred.
+   - Recall the exact official city or town name where the individual passed away.
+   - State "Passed away in CityName".
+STEP 4 - CITY EXTRACT: Extract the specific CITY or TOWN name (e.g. "Haarlemmermeer", "Strasbourg", "Vienna", "Budapest", "Tokyo", "Cromer").
+STEP 5 - OUTPUT:
+   - If {{subject}} is ALIVE TODAY -> output FINAL_ANSWER: []
+   - If {{subject}} is confirmed deceased AND death city/town is known -> output FINAL_ANSWER: ["CityName"]
+   - If {{subject}} is deceased BUT city of death is completely unrecorded in databases -> output FINAL_ANSWER: []
 
-Example reasoning:
-Q: In which city did Solomon Burke die?
-Step 1: Solomon Burke was an American soul singer and songwriter, often called the "King of Rock 'n' Soul."
-Step 2: Living check - Solomon Burke is deceased.
-Step 3: He passed away on 10 October 2010 shortly after arriving at Amsterdam Schiphol Airport.
-Step 4: Schiphol Airport is located in the municipality of Haarlemmermeer, Netherlands.
-Step 5: Confident - Haarlemmermeer.
-Step 6: Output Haarlemmermeer.
-FINAL_ANSWER: [\"Haarlemmermeer\"]
-
-Example (unknown):
-Q: In which city did Paul Wehrle die?
-Step 1: Paul Wehrle - not a widely documented public figure.
-Step 2: Living check - Deceased.
-Step 3-4: I do not have reliable information on his death location.
-Step 5: Unknown -> output empty.
+Example 1 (LIVING PERSON):
+Q: Is Dave Keon currently alive or deceased? If deceased, what is their city of death?
+Step 1: Dave Keon is a former professional hockey player (born 1940–present). Living status: ALIVE TODAY.
+Step 2: Disambiguation - Dave Keon.
+Step 3: N/A - person is alive.
+Step 4: N/A.
+Step 5: Living person -> output empty.
 FINAL_ANSWER: []
 
+Example 2 (DECEASED WITH KNOWN CITY):
+Q: Is Solomon Burke currently alive or deceased? If deceased, what is their city of death?
+Step 1: Solomon Burke was an American soul singer (1940–2010). Status: Deceased (died October 10, 2010).
+Step 2: Disambiguation - Solomon Burke.
+Step 3: Passed away in Haarlemmermeer.
+Step 4: Haarlemmermeer.
+Step 5: Confident in city - Haarlemmermeer.
+FINAL_ANSWER: ["Haarlemmermeer"]
 
-{_SHARED_FOOTER}""",
-}
+{_SHARED_FOOTER}
 
-USER_TEMPLATES = {
-    "hasArea":                    "What is the area of {subject} in square kilometers?",
-    "hasCapacity":                "What is the total capacity of {subject}?",
-    "personHasCityOfDeath":       "In which city did {subject} die?",
+Q: Is {{subject}} currently alive or deceased? If deceased, what is their city of death?
+Reasoning:
+Step 1:""",
+
+    "companyTradesAtStockExchange": f"""You are a financial encyclopedia.
+When asked to list stock exchanges where a company trades, reason step by step:
+
+STEP 1 - IDENTIFY the company or organization precisely.
+STEP 2 - STRICT PUBLIC LISTING CHECK: Is this entity a publicly traded company listed on a stock exchange?
+   - If it is a private company -> FINAL_ANSWER: []
+   - If it is a trade association, non-profit, NGO, or government body -> FINAL_ANSWER: []
+   - If it was delisted or acquired and no longer publicly traded -> FINAL_ANSWER: []
+   - If you are not sure whether it is publicly traded -> FINAL_ANSWER: []
+
+Example of PRIVATE/NON-TRADED entities:
+   Knipex -> FINAL_ANSWER: [] (private tool manufacturer)
+   McColl's -> FINAL_ANSWER: [] (went into administration, delisted)
+
+STEP 3 - RECALL STOCK EXCHANGES: If confirmed public, recall all active primary and secondary listings using full official names.
+   Use these standard full names: New York Stock Exchange, Nasdaq, London Stock Exchange, Hong Kong Stock Exchange, Toronto Stock Exchange, Frankfurt Stock Exchange, Bombay Stock Exchange, National Stock Exchange of India, Euronext Amsterdam, SIX Swiss Exchange, B3, Korea Exchange, Johannesburg Stock Exchange, Saudi Exchange, Warsaw Stock Exchange, Borsa Italiana, Santiago Stock Exchange, Indonesia Stock Exchange, Prague Stock Exchange, Tel Aviv Stock Exchange, Kuala Lumpur Stock Exchange, OTC Markets Group, Zagreb Stock Exchange.
+STEP 4 - OUTPUT full official exchange names. Do NOT use abbreviations (not NYSE, not LSE).
+
+Example 1 (Public):
+Q: On which stock exchange(s) does Farfetch trade?
+Step 1: Farfetch is an online luxury fashion platform.
+Step 2: Public check - Publicly traded.
+Step 3: Listed on the New York Stock Exchange.
+Step 4: Output.
+FINAL_ANSWER: ["New York Stock Exchange"]
+
+Example 2 (Not publicly traded):
+Q: On which stock exchange(s) does Knipex trade?
+Step 1: Knipex is a German tool manufacturer.
+Step 2: Public check - Not a publicly traded company. It is a private company.
+Step 3: N/A.
+Step 4: Output empty.
+FINAL_ANSWER: []
+
+{_SHARED_FOOTER}
+
+Q: On which stock exchange(s) does {{subject}} trade?
+Reasoning:
+Step 1:""",
 }
 
 COT_MAX_TOKENS = {
     "hasArea": 512,
     "hasCapacity": 512,
-    "personHasCityOfDeath": 768,
+    "personHasCityOfDeath": 512,
+    "companyTradesAtStockExchange": 768,
 }
 
 EXTRACTOR_SYSTEM = (
-    "You are a precise information extraction system. "
-    "You read evidence text and extract the requested information. "
+    "You are a precise factual information extraction system. "
+    "You read evidence text and extract the requested entities into a JSON array of strings. "
     "You MUST output ONLY a valid JSON array of strings. "
-    "No explanations, no markdown, no extra text - just the JSON array. "
+    "No explanations, no markdown formatting, no extra text - just the JSON array."
 )
 
 EXTRACTOR_PROMPTS = {
     "countryLandBordersCountry": (
-"""Read the evidence about "{subject}" and list ALL countries that share a LAND border with it.
+f"""{EXTRACTOR_SYSTEM}
+
+Read the evidence about "{{subject}}" and list ALL countries that share a LAND border with it.
 
 Rules:
 - ONLY land borders. No maritime/sea borders.
-- Return a JSON array of country names, e.g. ["France", "Germany", "Belgium"].
-- Use the most common English name for each country (e.g. "China", "Russia").
+- Return a JSON array of country names, e.g. ["France", "Germany", "Spain"].
+- Use the most common English name for each country.
 - If the subject is an island nation with NO land borders, return [].
 - Be exhaustive - list every single bordering country.
 - Do NOT include the subject country itself.
 
 Evidence:
-{evidence}
+{{evidence}}
 
 JSON array:""", 256),
 
     "companyTradesAtStockExchange": (
-"""Read the evidence about "{subject}" and list ALL stock exchanges where it is currently listed and traded.
+f"""{EXTRACTOR_SYSTEM}
+
+Read the evidence about "{{subject}}" and list ALL stock exchanges where it is currently listed and traded.
 
 Rules:
 - Return a JSON array of stock exchange FULL names, e.g. ["New York Stock Exchange", "Nasdaq"].
@@ -212,61 +269,69 @@ Rules:
 - Include all exchanges where the company has active listings.
 
 Evidence:
-{evidence}
+{{evidence}}
 
 JSON array:""", 128),
 
     "awardWonBy": (
-"""Read the evidence about "{subject}" and list ALL recipients/winners mentioned.
+f"""{EXTRACTOR_SYSTEM}
+
+Read the evidence about "{{subject}}" and list ALL recipients/winners mentioned.
 
 Rules:
-- Return a JSON array of recipient names (people, groups, organizations, or projects), e.g. ["Albert Einstein", "Marie Curie"] or ["The Black Keys"].
-- Do NOT extract the title of winning works (like books, albums, movies, or songs). Instead, extract the author, artist, director, or creator of that work. (For example, if the text says 'The book [Book Name] by [Author Name] won', you must output '[Author Name]' and NOT '[Book Name]').
-- Be extremely exhaustive. The gold standard is a verified-complete list of all winners. If a person, group, organization, or project won the award or created a winning work, they MUST be included in the output. Do not omit any valid winner mentioned.
+- Return a JSON array of recipient names (people, groups, organizations, or projects), e.g. ["Albert Einstein", "Marie Curie"].
+- Do NOT extract the title of winning works (like books, albums, movies, or songs). Instead, extract the author, artist, director, or creator of that work.
+- Output ONLY clean recipient names. Do NOT include year numbers or dates (e.g. write "Lars-Erik Edlund", NOT "1999: Lars-Erik Edlund").
+- Be extremely exhaustive. Include ALL recipients mentioned in the evidence. Do NOT skip any.
 - Use the most commonly known English name for each recipient.
-- Include ALL recipients mentioned in the evidence. Do NOT skip any.
 - Remove year information - just the names.
 - Return as many recipients as possible.
 
 Evidence:
-{evidence}
+{{evidence}}
 
 JSON array:""", 4096),
 
     "hasArea": (
-"""Read the reasoning evidence about the surface area of "{subject}" and extract the single final area value in square kilometers.
+f"""{EXTRACTOR_SYSTEM}
+
+Read the reasoning evidence about the surface area of "{{subject}}" and extract the single final area value in square kilometers.
 
 Rules:
 - Return a JSON array containing ONLY the final numeric value as a string, e.g. ["446550"] or ["74.36"].
-- Do not include units (like km2, sq mi), commas, or any other characters in the string.
+- Do not include units, commas, or any other characters in the string.
 
 Evidence:
-{evidence}
+{{evidence}}
 
 JSON array:""", 64),
 
     "hasCapacity": (
-"""Read the reasoning evidence about the spectator capacity of "{subject}" and extract the single final highest capacity value.
+f"""{EXTRACTOR_SYSTEM}
+
+Read the reasoning evidence about the spectator capacity of "{{subject}}" and extract the single final highest capacity value.
 
 Rules:
-- Return a JSON array containing ONLY the final integer value as a string, e.g. ["10000"] or ["75005"].
-- Do not include commas, words, or any other characters in the string.
+- Return a JSON array containing ONLY the final integer value as a string, e.g. ["10000"].
+- Do not include commas or words.
 
 Evidence:
-{evidence}
+{{evidence}}
 
 JSON array:""", 64),
 
     "personHasCityOfDeath": (
-"""Read the reasoning evidence about "{subject}" and extract the single final city name where they died.
+f"""{EXTRACTOR_SYSTEM}
+
+Read the reasoning evidence about "{{subject}}" and extract the single final city name where they died.
 
 Rules:
-- Return a JSON array containing ONLY the city name as a string, e.g. ["Amsterdam"] or ["Paris"].
+- Return a JSON array containing ONLY the city name as a string, e.g. ["Haarlemmermeer"].
 - Use the most common English name for the city.
 - If the person is still alive, or the city of death is unknown, return [].
 
 Evidence:
-{evidence}
+{{evidence}}
 
 JSON array:""", 64),
 }
@@ -282,11 +347,11 @@ ZERO_SHOT_SYSTEM = (
 ZERO_SHOT_PROMPTS = {
     "hasArea": (
         "What is the area of {subject} in square kilometers? "
-        "Reply with ONLY a single number (no units, no explanation, e.g. [\"15.4\"] or integer [\"5556\"])."
+        'Reply with ONLY a single number (no units, no explanation, e.g. ["15.4"] or integer ["5556"]).'
     ),
     "hasCapacity": (
         "What is the total seating/standing capacity of {subject}? "
-        "Reply with ONLY a single integer (no units, no explanation, e.g. [\"5000\"])."
+        'Reply with ONLY a single integer (no units, no explanation, e.g. ["5000"]).'
     ),
     "countryLandBordersCountry": (
         "List every country that shares a land border with {subject}. "
