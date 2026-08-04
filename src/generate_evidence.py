@@ -79,7 +79,7 @@ def _gen_cot_pass(lm, relation, texts, batch_size, temperature, seed, desc):
         r_outs = lm.generate_batch(
             [texts[i] for i in retry_idx],
             max_new_tokens=max_tok,
-            temperature=max(temperature, 0.3),
+            temperature=max(temperature, 0.0),
             use_chat_template=True,
             batch_size=batch_size,
             seed=(seed or 0) + 1000,
