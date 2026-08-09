@@ -1,14 +1,14 @@
-# From Weights to Knowledge Bases: Eliciting Parametric Knowledge from Language Models via Structured Reasoning
+# REAP: Relation-Aware Elicitation and Parsing for Closed-Book Knowledge Base Construction
 
 Official repository for our submission to the **[AKBC / LM-KBC Shared Task 2026](https://lm-kbc.github.io/challenge2026/)** (co-located with EMNLP 2026).
 
-This task evaluates **closed-book knowledge base construction (KBC)**: given a `(subject, relation)` pair, the system must predict the *complete* set of object entities—which may be **empty ($\emptyset$), single (1), or many-valued ($N$)**—using strictly the model's parametric knowledge (**no RAG, no web search, no external data, no model fine-tuning**) under a **$\le 32$ B parameter budget**.
+This task evaluates **closed-book knowledge base construction (KBC)**: given a `(subject, relation)` pair, the system must predict the *complete* set of object entities - which may be **empty ($\emptyset$), single (1), or many-valued ($N$)** - using strictly the model's parametric knowledge (**no RAG, no web search, no external data, no model fine-tuning**) under a **$\le 32$ B parameter budget**.
 
 ---
 
 ## 1. System Architecture at a Glance
 
-Our system, **From Weights to Knowledge Bases**, operates a unified **Two-Stage Pipeline** powered by a single instruction-tuned model (**Mistral Small 24B Instruct**), executed at high throughput on **Kaggle Google Cloud TPU v5e-8** via a lightweight **vLLM API Server**.
+Our system **REAP**, **R**elation-aware **E**licitation **A**nd **P**arsing, operates a unified **Two-Stage Pipeline** powered by a single instruction-tuned model (**Mistral Small 24B Instruct**), executed at high throughput on **Kaggle Google Cloud TPU v5e-8** via a lightweight **vLLM API Server**.
 
 ![pipeline](assets/new-pipeline.png)
 
@@ -19,11 +19,11 @@ Our system, **From Weights to Knowledge Bases**, operates a unified **Two-Stage 
    - **Step-by-Step CoT + Confidence (Abstention) Gate (`hasArea`, `hasCapacity`, `personHasCityOfDeath`, `companyTradesAtStockExchange`)**: Structured reasoning steps ending with an explicit `FINAL_ANSWER: [...]` or `FINAL_ANSWER: []` (when entities are living, unlisted, or without land borders).
 
 2. **Stage 2 - Direct-Parsing & LLM Extraction**:
-   - **83.7% Direct-Parsing Ratio**: 400 out of 478 validation records are parsed directly from the `FINAL_ANSWER: [...]` lines using regex algorithms, **eliminating over 80% of Stage 2 LLM extraction compute**.
+   - **Direct-Parsing**: approximately 80% of the records are parsed directly from the `FINAL_ANSWER: [...]` lines using regex algorithms, **substantially reducing the overall computational cost.**.
    - **Fallback LLM Extractor**: Only unparsed or complex evidence (e.g. `awardWonBy` multi-pass evidence) is passed to Stage 2 LLM extraction.
 
 3. **100% Clean Postprocessing (Zero Data Leakage)**:
-   - Rule-based normalization: honorific prefix removal (*Dr.*, *Prof.*, *Sir*), bracketed annotation stripping, float/int regex extraction, and case-insensitive deduplication. No hardcoded city or exchange alias dictionaries.
+   - Rule-based normalization: honorific prefix removal (*Dr.*, *Prof.*, *Sir*), bracketed annotation stripping, float/int regex extraction, and case-insensitive deduplication.
 
 ---
 
@@ -33,7 +33,7 @@ Our system, **From Weights to Knowledge Bases**, operates a unified **Two-Stage 
 AKBC-SHARED-TASK-2026/
 ├── assets/
 ├── data/                             # train / val / test JSONL files
-├── models-results                    # Model outputs
+├── results/                          # Model outputs
 ├── src/                              # Pipeline Source
 │   ├── data_io.py                    # Loading dataset
 │   ├── prompts.py                    # Relation-aware prompt templates & decade configs
@@ -77,12 +77,12 @@ cd src
 
 ### Step 0 - Zero-Shot Baseline
 
-Run the zero-shot baseline on the validation set:
+Run the zero-shot baseline on the test set:
 
 ```bash
 python zero_shot.py \
    -u https://xxxxxx.trycloudflare.com \
-   -i ../data/val.jsonl \
+   -i ../data/test.jsonl \
    -o zero_shot.jsonl \
    -b 32
 ```
@@ -94,57 +94,58 @@ Run evidence generation across all 6 relations via batched TPU inference (`-b 32
 ```bash
 python generate_evidence.py \
   -u https://xxxxxx.trycloudflare.com \
-  -i ../data/val.jsonl \
-  -o evidence_val.jsonl \
+  -i ../data/test.jsonl \
+  -o evidence_test.jsonl \
   -b 32
 ```
 
 ### Step 2 - Stage 2: Direct-Parsing & LLM Extraction
 
-Extract predictions from generated evidence (automatically applying Direct-Parsing for $\approx 84\%$ of records):
+Extract predictions from generated evidence (automatically applying Direct-Parsing for $\approx 80\%$ of records):
 
 ```bash
 python extract.py \
   -u https://xxxxxx.trycloudflare.com \
-  -i ../data/val.jsonl \
-  -e evidence_val.jsonl \
-  -o predictions_val.jsonl \
+  -i ../data/test.jsonl \
+  -e evidence_test.jsonl \
+  -o predictions_test.jsonl \
   -b 32
 ```
 
-### Step 3 — Official Evaluation
+### Step 3 - Official Evaluation
 
 Evaluate predictions using the official evaluation script:
 
 ```bash
-python ../evaluate.py -g ../data/val.jsonl -p predictions_val.jsonl
+python ../evaluate.py -g ../data/test.jsonl -p predictions_test.jsonl
 ```
 
 ---
 
 ## 5. Experimental Results & Scorecard
 
-### Main Two-Stage Pipeline Comparison (Validation Set)
-
-| Relation | Baseline (Qwen3.5-9B) | Llama-3.1-8B | Gemma-2-9B-it | **Mistral-24B (Ours)** |
-|---|:---:|:---:|:---:|:---:|
-| `awardWonBy` | 0.101 | 0.203 | 0.122 | **0.237** |
-| `companyTradesAtStockExchange` | 0.354 | 0.545 | 0.643 | **0.742** |
-| `countryLandBordersCountry` | 0.665 | 0.871 | **0.971** | 0.960 |
-| `hasArea` | 0.290 | 0.500 | 0.450 | **0.790** |
-| `hasCapacity` | 0.180 | 0.220 | 0.170 | **0.310** |
-| `personHasCityOfDeath` | 0.210 | 0.470 | 0.490 | **0.510** |
-| **Overall Macro-F1** | **0.313** | **0.491** | **0.507** | **0.634** |
-
-### Zero-Shot vs. Two-Stage Pipeline Comparison
+### Zero-Shot vs. Two-Stage Pipeline Comparison (Validation Set)
 
 | Model | Zero-Shot Macro-F1 | **Two-Stage Pipeline Macro-F1** | Gain ($\Delta$) |
 |---|:---:|:---:|:---:|
+| Qwen3.5-9B | 0.381 | **0.437** | $+0.056$ |
 | Llama-3.1-8B-Instruct | 0.358 | **0.491** | $+0.133$ |
 | Gemma-2-9B-it | 0.416 | **0.507** | $+0.091$ |
 | **Mistral Small 24B Instruct** | 0.419 | **0.634** | **$+0.215$** |
 
 > **Key Insight**: Structured reasoning acts as a catalyst across all models, but larger parametric capacity (**Mistral 24B**) is essential for storing long-tail factual knowledge (e.g. obscure islands, regional stadiums, historical award recipients).
+
+### Main Two-Stage Pipeline Comparison (Test Set)
+
+| Relation | Baseline (Qwen3.5-9B) | Llama-3.1-8B | Gemma-2-9B-it | **Mistral-24B (Ours)** |
+|---|:---:|:---:|:---:|:---:|
+| `awardWonBy` | 0.151 | 0.283 | 0.277 | **0.359** |
+| `companyTrades` | 0.273 | 0.596 | 0.613 | **0.725** |
+| `countryBorders` | 0.732 | 0.775 | 0.924 | **0.939** |
+| `hasArea` | 0.340 | 0.470 | 0.500 | **0.770** |
+| `hasCapacity` | 0.122 | 0.163 | 0.143 | **0.235** |
+| `cityOfDeath` | 0.170 | 0.450 | 0.430 | **0.510** |
+| **Overall Macro-F1** | **0.296** | **0.468** | **0.491** | **0.611** |
 
 ---
 
