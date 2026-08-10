@@ -128,10 +128,10 @@ python ../evaluate.py -g ../data/test.jsonl -p predictions_test.jsonl
 
 | Model | Zero-Shot Macro-F1 | **Two-Stage Pipeline Macro-F1** | Gain ($\Delta$) |
 |---|:---:|:---:|:---:|
-| Qwen3.5-9B | 0.381 | **0.437** | $+0.056$ |
-| Llama-3.1-8B-Instruct | 0.358 | **0.491** | $+0.133$ |
-| Gemma-2-9B-it | 0.416 | **0.507** | $+0.091$ |
-| **Mistral Small 24B Instruct** | 0.419 | **0.634** | **$+0.215$** |
+| Qwen3.5-9B | 0.389 | **0.451** | $+0.062$ |
+| Llama-3.1-8B-Instruct | 0.376 | **0.482** | $+0.106$ |
+| Gemma-2-9B-it | 0.420 | **0.508** | $+0.088$ |
+| **Mistral Small 24B Instruct** | 0.432 | **0.645** | **$+0.213$** |
 
 > **Key Insight**: Structured reasoning acts as a catalyst across all models, but larger parametric capacity (**Mistral 24B**) is essential for storing long-tail factual knowledge (e.g. obscure islands, regional stadiums, historical award recipients).
 
@@ -139,13 +139,13 @@ python ../evaluate.py -g ../data/test.jsonl -p predictions_test.jsonl
 
 | Relation | Baseline (Qwen3.5-9B) | Llama-3.1-8B | Gemma-2-9B-it | **Mistral-24B (Ours)** |
 |---|:---:|:---:|:---:|:---:|
-| `awardWonBy` | 0.151 | 0.283 | 0.277 | **0.359** |
-| `companyTrades` | 0.273 | 0.596 | 0.613 | **0.725** |
-| `countryBorders` | 0.732 | 0.775 | 0.924 | **0.939** |
-| `hasArea` | 0.340 | 0.470 | 0.500 | **0.770** |
-| `hasCapacity` | 0.122 | 0.163 | 0.143 | **0.235** |
-| `cityOfDeath` | 0.170 | 0.450 | 0.430 | **0.510** |
-| **Overall Macro-F1** | **0.296** | **0.468** | **0.491** | **0.611** |
+| `awardWonBy` | 0.151 | 0.318 | 0.268 | **0.369** |
+| `companyTrades` | 0.273 | 0.591 | 0.629 | **0.734** |
+| `countryBorders` | 0.732 | 0.790 | 0.914 | **0.946** |
+| `hasArea` | 0.340 | 0.480 | 0.490 | **0.770** |
+| `hasCapacity` | 0.122 | 0.184 | 0.143 | **0.235** |
+| `cityOfDeath` | 0.170 | 0.480 | 0.400 | **0.530** |
+| **Overall Macro-F1** | **0.296** | **0.482** | **0.484** | **0.618** |
 
 ---
 
