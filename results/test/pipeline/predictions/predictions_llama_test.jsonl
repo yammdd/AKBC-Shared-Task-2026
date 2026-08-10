@@ -4,7 +4,7 @@
 {"SubjectEntity": "Tinian", "Relation": "hasArea", "ObjectEntities": ["101.3"]}
 {"SubjectEntity": "Samosir Island", "Relation": "hasArea", "ObjectEntities": ["451"]}
 {"SubjectEntity": "Malawi", "Relation": "hasArea", "ObjectEntities": ["118484"]}
-{"SubjectEntity": "Bawean Island", "Relation": "hasArea", "ObjectEntities": ["1408"]}
+{"SubjectEntity": "Bawean Island", "Relation": "hasArea", "ObjectEntities": ["1077.74"]}
 {"SubjectEntity": "Niger", "Relation": "hasArea", "ObjectEntities": ["1267000"]}
 {"SubjectEntity": "Windermere", "Relation": "hasArea", "ObjectEntities": ["18.08"]}
 {"SubjectEntity": "São Tomé Island", "Relation": "hasArea", "ObjectEntities": ["859"]}
@@ -12,7 +12,7 @@
 {"SubjectEntity": "North Island", "Relation": "hasArea", "ObjectEntities": ["113729.0"]}
 {"SubjectEntity": "Lake Tengiz", "Relation": "hasArea", "ObjectEntities": ["18222"]}
 {"SubjectEntity": "Ivory Coast", "Relation": "hasArea", "ObjectEntities": ["322460"]}
-{"SubjectEntity": "Bolshevik Island", "Relation": "hasArea", "ObjectEntities": ["1209"]}
+{"SubjectEntity": "Bolshevik Island", "Relation": "hasArea", "ObjectEntities": ["0.17"]}
 {"SubjectEntity": "Djerba", "Relation": "hasArea", "ObjectEntities": ["514"]}
 {"SubjectEntity": "Pohnpei", "Relation": "hasArea", "ObjectEntities": ["345"]}
 {"SubjectEntity": "Bali Island", "Relation": "hasArea", "ObjectEntities": ["5725.12"]}
@@ -42,14 +42,14 @@
 {"SubjectEntity": "Aruba", "Relation": "hasArea", "ObjectEntities": ["193"]}
 {"SubjectEntity": "Rodrigues", "Relation": "hasArea", "ObjectEntities": ["104"]}
 {"SubjectEntity": "Kalsoy", "Relation": "hasArea", "ObjectEntities": ["10.5"]}
-{"SubjectEntity": "Funen", "Relation": "hasArea", "ObjectEntities": ["2980.34"]}
+{"SubjectEntity": "Funen", "Relation": "hasArea", "ObjectEntities": ["298"]}
 {"SubjectEntity": "Mälaren", "Relation": "hasArea", "ObjectEntities": ["1165.00"]}
 {"SubjectEntity": "Vanuatu", "Relation": "hasArea", "ObjectEntities": ["12189"]}
 {"SubjectEntity": "Yeonpyeong", "Relation": "hasArea", "ObjectEntities": ["1.85"]}
 {"SubjectEntity": "Senegal", "Relation": "hasArea", "ObjectEntities": ["196722"]}
-{"SubjectEntity": "East Rennell", "Relation": "hasArea", "ObjectEntities": ["707.0"]}
-{"SubjectEntity": "Vágar", "Relation": "hasArea", "ObjectEntities": ["172.64"]}
-{"SubjectEntity": "North Sentinel Island", "Relation": "hasArea", "ObjectEntities": ["446550"]}
+{"SubjectEntity": "East Rennell", "Relation": "hasArea", "ObjectEntities": ["707.8"]}
+{"SubjectEntity": "Vágar", "Relation": "hasArea", "ObjectEntities": ["172.00"]}
+{"SubjectEntity": "North Sentinel Island", "Relation": "hasArea", "ObjectEntities": ["59.67"]}
 {"SubjectEntity": "Bhutan", "Relation": "hasArea", "ObjectEntities": ["38394"]}
 {"SubjectEntity": "Boa Vista, Cape Verde", "Relation": "hasArea", "ObjectEntities": ["620"]}
 {"SubjectEntity": "October Revolution Island", "Relation": "hasArea", "ObjectEntities": ["1666.5"]}
@@ -57,7 +57,7 @@
 {"SubjectEntity": "Iona", "Relation": "hasArea", "ObjectEntities": ["3.485"]}
 {"SubjectEntity": "Minamitorishima", "Relation": "hasArea", "ObjectEntities": ["4.17"]}
 {"SubjectEntity": "Borneo", "Relation": "hasArea", "ObjectEntities": ["743330"]}
-{"SubjectEntity": "Yuzhny Island", "Relation": "hasArea", "ObjectEntities": ["0.5"]}
+{"SubjectEntity": "Yuzhny Island", "Relation": "hasArea", "ObjectEntities": ["1.5"]}
 {"SubjectEntity": "Island of Mozambique", "Relation": "hasArea", "ObjectEntities": ["2.3"]}
 {"SubjectEntity": "Tyrifjorden", "Relation": "hasArea", "ObjectEntities": ["368"]}
 {"SubjectEntity": "Bangka Island", "Relation": "hasArea", "ObjectEntities": ["2328"]}
@@ -74,7 +74,7 @@
 {"SubjectEntity": "South Africa", "Relation": "hasArea", "ObjectEntities": ["1220521"]}
 {"SubjectEntity": "Venezuela", "Relation": "hasArea", "ObjectEntities": ["916445"]}
 {"SubjectEntity": "Samos", "Relation": "hasArea", "ObjectEntities": ["477"]}
-{"SubjectEntity": "Republic of Ireland", "Relation": "hasArea", "ObjectEntities": ["70273.0"]}
+{"SubjectEntity": "Republic of Ireland", "Relation": "hasArea", "ObjectEntities": ["70273.1"]}
 {"SubjectEntity": "Jan Mayen", "Relation": "hasArea", "ObjectEntities": ["377"]}
 {"SubjectEntity": "Mali", "Relation": "hasArea", "ObjectEntities": ["1240000"]}
 {"SubjectEntity": "Kiritimati", "Relation": "hasArea", "ObjectEntities": ["381"]}
@@ -87,7 +87,7 @@
 {"SubjectEntity": "Magerøya", "Relation": "hasArea", "ObjectEntities": ["216.8"]}
 {"SubjectEntity": "Gorgona, Italy", "Relation": "hasArea", "ObjectEntities": ["0.031"]}
 {"SubjectEntity": "Salamis Island", "Relation": "hasArea", "ObjectEntities": ["94.00"]}
-{"SubjectEntity": "Kosrae", "Relation": "hasArea", "ObjectEntities": ["47.0"]}
+{"SubjectEntity": "Kosrae", "Relation": "hasArea", "ObjectEntities": ["110"]}
 {"SubjectEntity": "Kahoolawe", "Relation": "hasArea", "ObjectEntities": ["12.62"]}
 {"SubjectEntity": "Lake Ohrid", "Relation": "hasArea", "ObjectEntities": ["358"]}
 {"SubjectEntity": "ʻEua", "Relation": "hasArea", "ObjectEntities": ["87.2"]}
@@ -165,7 +165,7 @@
 {"SubjectEntity": "Adair–Austin Stadium in Kansas", "Relation": "hasCapacity", "ObjectEntities": ["7500"]}
 {"SubjectEntity": "Fuling Stadium in Chongqing", "Relation": "hasCapacity", "ObjectEntities": ["52000"]}
 {"SubjectEntity": "Triangle Park in Ohio", "Relation": "hasCapacity", "ObjectEntities": ["5000"]}
-{"SubjectEntity": "Tianhe Stadium in Tianhe District", "Relation": "hasCapacity", "ObjectEntities": ["30000"]}
+{"SubjectEntity": "Tianhe Stadium in Tianhe District", "Relation": "hasCapacity", "ObjectEntities": ["60000"]}
 {"SubjectEntity": "Leonidoff Field in New York", "Relation": "hasCapacity", "ObjectEntities": ["2000"]}
 {"SubjectEntity": "Plaza de toros Monumental de Maracaibo in Municipio Maracaibo", "Relation": "hasCapacity", "ObjectEntities": ["20000"]}
 {"SubjectEntity": "East Pyongyang Stadium in Pyongyang", "Relation": "hasCapacity", "ObjectEntities": ["15000"]}
@@ -174,9 +174,9 @@
 {"SubjectEntity": "Ross–Ade Stadium in Indiana", "Relation": "hasCapacity", "ObjectEntities": []}
 {"SubjectEntity": "Banadir Stadium in Mogadishu", "Relation": "hasCapacity", "ObjectEntities": ["15000"]}
 {"SubjectEntity": "M. A. Aziz Stadium in Chittagong", "Relation": "hasCapacity", "ObjectEntities": ["30000"]}
-{"SubjectEntity": "Peden Stadium in Ohio", "Relation": "hasCapacity", "ObjectEntities": ["27000"]}
+{"SubjectEntity": "Peden Stadium in Ohio", "Relation": "hasCapacity", "ObjectEntities": ["24000"]}
 {"SubjectEntity": "Sheikh Zayed Cricket Stadium in Abu Dhabi", "Relation": "hasCapacity", "ObjectEntities": ["20000"]}
-{"SubjectEntity": "Waldo Stadium in Michigan", "Relation": "hasCapacity", "ObjectEntities": ["10700"]}
+{"SubjectEntity": "Waldo Stadium in Michigan", "Relation": "hasCapacity", "ObjectEntities": ["10753"]}
 {"SubjectEntity": "Saluki Stadium in Illinois", "Relation": "hasCapacity", "ObjectEntities": ["15000"]}
 {"SubjectEntity": "Stade Pere Jego in Casablanca", "Relation": "hasCapacity", "ObjectEntities": ["10000"]}
 {"SubjectEntity": "Morrone Stadium in Connecticut", "Relation": "hasCapacity", "ObjectEntities": ["3500"]}
@@ -191,109 +191,109 @@
 {"SubjectEntity": "Estadio José Pérez Colmenares in Maracay", "Relation": "hasCapacity", "ObjectEntities": ["15000"]}
 {"SubjectEntity": "Dongdaemun Stadium in Seoul", "Relation": "hasCapacity", "ObjectEntities": ["12000"]}
 {"SubjectEntity": "Amman International Stadium in Amman", "Relation": "hasCapacity", "ObjectEntities": ["17619"]}
-{"SubjectEntity": "Perkins Stadium in Wisconsin", "Relation": "hasCapacity", "ObjectEntities": ["7105"]}
+{"SubjectEntity": "Perkins Stadium in Wisconsin", "Relation": "hasCapacity", "ObjectEntities": ["7112"]}
 {"SubjectEntity": "Estádio Mané Garrincha in Rio de Janeiro", "Relation": "hasCapacity", "ObjectEntities": ["72000"]}
-{"SubjectEntity": "Campanelli Stadium in Massachusetts", "Relation": "hasCapacity", "ObjectEntities": ["2500"]}
+{"SubjectEntity": "Campanelli Stadium in Massachusetts", "Relation": "hasCapacity", "ObjectEntities": ["3500"]}
 {"SubjectEntity": "Sunan Stadium in Pyongyang", "Relation": "hasCapacity", "ObjectEntities": ["30000"]}
 {"SubjectEntity": "Iran Khodro Stadium in Karaj", "Relation": "hasCapacity", "ObjectEntities": ["15000"]}
-{"SubjectEntity": "Max Planck Medal", "Relation": "awardWonBy", "ObjectEntities": ["Max Born", "Werner Heisenberg", "Louis de Broglie", "Erwin Schrödinger", "Paul Dirac", "Enrico Fermi", "Ernest Lawrence", "Wolfgang Pauli", "Lev Landau", "Vladimir Fock", "Rudolf Peierls", "Hans Bethe", "Léon Van Hove", "Lars Onsager", "Robert Hofstadter", "Chien-Shiung Wu", "George Sudarshan", "John Bardeen", "Murray Gell-Mann", "Abdus Salam", "Kenneth Wilson", "Steven Weinberg", "Martin Veltman", "Sheldon Glashow", "Nicola Cabibbo", "Gerard 't Hooft", "John I. Friedman", "Daniel Kleppner", "Robert Dicke", "Hans A. Bethe", "V. Fock", "Arnold Sommerfeld", "Niels Bohr", "Fritz London", "Walter Heitler", "Freeman Dyson", "Richard Feynman", "Klaus von Klitzing", "Peter A. Higgs", "Tom Kibble", "V. I. Arnold", "Jürgen Moser", "Daniel Kleitman", "Barry Mazur", "David Ruelle", "Yakir Aharonov", "James Crutchfield", "Robert B. Laughlin", "Bertrand Halperin", "Philip Warren Anderson", "Michael Atiyah", "John Nash", "Nathan Seiberg", "Edward Witten", "Gregory Benford", "Subir Sachdev", "Xiao-Gang Wen", "Arthur Eddington", "Satyendra Nath Bose", "Hideki Yukawa", "Victor Weisskopf", "Nikolay Bogolyubov", "Martin Schwarzschild", "Stephen Hawking", "Max Planck Institute for Mathematics", "Institut des Hautes Études Scientifiques", "Max Planck Institute for Astrophysics"]}
-{"SubjectEntity": "Best Female Tennis Player ESPY Award", "Relation": "awardWonBy", "ObjectEntities": ["Monica Seles", "Steffi Graf", "Martina Hingis", "Serena Williams", "Maria Sharapova", "Justine Henin", "Lindsay Davenport", "Jennifer Capriati", "Naomi Osaka", "Sofia Kenin", "Iga Świątek", "Amélie Mauresmo", "Katerina Siniakova", "Sorana Cîrstea", "Daniela Hantuchova", "Elena Dementieva", "Anna Kournikova", "Ivana Majoli", "Ai Sugiyama", "Barbora Strycova", "Kim Clijsters", "Kristina Mladenovic"]}
-{"SubjectEntity": "Franklin Medal (Franklin Institute)", "Relation": "awardWonBy", "ObjectEntities": ["John James Audubon", "Robert Patterson", "John Vaughan", "Stephen Decatur", "Joseph Henry", "Simon Newcomb", "Robert Millikan", "Ernest Lawrence", "Enrico Fermi", "Glenn T. Seaborg", "Walter Gilbert", "Andrew Fire", "Elizabeth Blackburn", "David Julius", "The Franklin Institute Science Museum", "Seuss", "John Jacob Astor", "Mihajlo Pupin", "Elihu Thomson", "Edward C. Pickering", "Robert W. Woolsey", "Robert A. Woods", "Owen W. Richardson", "Willis Whitney", "Nicholas Murray Butler", "Ernest Rutherford", "John J. Carty", "Louis Brandeis", "John S. Ames", "Frank J. Sprague", "John R. Mott", "Irving Langmuir", "Charles F. Scott", "John D. Rockefeller", "Robert Andrews Millikan", "John H. Hammond", "William H. Taft", "Owen W. Willans", "Charles P. Steinmetz", "Richard T. Ely", "Arthur Compton", "Edward Weston", "Henry P. Davison", "William B. Ruggles", "Herbert Hoover", "John R. Carson", "J. George Phelps Stokes", "Francis W. Kelsey", "John G. Brittain", "Arthur E. Kennelly", "Charles F. Kettering", "Charles H. Herty", "Albert Einstein", "Henry S. Pritchett", "Thomas H. Morgan", "C. Francis Jenkins", "Frederick P. Keppel", "John B. Johnson", "William H. Bailey", "Charles E. Wilson", "Arthur H. Compton", "William B. Kouwenhoven", "Harvey S. Firestone", "Karl Jansky", "Lewis H. Douglas", "Henry L. Stimson", "Lyman J. Briggs", "Frank B. Kellogg", "Harold Urey", "Arthur H. Lamb", "Henry W. Taft", "John Torrance", "Henry G. Bowers", "Henry Stimson", "Karl Compton", "Eugene Holman", "John Van Vleck", "William S. Knudsen", "Vannevar Bush", "Harry Hopkins", "John Dunning", "Clinton J. Davisson", "William L. Clayton", "Edward L. Ginzton", "Louis Ridenour", "Henry A. Wallace", "Carl D. Anderson", "Harrison M. Randall", "Paul H. Nitze", "John Bardeen", "Henry J. Kaiser", "Charles H. Townes", "George C. Marshall", "Willis E. Lamb", "John W. Mauchly", "Dean Acheson", "Warren A. Horton", "Robert L. Lovett", "John Foster Dulles", "Frederick Seitz", "Robert M. Salter", "Henry A. Griswold", "Edward Purcell", "Averell Harriman", "Emilio Segrè", "Daniel L. Pratt", "Gordon Gray", "Luis Alvarez", "C. Douglas Dillon", "Robert Hofstadter", "Bernard M. Oliver", "Henry Cabot Lodge", "Robert S. Lovett", "Maria Goeppert Mayer", "Adlai Stevenson", "Murray Gell-Mann", "James E. Brittain", "George Ball", "Richard Feynman", "Philip Abelson", "Dean Rusk", "John C. Bogle", "Chien-Shiung Wu", "Henry A. Kissinger", "J. Robert Schrieffer", "John N. Irwin", "Hannes Alfvén", "Robert S. McNamara", "Dennis Gabor", "John Connally", "Norman F. Ramsey", "Roy Glauber", "Chandra Wickramasinghe", "Hans Bethe", "Nicolaas Bloembergen", "John H. Reynolds", "Leon N. Cooper", "Hans A. Bethe", "Philip W. Anderson", "Walter Kohn", "Frederick Reines", "Maurice Goldhaber", "Robert N. Langley", "Hans Georg Dehmelt", "Leon M. Lederman", "Robert F. Curl", "Marvin L. Cohen", "Robert W. Williams", "Jerome I. Friedman", "Richard E. Taylor", "Daniel Kleppner", "Robert A. Millikan", "Henry Taube", "Roald Hoffmann", "Robert W. Parry", "Henry Eyring", "James J. Katz", "Frank S. Rowland", "Wolfgang Pauli", "Richard J. Sykes", "Robert S. Mulliken", "Rudolph A. Marcus", "George C. Pimentel", "James A. Ibers", "Harden M. McConnell", "Stephen J. Lippard", "John D. Baldeschwieler", "Donald J. Cram", "Gilbert Stork", "Frank H. Westheimer"]}
-{"SubjectEntity": "BBC World Sport Star of the Year", "Relation": "awardWonBy", "ObjectEntities": ["Michael Schumacher", "Tiger Woods", "David Beckham", "Lennox Lewis", "Cristiano Ronaldo", "Lance Armstrong", "Roger Federer", "Usain Bolt", "Novak Djokovic", "Eileen Cully", "Steve Redgrave", "Cathy Freeman", "Hicham El Guerrouj", "Yelena Isinbayeva", "Alan Boesak", "Sebastian Coe", "Steve Ovett", "Roger Walker", "Sally Gunnell", "Daley Thompson", "Ian Botham", "Jayne Torvill", "Christopher Dean", "Benazir Bhutto", "Ołena Zelenska", "Sergei Bubka", "Damon Hill", "Ben Johnson", "Mike Tyson", "Linford Christie", "Franz Drameh", "Matt le Tissier", "Eoin McKenna", "Sebastian Vettel", "Lewis Hamilton", "Serena Williams", "Harry Kane", "Emma Raducanu", "Kylian Mbappé", "Nadine Angerer", "Paula Radcliffe", "Andy Murray", "Juan Pablo Montoya", "Simone Biles", "The English Cricket Team", "The New Zealand Rugby Team", "Yuna Kim"]}
-{"SubjectEntity": "Pulitzer Prize for Biography", "Relation": "awardWonBy", "ObjectEntities": ["Julia Ward Howe", "Albert J. Beveridge", "Hugo Münsterberg", "Ernest Poole", "Henry Adams", "James J. Montgomery", "M. A. DeWolfe Howe", "Van Wyck Brooks", "Henry Seidel Canby", "Robert W. Chambers", "Arthur D. Howden Smith", "Caroline B. Emmerton", "Henry Steele Commager", "John Chamberlain", "John T. Flynn", "David G. Burnham", "Ralph Waldo Emerson", "Allen Tate", "Dumas Malone", "Mark Sullivan", "Douglas S. Freeman", "Bernard DeVoto", "Claude G. Bowers", "Frank Freidel", "Arthur M. Schlesinger Jr.", "Joseph H. Fichter", "Marguerite Higgins", "Peter Viereck", "Leon Edel", "Charles M. Robinson", "Kirtley F. Becher", "William L. O'Neill", "George F. Kennan", "Bruce Catton", "C. Vann Woodward", "Fred L. Israel"]}
-{"SubjectEntity": "Nobel Prize in Literature", "Relation": "awardWonBy", "ObjectEntities": ["Sully Prudhomme", "Theodor Mommsen", "Bjørnstjerne Bjørnson", "Frédéric Mistral", "José Echegaray", "Henryk Sienkiewicz", "Giosuè Carducci", "Rudyard Kipling", "Rudolf Eucken", "Selma Lagerlöf", "Paul Heyse", "Maurice Maeterlinck", "Gerhart Hauptmann", "Rabindranath Tagore", "Karl Adolph Gjellerup", "Henrik Pontoppidan", "Carl Spitteler", "Knut Hamsun", "Anatole France", "Jacinto Benavente", "W. B. Yeats", "Władysław Reymont", "George Bernard Shaw", "Grazia Deledda", "Henri Bergson", "Sigrid Undset", "Thomas Mann", "Sinclair Lewis", "Erik Axel Karlfeldt", "John Galsworthy", "Ivan Bunin", "Luigi Pirandello", "Frans Eemil Sillanpää", "Eugene O'Neill", "Roger Martin du Gard", "Pearl S. Buck", "Verner von Heidenstam", "Albert Camus", "Boris Pasternak", "Salvatore Quasimodo", "Saint-John Perse", "Ivo Andrić", "John Steinbeck", "Giorgos Seferis", "Jean-Paul Sartre", "Shmuel Yosef Agnon", "Nelly Sachs", "Miguel Ángel Asturias", "Yasunari Kawabata", "Samuel Beckett", "Aleksandr Solzhenitsyn", "Pablo Neruda", "Heinrich Böll", "Patrick White", "Eyvind Johnson", "Harry Martinson", "Eugenio Montale", "Saul Bellow", "Vicente Aleixandre", "Isaac Bashevis Singer", "Odysseus Elytis", "Czesław Miłosz", "Elias Canetti", "Gabriel García Márquez", "William Golding", "Jaroslav Seifert", "Claude Simon", "Wole Soyinka", "Joseph Brodsky", "Naguib Mahfouz", "Camilo José Cela", "Octavio Paz", "Nadine Gordimer", "Derek Walcott", "Toni Morrison", "Kenzaburō Ōe", "José Saramago", "Wisława Szymborska", "Dario Fo", "Günter Grass", "Gao Xingjian", "V.S. Naipaul", "Imre Kertész", "J.M. Coetzee", "Elfriede Jelinek", "Harold Pinter", "Orhan Pamuk", "Doris Lessing", "Jean-Marie Gustave Le Clézio", "Herta Müller", "Mario Vargas Llosa", "Tomas Tranströmer", "Mo Yan", "Alice Munro", "Patrick Modiano", "Svetlana Alexievich", "Bob Dylan", "Kazuo Ishiguro", "Olga Tokarczuk", "Peter Handke", "Louise Glück", "Abdulrazak Gurnah", "Annie Ernaux"]}
-{"SubjectEntity": "Sydney Peace Prize", "Relation": "awardWonBy", "ObjectEntities": ["Mary Robinson", "Desmond Tutu", "Muhammad Yunus", "William Deedes", "Robert Rubin", "Richard Falk", "Tony Judt", "Kofi Annan", "Irene Khan", "Stephen Smith", "Mary Kaldor", "Tony Blair", "Hu Jintao", "Fidel Ramos", "Chandi Hodges", "Malcolm Turnbull", "Malala Yousafzai", "Julian Burnside", "Tim Costello", "David Suzuki", "Patrick Gomes", "Jimmy Carter", "Daniel Ellsberg", "Angélique Kidjo", "The people of the Republic of Bosnia and Herzegovina", "Olara Otunnu", "Patrick Wolfe", "Liu Xiaobo", "The Kofi Annan", "Tawakkol Karman", "António Guterres", "John Pilger", "Noam Chomsky", "Robert Malley", "Asma Jahangir", "Amira Hass", "Iyad El-Baghdadi", "Joseph Stiglitz", "Helen Clark", "Cynthia Maung", "Zainab Hawa Bangura", "Jolomy Yui", "Ela Bhatt", "Tomoko Abe", "Bryan Law", "Chandi Prasad Bhatt", "Mairead Maguire", "Dena Shunra", "Kim Jong-un"]}
-{"SubjectEntity": "Aga Khan Award for Architecture", "Relation": "awardWonBy", "ObjectEntities": ["Habib F. Aga Khan", "Fazlur Rahman Khan", "Hassan Fathy", "Charles Correa", "Balkrishna Doshi", "Peter Zumthor", "Fu Tieshan", "Alvaro Siza", "Dieter Appelt", "Le Corbusier", "Carlos Scarpa", "Vittorio Gregotti", "Glenn Murcutt", "Tadao Ando", "Nader Khalili", "Paul Andreu", "Makoto Sei Watanabe", "Kengo Kuma", "Wang Shu", "Bjarke Ingels Group", "Francis Kéré", "Adjaye Associates", "Dominique Coulon & Associés", "Handel Architects", "Rural Urban Framework", "Ahmed Abdel Wahed Elkadi", "Habib Fakhro", "Sayyed Ali Kianersi", "Abdel-Wahid El-Wakil", "Ismail Serageldin", "Nasrabad Rural Development Project", "Abderrahim Ouakrim", "Younes Daddach", "Yousri Momtaz", "Shirin Tagayeva", "Fumihiko Maki", "Bernard Khoury", "Zaha Hadid", "Mohammad Khorsand", "B.V. Doshi", "Andrew Bromberg", "Mohamed El Khodr", "Louis Kahn", "Saeed Behrouz Asl", "Mohammed AlAsmar", "Peter Cook", "Juan Herreros", "Killa Design", "L.R. Architectes", "Farouk el Wassif", "Hijjas Architects and Planners", "Ieoh Ming Pei", "Kenzō Tange", "Léon Azoulay", "Lina Bo Bardi", "Skidmore, Owings & Merrill", "Omar Khayyam", "Behnam Misaghi", "Diébédo Francis Kéré", "Ansis Eglitis", "FABG", "Foster + Partners", "Mohamed Makiya", "Juan Ocampo", "Sou Fujimoto", "Kunle Adeyemi", "Tomomi Kito", "Sheila Sri Prakash", "Ebrahim Mardan Ismailov", "Ahmed Abdel Meguid"]}
-{"SubjectEntity": "Mark Twain Prize for American Humor", "Relation": "awardWonBy", "ObjectEntities": ["Richard Pryor", "Don Rickles", "Bob Newhart", "Ellen DeGeneres", "Lorne Michaels", "Bill Cosby", "Tina Fey", "Steve Martin", "Neil Simon", "Carl Reiner", "Jonathan Winters", "Bill Crystal", "Robert Klein", "Whoopi Goldberg", "Billy Crystal", "Eddie Murphy", "Dave Chappelle", "Louis C.K.", "Kevin Hart", "Chris Rock", "Trevor Noah", "Wanda Sykes", "Dennis Miller", "Janeane Garofalo", "David Steinberg", "Milton Berle", "Richard Lewis", "Sarah Silverman", "Mehdi Hasan", "John Mulaney", "Dick Cavett", "Maria Bamford", "George Carlin", "Aziz Ansari", "Brian Regan", "Ali Wong"]}
-{"SubjectEntity": "iF product design award", "Relation": "awardWonBy", "ObjectEntities": ["Josef Hoffmann", "Walter Gropius", "Marcel Breuer", "Charles Eames", "Ray Eames", "Dieter Rams", "Eero Saarinen", "Arne Jacobsen", "Lilly Reich", "Fritz Hansen", "Isamu Noguchi", "Ettore Sottsass", "Hans Wegner", "Richard Sapper", "Alexander Calder", "Georg Jensen", "Paul Rand", "Eva Zeisel", "George Nelson", "Ron Arad", "Hans Hollein", "Jasper Morrison", "Michael Graves", "Andrea Branzi", "Arata Isozaki", "Toyo Ito", "Frank Gehry", "Hella Jongerden", "Daniel Libeskind", "Konstantin Grcic", "Marcel Wanders", "Nendo", "Patricia Urquiola", "Peter Behrens", "Christian Dell", "Hans Gugelot", "Braun", "Vitra", "Hermès", "Lufthansa", "Electrolux", "Villeroy & Boch", "Thonet", "Alessi", "Bosch", "Apple", "Samsung", "Huawei", "Nike", "Audi", "BMW", "Volkswagen", "Mercedes-Benz", "Deutsche Bahn", "Siemens", "Frog Design", "IDEO", "IDEO Berlin", "Frank Nuovo", "Walter de Silva", "Klaus Bischoff", "Peter Svensson", "Younghee Lee", "Chris Bangle", "Peter Skillman", "Wolfgang Egger", "Stefan Sielaff", "Jonathan Ive", "Naoto Fukasawa", "Richard Dattorro", "Alexander Klenk", "Matthew Frehner", "Markus Bengtsson", "Franz von Holzhausen", "Lee Min-hyung", "Juho Sarvikas", "Antonio Citterio", "Michael Mauer"]}
-{"SubjectEntity": "TORM", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["New York Stock Exchange", "Nasdaq"]}
-{"SubjectEntity": "Allgemeine Gold- und Silberscheideanstalt", "Relation": "companyTradesAtStockExchange", "ObjectEntities": []}
-{"SubjectEntity": "Bosch Engineering", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["Frankfurt Stock Exchange"]}
-{"SubjectEntity": "Entertainment One", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["Toronto Stock Exchange", "London Stock Exchange"]}
-{"SubjectEntity": "WORLD FLEX PUBLIC COMPANY LIMITED", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["Stock Exchange of Thailand"]}
-{"SubjectEntity": "Tucows", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["Toronto Stock Exchange"]}
-{"SubjectEntity": "Shaw Communications", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["Toronto Stock Exchange", "New York Stock Exchange"]}
+{"SubjectEntity": "Max Planck Medal", "Relation": "awardWonBy", "ObjectEntities": ["Albert Einstein", "Max Born", "Louis de Broglie", "Werner Heisenberg", "Erwin Schrödinger", "Niels Bohr", "Paul Dirac", "Erwin Madelung", "Enrico Fermi", "Ernest Lawrence", "Wolfgang Pauli", "Fritz London", "Otto Hahn", "Lars Onsager", "Hans Bethe", "H. A. Kramers", "Hermann A. Haus", "H. B. G. Casimir", "Kenneth G. Wilson", "John W. Tukey", "John H. Wilkinson", "Nicolaas Bloembergen", "Murray Gell-Mann", "Leon N. Cooper", "Philip W. Anderson", "Hartmut Höchst", "William A. Fowler", "David M. Lee", "Hannes Alfvén", "Jerome I. Friedman", "Walter Kohn", "David J. Thouless", "Bertram Brockhouse", "Frank Wilczek", "Richard P. Feynman", "Leo Esaki", "Daniel Kleppner", "Anthony J. Leggett", "Sheldon L. Glashow", "Robert B. Laughlin", "Alexei A. Abrikosov", "Klaus von Klitzing", "Robert J. Cava", "Andre Geim", "John F. Clauser", "Peter Zoller", "Ashoke Sen", "Subir Sachdev", "Nandini Trivedi", "Giorgio Parisi", "Xiao-Gang Wen", "Andrew Strominger", "Juan Maldacena", "Max Planck", "Paul Langevin", "Lew Landau", "Victor Weisskopf", "Wilhelm Lenz", "Wilhelm Hanle", "Paul Ewald", "Arnold Sommerfeld", "Wolfgang Paul", "Ralph Fowler", "Robert Marshak", "Rudolf Peierls", "Alfred Kastler", "Hans Jensen", "Nicolay Bogoliubov", "James Rainwater", "Leó Szilárd", "Jan L. Steinhagen", "Bruno Zumino", "Freeman Dyson", "Victor F. Weisskopf", "Nicholas Kemmer", "Peter Higgs", "Gerard 't Hooft", "Martinus Veltman", "Fritz Sauter", "Hans A. Bethe", "Franz E. Simon", "Heinz Maier-Leibnitz", "Horst Stormer", "Daniel C. Tsui", "N. N. Bogolyubov", "David Pines", "Pierre-Gilles de Gennes", "Jack Halperin", "David R. Nelson", "John Clive Ward", "Hermann Haken", "Hiroshi Fukuyama", "Lev Landau", "Alexei Abrikosov", "Vitaly Ginzburg", "Victor Heine", "David Thouless", "Robert Laughlin", "Daniel Tsui", "Gerhard Ertl", "Hans Frauenfelder", "Manfred Baur", "V. L. Ginzburg", "A. A. Abrikosov", "Jakov Gotlibovitch", "Eberhard H. Sondheimer", "Wolfhart Zimmermann", "John Polkinghorne", "Yoichiro Nambu", "Andrei Linde", "Alan Guth", "Reinhard Genzel", "Andrea Ghez", "Peter Mittelstaedt", "Max Planck Institute for Solid State Research", "Max Planck Institute for Nuclear Physics"]}
+{"SubjectEntity": "Best Female Tennis Player ESPY Award", "Relation": "awardWonBy", "ObjectEntities": ["Monica Seles", "Steffi Graf", "Martina Hingis", "Serena Williams", "Jennifer Capriati", "Venus Williams", "Maria Sharapova", "Kim Clijsters", "Petra Kvitova", "Justine Henin", "Naomi Osaka", "Sofia Kenin", "Barbora Krejcikova", "Iga Świątek", "Ashleigh Barty"]}
+{"SubjectEntity": "Franklin Medal (Franklin Institute)", "Relation": "awardWonBy", "ObjectEntities": ["John James Audubon", "Robert Patterson", "John Vaughan", "Stephen Decatur", "Joseph Henry", "John Jacob Abel", "Carl Barus", "Ira Remsen", "Theodore William Richards", "Henry A. Rowland", "Robert W. Wood", "Irving Langmuir", "Arthur E. Kennelly", "Marie Curie", "Pierre Curie", "Ernest Rutherford", "Albert Einstein", "Henri Mouton", "Niels Bohr", "Albert Michelson", "William D. Coolidge", "Owen Willans Richardson", "Arthur Compton", "Enrico Fermi", "John Polanyi", "Robert A. Millikan", "Rudolf Mossbauer", "Robert B. Woodward", "Frederick J. Seitz", "Arthur Kornberg", "Norman Ramsey", "Charles H. Townes", "Robert S. Mulliken", "Julian Schwinger", "Herbert Hauptman", "John A. Wheeler", "Hans Bethe", "Henry Taube", "Carl Djerassi", "Michael S. Feld", "Dudley R. Herschbach", "Robert M. Soloway", "Robert P. Rimmer", "Robert W. F. Huber", "Rudolph A. Marcus", "Alan J. Heeger", "Thomas H. Chilton", "John B. Goodenough", "Roger D. Kornberg", "John E. B. Mossbauer", "Harold C. Urey", "Edward W. Taylor", "Thomas W. Lee", "Robert A. Lefkowitz", "Robert H. Park", "Roger Kornberg", "Robert L. Byer", "Roald Hoffmann", "Katalin Kariko", "Michael Grätzel", "Margaret C. Whitman", "Carol A. Steiner", "Marcia K. McGimpsey", "James A. L. Fleming", "The American Philosophical Society", "The Franklin Institute", "Hugh Lofting", "Rudyard Kipling", "Henry James", "Frances Hodgson Burnett", "F. Scott Fitzgerald", "Virginia Woolf", "Aldous Huxley", "Dashiell Hammett", "Nathanael West", "Graham Greene", "Mary McCarthy", "John le Carré", "Robin Moore", "Frederick Forsyth", "Umberto Eco", "Kazuo Ishiguro", "Thomas Harris", "Tracy Chevalier", "Jonathan Franzen", "Kiran Desai", "Rebecca Skloot", "Anthony Doerr"]}
+{"SubjectEntity": "BBC World Sport Star of the Year", "Relation": "awardWonBy", "ObjectEntities": ["Alan Ball", "Steve Ovett", "Daley Thompson", "Zola Budd", "Sebastian Coe", "Ian Botham", "Benazir Bhutto", "Ben Johnson", "Chris Chataway", "Mike Tyson", "Nadia Comăneci", "George Weah", "Jonathan Edwards", "Michael Johnson", "Martina Hingis", "Michael Schumacher", "Roger Federer", "Usain Bolt", "Novak Djokovic", "Cristiano Ronaldo", "Lewis Hamilton", "Justin Gatlin", "Félix Trinidad", "UEFA European Football Championship winning team", "FIFA World Cup winning team", "Rugby World Cup winning team", "Hicham El Guerrouj", "Liu Xiang", "Zhou Lulu", "Eliud Kipchoge", "Sally Pearson", "Egan Bernal", "Tatyana McFadden", "Kylian Mbappé", "Iga Świątek", "Tom Daley", "Verena Meier", "Neeraj Chopra", "Ashleigh Barty"]}
+{"SubjectEntity": "Pulitzer Prize for Biography", "Relation": "awardWonBy", "ObjectEntities": ["Julia Ward Howe", "Albert J. Beveridge", "Hugo Münsterberg", "Henry Adams", "James J. Hill", "Henry F. May", "H.G. Wells", "Charles Edward Russell", "Van Wyck Brooks", "George Fort Milton", "William Allen White", "Henry F. Pringle", "Felix Frankfurter", "James Truslow Adams", "Henry Seidel Canby", "Allenc B. Gleason", "Carl Sandburg", "Maud Radford Huot de Longchamps", "Marquis James", "Burton J. Hendrick", "John T. Morse, Jr.", "Ralph Adams Cram", "Allen Tate", "Walter Lippmann", "T.S. Matthews", "James T. Farrell", "Russell Lord", "Hans L. Trefousse", "Bernard DeVoto", "Allan Nevins", "Arthur Schlesinger Jr.", "Samuel Eliot Morison", "John F. Kennedy", "George F. Kennan", "Charles Poore", "Bruce Catton", "Elbert Jay Benton", "Henry Steele Commager", "Hugh Scott", "Leon Edel", "W.A. Swanberg", "Eric F. Goldman", "Marvin Kalb", "Bernard Kalb", "David McCullough", "Allen Weinstein", "Robert A. Caro", "William S. McFeely", "Walter LaFeber", "Jack Miles", "David Levering Lewis", "David Halberstam", "Taylor Branch", "Joseph J. Ellis", "John Hersey", "David Hackett Fischer", "A. Scott Berg", "T.J. Stiles", "David Garrow", "Ron Chernow", "David Finkel", "Doris Kearns Goodwin", "Annette Gordon-Reed", "Caroline Fraser", "Heather Ann Thompson", "H.W. Brands"]}
+{"SubjectEntity": "Nobel Prize in Literature", "Relation": "awardWonBy", "ObjectEntities": ["Sully Prudhomme", "Theodor Mommsen", "Bjørnstjerne Bjørnson", "Frédéric Mistral", "José Echegaray", "Giosuè Carducci", "Rudyard Kipling", "Rudolf Eucken", "Selma Lagerlöf", "Paul Heyse", "Maurice Maeterlinck", "Gerhart Hauptmann", "Rabindranath Tagore", "Romain Rolland", "Verner von Heidenstam", "Karl Adolph Gjellerup", "Henrik Pontoppidan", "Carl Spitteler", "Knut Hamsun", "Anatole France", "Jacinto Benavente", "William Butler Yeats", "Władysław Reymont", "George Bernard Shaw", "Grazia Deledda", "Henri Bergson", "Sigrid Undset", "Thomas Mann", "Sinclair Lewis", "Erik Axel Karlfeldt", "John Galsworthy", "Ivan Bunin", "Luigi Pirandello", "Par Lagerkvist", "Eugene O'Neill", "Roger Martin du Gard", "Pearl Buck", "Frans Eemil Sillanpää", "Johannes Vilhelm Jensen", "Gabriela Mistral", "Hermann Hesse", "André Gide", "T.S. Eliot", "William Faulkner", "Czesław Miłosz", "Elias Canetti", "Gabriel García Márquez", "William Golding", "Jaroslav Seifert", "Claude Simon", "Wole Soyinka", "Joseph Brodsky", "Naguib Mahfouz", "Camilo José Cela", "Octavio Paz", "Nadine Gordimer", "Derek Walcott", "Toni Morrison", "Kenzaburō Ōe", "José Saramago", "Wisława Szymborska", "Dario Fo", "Günter Grass", "Gao Xingjian", "V.S. Naipaul", "Imre Kertész", "J.M. Coetzee", "Elfriede Jelinek", "Harold Pinter", "Orhan Pamuk", "Doris Lessing", "Jean-Marie Gustave Le Clézio", "Herta Müller", "Mario Vargas Llosa", "Tomas Tranströmer", "Mo Yan", "Alice Munro", "Patrick Modiano", "Svetlana Alexievich", "Bob Dylan", "Kazuo Ishiguro", "Olga Tokarczuk", "Peter Handke", "Louise Glück", "Abdulrazak Gurnah", "Annie Ernaux"]}
+{"SubjectEntity": "Sydney Peace Prize", "Relation": "awardWonBy", "ObjectEntities": ["Mary Robinson", "Desmond Tutu", "Muhammad Yunus", "William Deedes", "Robert Rubin", "Richard Falk", "Tony Judt", "Kofi Annan", "Irene Khan", "Stephen Smith", "Mary Kaldor", "Tony Blair", "Hu Jintao", "Fidel Ramos", "Chandi Hodges", "Malcolm Turnbull", "Malala Yousafzai", "Julian Burnside", "Tim Costello", "David Suzuki", "Patrick Gorman", "Andrew Wilkie", "David Malouf", "Australian Workers' Union", "Nelson Mandela", "Betty Williams", "Aung San Suu Kyi", "Arundhati Roy", "Noam Chomsky", "Jim Al Khalili", "Hans Blix", "Olara Otunnu", "Jeremy Greenstock", "Mairead Maguire", "Bryan Law", "Vandana Shiva", "Asma Jahangir", "Irom Sharmila Chanu", "Alicia Garza", "Patrisse Cullors", "Opal Tometi", "Colin Tudge", "Greta Thunberg", "The Black Lives Matter Global Network", "Juan Manuel Santos", "The Afghan Women's Network", "Morton H. Halperin", "Chai Ling", "John Pilger", "Tawakkol Karman", "Eve Ensler", "Chandra Muzaffar", "The Quartet on the Middle East", "George Galloway", "George Gabriel Yeo", "The Rainbow Family", "Maryam Monjazy", "Chandi Prasad Bhatt", "Chien Chung Pei", "Riz Ahmed", "Mairi Maclean", "Prempeh Asante", "Thomas Kariuki", "Robby Alcock"]}
+{"SubjectEntity": "Aga Khan Award for Architecture", "Relation": "awardWonBy", "ObjectEntities": ["Habib F. Aga Khan", "Fazlur Rahman Khan", "Muzharul Islam", "Charles Correa", "Nader Khalili", "Hassan Fathy", "Habib Fakhro", "Firuz Kazemzadeh", "Paul Andreu", "Le Corbusier", "Richard Rogers", "Fariborz Sahba", "Glenn Murcutt", "Emilio Ambasz", "Iñaki Abalos", "Aravena Alejandro", "Aldo Cibils", "Balkrishna Doshi", "Ahmed Abouelazm", "Abdul Rand", "Lina Bo Bardi", "Sou Fujimoto", "SelgasCano", "David Chipperfield", "Karamuk Kuo", "Rifat Chadirji", "Kisho Kurokawa", "Chakrabhand Posayakul", "Younes Deriche", "MASS Design", "Zaha Hadid"]}
+{"SubjectEntity": "Mark Twain Prize for American Humor", "Relation": "awardWonBy", "ObjectEntities": ["Richard Pryor", "Don Rickles", "Billy Crystal", "Ellen DeGeneres", "Bill Murray", "Steve Martin", "Neil Simon", "Tina Fey", "Albert Brooks", "Will Ferrell", "Eddie Murphy", "Amy Schumer", "Dave Chappelle", "Louis C.K.", "Kevin Hart", "Chris Rock", "Jane Lynch", "Hannah Gadsby", "Trevor Noah", "Wanda Sykes", "Jonathan Winters", "Carl Reiner", "Whoopi Goldberg", "Mort Sahl", "Sid Caesar", "David Frost", "Bob Newhart", "George Carlin", "Lorne Michaels", "Bill Cosby", "Dennis Miller", "Spike Lee", "Jerry Seinfeld"]}
+{"SubjectEntity": "iF product design award", "Relation": "awardWonBy", "ObjectEntities": ["Herbert H. A. Schmidt", "Richard Teutenberg", "Jürgen Walter", "Hans Gugelot", "Günter Rücker", "Dieter Rams", "Georg Trumpf", "BMW", "Braun", "Mercedes-Benz", "Porsche", "Jörg Schlaich", "AEG", "Siemens", "Schuco", "Wilhelm Wagenfeld", "Bosch", "Horsch", "Daimler-Benz", "Walter de Silva", "Stefan Sielaff", "Giorgetto Giugiaro", "Patrick Le Quément", "Leonardo Fioravanti", "Enrico Fumia", "Luciano Marabese", "David Lewis", "Studio 7.5", "Jonathan Ive", "Dieter Hanekom", "Seok-kyu Lee", "Torsten Valeur", "Hyeokjun Kim", "Charles Eames", "Ray Eames", "Michael Mauer", "Henrik Fisker", "Adrian van Hooydonk", "Andy Leung", "Adrian Lee", "Ian Callum", "Michael Macht", "Gorden Wagener", "Andreas Westphal", "Thomas Bürkle", "Thomas Schemera", "Klaus Bischoff", "Karim Habib", "Domagoj Dukec", "Sophie de Oliveira Barata", "Mattel", "Xiaomi", "Conair", "Hasselblad", "Nendo", "Stefan Sagmeister", "Apple", "Poltrona Frau", "Richard Sapper", "Fisker", "Samsung", "Giorgio Di Cicco", "Taro Okamoto", "Ronan Bouroullec"]}
+{"SubjectEntity": "TORM", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["Copenhagen Stock Exchange", "New York Stock Exchange"]}
+{"SubjectEntity": "Allgemeine Gold- und Silberscheideanstalt", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["Frankfurt Stock Exchange"]}
+{"SubjectEntity": "Bosch Engineering", "Relation": "companyTradesAtStockExchange", "ObjectEntities": []}
+{"SubjectEntity": "Entertainment One", "Relation": "companyTradesAtStockExchange", "ObjectEntities": []}
+{"SubjectEntity": "WORLD FLEX PUBLIC COMPANY LIMITED", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["Stock Exchange of Thailand", "OTC Markets Group"]}
+{"SubjectEntity": "Tucows", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["Toronto Stock Exchange", "OTC Markets Group"]}
+{"SubjectEntity": "Shaw Communications", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["Toronto Stock Exchange"]}
 {"SubjectEntity": "Herbert Kannegiesser GmbH", "Relation": "companyTradesAtStockExchange", "ObjectEntities": []}
-{"SubjectEntity": "Bridgestone", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["Tokyo Stock Exchange", "New York Stock Exchange", "Euronext Amsterdam"]}
+{"SubjectEntity": "Bridgestone", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["Tokyo Stock Exchange", "Osaka Securities Exchange", "OTC Markets Group"]}
 {"SubjectEntity": "Chinlink International Holdings Limited", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["Hong Kong Stock Exchange"]}
 {"SubjectEntity": "Groupon", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["New York Stock Exchange", "Nasdaq"]}
 {"SubjectEntity": "Color Line", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["Oslo Stock Exchange"]}
-{"SubjectEntity": "ITE Group", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["London Stock Exchange"]}
-{"SubjectEntity": "Isar Aerospace", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["Frankfurt Stock Exchange"]}
-{"SubjectEntity": "SSE Composite Index", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["Shanghai Stock Exchange"]}
+{"SubjectEntity": "ITE Group", "Relation": "companyTradesAtStockExchange", "ObjectEntities": []}
+{"SubjectEntity": "Isar Aerospace", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["Frankfurt Stock Exchange", "OTC Markets Group"]}
+{"SubjectEntity": "SSE Composite Index", "Relation": "companyTradesAtStockExchange", "ObjectEntities": []}
 {"SubjectEntity": "Lürssen", "Relation": "companyTradesAtStockExchange", "ObjectEntities": []}
-{"SubjectEntity": "Jutal Offshore Oil Services Limited", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["Hong Kong Stock Exchange", "Shanghai Stock Exchange"]}
-{"SubjectEntity": "Bourns, Inc.", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["New York Stock Exchange", "OTC Markets Group"]}
+{"SubjectEntity": "Jutal Offshore Oil Services Limited", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["Hong Kong Stock Exchange"]}
+{"SubjectEntity": "Bourns, Inc.", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["OTC Markets Group", "New York Stock Exchange"]}
 {"SubjectEntity": "Simon Property Group", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["New York Stock Exchange", "Frankfurt Stock Exchange"]}
-{"SubjectEntity": "Cummins", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["New York Stock Exchange", "Nasdaq"]}
+{"SubjectEntity": "Cummins", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["New York Stock Exchange"]}
 {"SubjectEntity": "Patagonia Bank", "Relation": "companyTradesAtStockExchange", "ObjectEntities": []}
 {"SubjectEntity": "Community Health Systems", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["New York Stock Exchange"]}
-{"SubjectEntity": "Centracom", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["OTC Markets Group"]}
+{"SubjectEntity": "Centracom", "Relation": "companyTradesAtStockExchange", "ObjectEntities": []}
 {"SubjectEntity": "Makita", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["Tokyo Stock Exchange", "Osaka Securities Exchange", "OTC Markets Group"]}
 {"SubjectEntity": "Tekpro Steel", "Relation": "companyTradesAtStockExchange", "ObjectEntities": []}
 {"SubjectEntity": "CBS Corporation", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["New York Stock Exchange"]}
 {"SubjectEntity": "Caltagirone", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["Borsa Italiana"]}
 {"SubjectEntity": "AXA RON fund 2, otevřeny podilovy fond AXA investiční společnosti", "Relation": "companyTradesAtStockExchange", "ObjectEntities": []}
 {"SubjectEntity": "Syneron Medical", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["OTC Markets Group", "Tel Aviv Stock Exchange"]}
-{"SubjectEntity": "Land Warfare Resources Corporation", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["OTC Markets Group"]}
+{"SubjectEntity": "Land Warfare Resources Corporation", "Relation": "companyTradesAtStockExchange", "ObjectEntities": []}
 {"SubjectEntity": "United Microelectronics Corporation", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["Taiwan Stock Exchange", "New York Stock Exchange", "OTC Markets Group"]}
-{"SubjectEntity": "o.tel.o", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["Euronext Paris"]}
+{"SubjectEntity": "o.tel.o", "Relation": "companyTradesAtStockExchange", "ObjectEntities": []}
 {"SubjectEntity": "Clarisonic", "Relation": "companyTradesAtStockExchange", "ObjectEntities": []}
 {"SubjectEntity": "Hydro One", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["Toronto Stock Exchange"]}
-{"SubjectEntity": "Santander Group", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["London Stock Exchange", "New York Stock Exchange", "Euronext"]}
-{"SubjectEntity": "Zühlke Technology Group", "Relation": "companyTradesAtStockExchange", "ObjectEntities": []}
-{"SubjectEntity": "Planet Internet", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["B3", "New York Stock Exchange"]}
-{"SubjectEntity": "Bloomsbury Publishing", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["London Stock Exchange", "Alternative Investment Market of the London Stock Exchange"]}
-{"SubjectEntity": "Harley-Davidson", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["New York Stock Exchange", "Nasdaq"]}
+{"SubjectEntity": "Santander Group", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["London Stock Exchange", "New York Stock Exchange", "Euronext Amsterdam"]}
+{"SubjectEntity": "Zühlke Technology Group", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["SIX Swiss Exchange"]}
+{"SubjectEntity": "Planet Internet", "Relation": "companyTradesAtStockExchange", "ObjectEntities": []}
+{"SubjectEntity": "Bloomsbury Publishing", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["London Stock Exchange", "OTC Markets Group"]}
+{"SubjectEntity": "Harley-Davidson", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["New York Stock Exchange", "Frankfurt Stock Exchange"]}
 {"SubjectEntity": "Canadian National Railway", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["Toronto Stock Exchange", "New York Stock Exchange"]}
-{"SubjectEntity": "Ostindustrie", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["Frankfurt Stock Exchange"]}
+{"SubjectEntity": "Ostindustrie", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["Frankfurt Stock Exchange", "Börse Stuttgart"]}
 {"SubjectEntity": "Foxtel", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["Australian Securities Exchange"]}
-{"SubjectEntity": "Suzano Papel e Celulose", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["B3", "Euronext Amsterdam"]}
+{"SubjectEntity": "Suzano Papel e Celulose", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["New York Stock Exchange", "B3"]}
 {"SubjectEntity": "PQube", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["London Stock Exchange", "OTC Markets Group"]}
 {"SubjectEntity": "ASKLEPION-Trade", "Relation": "companyTradesAtStockExchange", "ObjectEntities": []}
 {"SubjectEntity": "La Pavoni", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["Borsa Italiana"]}
-{"SubjectEntity": "Enel", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["New York Stock Exchange", "Euronext Amsterdam", "Borsa Italiana", "SIX Swiss Exchange"]}
-{"SubjectEntity": "Keisei Electric Railway", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["Tokyo Stock Exchange", "Osaka Securities Exchange"]}
-{"SubjectEntity": "Versace", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["New York Stock Exchange", "London Stock Exchange"]}
+{"SubjectEntity": "Enel", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["New York Stock Exchange", "Euronext Milan", "Borsa Italiana"]}
+{"SubjectEntity": "Keisei Electric Railway", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["Tokyo Stock Exchange"]}
+{"SubjectEntity": "Versace", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["Hong Kong Stock Exchange", "London Stock Exchange"]}
 {"SubjectEntity": "Monongahela River Consolidated Coal and Coke Company", "Relation": "companyTradesAtStockExchange", "ObjectEntities": []}
 {"SubjectEntity": "Polaris Finance SICAV p.l.c. - Polaris Omega", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["Euronext Amsterdam", "SIX Swiss Exchange", "Borsa Italiana"]}
-{"SubjectEntity": "Uni-Bio Science Group Limited", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["Hong Kong Stock Exchange"]}
+{"SubjectEntity": "Uni-Bio Science Group Limited", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["Hong Kong Stock Exchange", "OTC Markets Group"]}
 {"SubjectEntity": "ASM International", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["Euronext Amsterdam"]}
 {"SubjectEntity": "FlexIT", "Relation": "companyTradesAtStockExchange", "ObjectEntities": []}
-{"SubjectEntity": "SAIC Motor", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["Shanghai Stock Exchange", "Hong Kong Stock Exchange"]}
+{"SubjectEntity": "SAIC Motor", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["Shanghai Stock Exchange", "Shenzhen Stock Exchange", "Hong Kong Stock Exchange"]}
 {"SubjectEntity": "Telrad Networks Ltd", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["Tel Aviv Stock Exchange"]}
 {"SubjectEntity": "Fenryll", "Relation": "companyTradesAtStockExchange", "ObjectEntities": []}
-{"SubjectEntity": "Quest Diagnostics", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["New York Stock Exchange"]}
-{"SubjectEntity": "CPFL Energia", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["B3", "New York Stock Exchange"]}
+{"SubjectEntity": "Quest Diagnostics", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["New York Stock Exchange", "Nasdaq"]}
+{"SubjectEntity": "CPFL Energia", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["B3", "OTC Markets Group"]}
 {"SubjectEntity": "Focus Media Holding", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["New York Stock Exchange", "Hong Kong Stock Exchange"]}
 {"SubjectEntity": "Alfred Sternjakob", "Relation": "companyTradesAtStockExchange", "ObjectEntities": []}
-{"SubjectEntity": "AT Compus", "Relation": "companyTradesAtStockExchange", "ObjectEntities": []}
-{"SubjectEntity": "Bank of Sicily", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["Borsa Italiana"]}
+{"SubjectEntity": "AT Compus", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["Frankfurt Stock Exchange", "OTC Markets Group"]}
+{"SubjectEntity": "Bank of Sicily", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["Borsa Italiana", "Euronext Amsterdam"]}
 {"SubjectEntity": "Compañía Española de Minas del Rif", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["Madrid Stock Exchange"]}
 {"SubjectEntity": "TEDDIES", "Relation": "companyTradesAtStockExchange", "ObjectEntities": []}
 {"SubjectEntity": "HD Korea Shipbuilding & Offshore Engineering", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["Korea Exchange"]}
 {"SubjectEntity": "Les Films Jean-Pierre Lefebvre", "Relation": "companyTradesAtStockExchange", "ObjectEntities": []}
-{"SubjectEntity": "Encompass Health", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["New York Stock Exchange", "Nasdaq"]}
+{"SubjectEntity": "Encompass Health", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["New York Stock Exchange", "American Stock Exchange"]}
 {"SubjectEntity": "TD Ameritrade", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["New York Stock Exchange", "OTC Markets Group"]}
 {"SubjectEntity": "Orlen Unipetrol", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["Prague Stock Exchange", "Warsaw Stock Exchange"]}
-{"SubjectEntity": "Silicon Laboratories", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["New York Stock Exchange", "NASDAQ"]}
+{"SubjectEntity": "Silicon Laboratories", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["Nasdaq"]}
 {"SubjectEntity": "A + Z Rišňovský, Halász", "Relation": "companyTradesAtStockExchange", "ObjectEntities": []}
-{"SubjectEntity": "Silicon Image", "Relation": "companyTradesAtStockExchange", "ObjectEntities": []}
-{"SubjectEntity": "Fairchild Semiconductor", "Relation": "companyTradesAtStockExchange", "ObjectEntities": []}
+{"SubjectEntity": "Silicon Image", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["New York Stock Exchange", "Nasdaq"]}
+{"SubjectEntity": "Fairchild Semiconductor", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["New York Stock Exchange", "Nasdaq"]}
 {"SubjectEntity": "United Aircraft Corporation (Russia)", "Relation": "companyTradesAtStockExchange", "ObjectEntities": []}
-{"SubjectEntity": "Vedanta Limited", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["Bombay Stock Exchange", "National Stock Exchange of India", "London Stock Exchange"]}
+{"SubjectEntity": "Vedanta Limited", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["Bombay Stock Exchange", "National Stock Exchange of India", "London Stock Exchange", "Hong Kong Stock Exchange", "New York Stock Exchange"]}
 {"SubjectEntity": "Aersud elicotteri", "Relation": "companyTradesAtStockExchange", "ObjectEntities": []}
 {"SubjectEntity": "AAC Technologies Holdings Inc", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["Hong Kong Stock Exchange", "Shanghai Stock Exchange"]}
-{"SubjectEntity": "Elkar", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["Euronext Amsterdam", "Borsa Italiana"]}
+{"SubjectEntity": "Elkar", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["Borsa de Madrid", "Euronext Amsterdam"]}
 {"SubjectEntity": "North Atlantic Refining", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["Toronto Stock Exchange"]}
 {"SubjectEntity": "Future plc", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["London Stock Exchange", "OTC Markets Group"]}
-{"SubjectEntity": "Linde Material Handling", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["New York Stock Exchange", "Frankfurt Stock Exchange"]}
+{"SubjectEntity": "Linde Material Handling", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["Frankfurt Stock Exchange", "SIX Swiss Exchange"]}
 {"SubjectEntity": "Gree Electric", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["Hong Kong Stock Exchange", "Shanghai Stock Exchange", "Shenzhen Stock Exchange"]}
 {"SubjectEntity": "Romaero", "Relation": "companyTradesAtStockExchange", "ObjectEntities": []}
-{"SubjectEntity": "Ōita Bank", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["Tokyo Stock Exchange", "Osaka Securities Exchange"]}
+{"SubjectEntity": "Ōita Bank", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["Tokyo Stock Exchange"]}
 {"SubjectEntity": "Regeneron Pharmaceuticals", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["New York Stock Exchange", "Nasdaq"]}
 {"SubjectEntity": "Rosneft", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["Moscow Exchange", "London Stock Exchange", "OTC Markets Group"]}
-{"SubjectEntity": "RusHydro", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["Moscow Exchange", "London Stock Exchange"]}
+{"SubjectEntity": "RusHydro", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["Moscow Exchange", "London Stock Exchange", "Euronext Amsterdam"]}
 {"SubjectEntity": "Tata Motors Ltd", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["Bombay Stock Exchange", "National Stock Exchange of India", "London Stock Exchange"]}
 {"SubjectEntity": "Khartsyzsk pipe plant", "Relation": "companyTradesAtStockExchange", "ObjectEntities": []}
 {"SubjectEntity": "Spotify Technology", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["New York Stock Exchange", "Nasdaq"]}
@@ -301,85 +301,85 @@
 {"SubjectEntity": "El Alami Group", "Relation": "companyTradesAtStockExchange", "ObjectEntities": []}
 {"SubjectEntity": "Verband der Anbieter von Telekommunikations- und Mehrwertdiensten", "Relation": "companyTradesAtStockExchange", "ObjectEntities": []}
 {"SubjectEntity": "Coca-Cola Amatil", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["Australian Securities Exchange", "New York Stock Exchange"]}
-{"SubjectEntity": "Okamoto Glass", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["Tokyo Stock Exchange", "Osaka Securities Exchange"]}
-{"SubjectEntity": "BioNTech", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["New York Stock Exchange", "Frankfurt Stock Exchange"]}
+{"SubjectEntity": "Okamoto Glass", "Relation": "companyTradesAtStockExchange", "ObjectEntities": []}
+{"SubjectEntity": "BioNTech", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["New York Stock Exchange", "Nasdaq", "Frankfurt Stock Exchange"]}
 {"SubjectEntity": "Vizas", "Relation": "companyTradesAtStockExchange", "ObjectEntities": []}
-{"SubjectEntity": "LG Display", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["Korea Exchange", "New York Stock Exchange"]}
+{"SubjectEntity": "LG Display", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["Korea Exchange", "OTC Markets Group"]}
 {"SubjectEntity": "STP plast", "Relation": "companyTradesAtStockExchange", "ObjectEntities": []}
-{"SubjectEntity": "Somalia", "Relation": "countryLandBordersCountry", "ObjectEntities": ["Djibouti", "Ethiopia", "Kenya", "South Sudan"]}
-{"SubjectEntity": "Montenegro", "Relation": "countryLandBordersCountry", "ObjectEntities": ["Bosnia and Herzegovina", "Croatia", "Serbia", "Albania", "Kosovo"]}
+{"SubjectEntity": "Somalia", "Relation": "countryLandBordersCountry", "ObjectEntities": ["Djibouti", "Ethiopia", "Kenya"]}
+{"SubjectEntity": "Montenegro", "Relation": "countryLandBordersCountry", "ObjectEntities": ["Bosnia and Herzegovina", "Croatia", "Serbia", "Albania"]}
 {"SubjectEntity": "Mozambique", "Relation": "countryLandBordersCountry", "ObjectEntities": ["Tanzania", "Malawi", "Zambia", "Zimbabwe", "South Africa", "Eswatini", "Botswana"]}
-{"SubjectEntity": "Bulgaria", "Relation": "countryLandBordersCountry", "ObjectEntities": ["Romania", "Serbia", "North Macedonia", "Greece", "Turkey"]}
+{"SubjectEntity": "Bulgaria", "Relation": "countryLandBordersCountry", "ObjectEntities": ["Greece", "North Macedonia", "Romania", "Serbia", "Turkey"]}
 {"SubjectEntity": "Burundi", "Relation": "countryLandBordersCountry", "ObjectEntities": ["Democratic Republic of the Congo", "Rwanda", "Tanzania", "Uganda"]}
-{"SubjectEntity": "Madagascar", "Relation": "countryLandBordersCountry", "ObjectEntities": ["Mozambique", "Malawi", "Zambia", "Tanzania", "Kenya", "Somalia"]}
-{"SubjectEntity": "Hungary", "Relation": "countryLandBordersCountry", "ObjectEntities": ["Austria", "Romania", "Serbia", "Slovakia", "Slovenia", "Ukraine", "Croatia"]}
-{"SubjectEntity": "Italy", "Relation": "countryLandBordersCountry", "ObjectEntities": ["Switzerland", "Austria", "Slovenia", "San Marino", "Monaco", "Andorra"]}
-{"SubjectEntity": "Lithuania", "Relation": "countryLandBordersCountry", "ObjectEntities": ["Belarus", "Latvia", "Poland"]}
-{"SubjectEntity": "Iceland", "Relation": "countryLandBordersCountry", "ObjectEntities": ["Norway", "Denmark"]}
+{"SubjectEntity": "Madagascar", "Relation": "countryLandBordersCountry", "ObjectEntities": ["Mozambique", "Malawi", "Zambia", "Tanzania"]}
+{"SubjectEntity": "Hungary", "Relation": "countryLandBordersCountry", "ObjectEntities": ["Austria", "Romania", "Serbia", "Croatia", "Slovenia", "Ukraine", "Slovakia"]}
+{"SubjectEntity": "Italy", "Relation": "countryLandBordersCountry", "ObjectEntities": ["Slovenia", "Austria", "Switzerland", "France", "Monaco", "San Marino", "Vatican City", "Montenegro", "Bosnia and Herzegovina", "Croatia"]}
+{"SubjectEntity": "Lithuania", "Relation": "countryLandBordersCountry", "ObjectEntities": ["Belarus", "Latvia", "Poland", "Russia"]}
+{"SubjectEntity": "Iceland", "Relation": "countryLandBordersCountry", "ObjectEntities": ["Norway"]}
 {"SubjectEntity": "Benin", "Relation": "countryLandBordersCountry", "ObjectEntities": ["Burkina Faso", "Niger", "Nigeria", "Togo"]}
 {"SubjectEntity": "North Macedonia", "Relation": "countryLandBordersCountry", "ObjectEntities": ["Albania", "Bulgaria", "Greece", "Kosovo", "Serbia"]}
 {"SubjectEntity": "United Kingdom", "Relation": "countryLandBordersCountry", "ObjectEntities": ["Ireland", "France", "Belgium", "Netherlands", "Germany", "Denmark"]}
-{"SubjectEntity": "India", "Relation": "countryLandBordersCountry", "ObjectEntities": ["Bhutan", "Nepal", "Bangladesh", "Pakistan", "China", "Myanmar", "Afghanistan"]}
+{"SubjectEntity": "India", "Relation": "countryLandBordersCountry", "ObjectEntities": ["Bhutan", "Nepal", "China", "Afghanistan", "Bangladesh", "Myanmar"]}
 {"SubjectEntity": "Bahrain", "Relation": "countryLandBordersCountry", "ObjectEntities": ["Saudi Arabia"]}
 {"SubjectEntity": "France", "Relation": "countryLandBordersCountry", "ObjectEntities": ["Andorra", "Belgium", "Germany", "Italy", "Luxembourg", "Monaco", "Spain", "Switzerland"]}
-{"SubjectEntity": "Morocco", "Relation": "countryLandBordersCountry", "ObjectEntities": ["Algeria", "Mauritania", "Western Sahara", "Spain"]}
+{"SubjectEntity": "Morocco", "Relation": "countryLandBordersCountry", "ObjectEntities": ["Algeria", "Western Sahara", "Mauritania", "Spain"]}
 {"SubjectEntity": "Cameroon", "Relation": "countryLandBordersCountry", "ObjectEntities": ["Chad", "Central African Republic", "Democratic Republic of the Congo", "Republic of the Congo", "Equatorial Guinea", "Nigeria"]}
-{"SubjectEntity": "Hong Kong", "Relation": "countryLandBordersCountry", "ObjectEntities": []}
-{"SubjectEntity": "Chad", "Relation": "countryLandBordersCountry", "ObjectEntities": ["Libya", "Sudan", "Central African Republic", "South Sudan", "Cameroon", "Nigeria", "Niger", "Algeria"]}
-{"SubjectEntity": "Papua New Guinea", "Relation": "countryLandBordersCountry", "ObjectEntities": ["Indonesia", "East Timor", "Solomon Islands", "Vanuatu", "Australia"]}
-{"SubjectEntity": "Libya", "Relation": "countryLandBordersCountry", "ObjectEntities": ["Algeria", "Chad", "Egypt", "Niger", "Sudan", "Tunisia"]}
-{"SubjectEntity": "South Korea", "Relation": "countryLandBordersCountry", "ObjectEntities": ["China", "Russia"]}
-{"SubjectEntity": "Switzerland", "Relation": "countryLandBordersCountry", "ObjectEntities": ["Italy", "France", "Germany", "Austria", "Liechtenstein", "Luxembourg", "Belgium"]}
-{"SubjectEntity": "Rwanda", "Relation": "countryLandBordersCountry", "ObjectEntities": ["Burundi", "Democratic Republic of the Congo", "Tanzania", "Uganda"]}
-{"SubjectEntity": "Sudan", "Relation": "countryLandBordersCountry", "ObjectEntities": ["Chad", "Central African Republic", "South Sudan", "Ethiopia", "Eritrea", "Democratic Republic of the Congo", "Uganda", "Republic of the Congo", "Libya", "Egypt"]}
-{"SubjectEntity": "Côte d'Ivoire", "Relation": "countryLandBordersCountry", "ObjectEntities": ["Burkina Faso", "Ghana", "Mali", "Liberia", "Guinea", "Guinea-Bissau"]}
+{"SubjectEntity": "Hong Kong", "Relation": "countryLandBordersCountry", "ObjectEntities": ["China"]}
+{"SubjectEntity": "Chad", "Relation": "countryLandBordersCountry", "ObjectEntities": ["Libya", "Sudan", "Central African Republic", "South Sudan", "Cameroon", "Niger", "Nigeria"]}
+{"SubjectEntity": "Papua New Guinea", "Relation": "countryLandBordersCountry", "ObjectEntities": ["Indonesia", "East Timor"]}
+{"SubjectEntity": "Libya", "Relation": "countryLandBordersCountry", "ObjectEntities": ["Chad", "Egypt", "Algeria", "Tunisia", "Niger", "Sudan"]}
+{"SubjectEntity": "South Korea", "Relation": "countryLandBordersCountry", "ObjectEntities": ["China", "North Korea"]}
+{"SubjectEntity": "Switzerland", "Relation": "countryLandBordersCountry", "ObjectEntities": ["Italy", "France", "Germany", "Austria", "Liechtenstein", "Luxembourg", "Monaco"]}
+{"SubjectEntity": "Rwanda", "Relation": "countryLandBordersCountry", "ObjectEntities": ["Democratic Republic of the Congo", "Tanzania", "Uganda", "Burundi"]}
+{"SubjectEntity": "Sudan", "Relation": "countryLandBordersCountry", "ObjectEntities": ["Chad", "Central African Republic", "South Sudan", "Ethiopia", "Eritrea", "Egypt", "Libya"]}
+{"SubjectEntity": "Côte d'Ivoire", "Relation": "countryLandBordersCountry", "ObjectEntities": ["Ghana", "Mali", "Liberia", "Guinea"]}
 {"SubjectEntity": "Sri Lanka", "Relation": "countryLandBordersCountry", "ObjectEntities": ["India"]}
-{"SubjectEntity": "United States", "Relation": "countryLandBordersCountry", "ObjectEntities": ["Canada", "Mexico", "Russia"]}
-{"SubjectEntity": "Austria", "Relation": "countryLandBordersCountry", "ObjectEntities": ["Czech Republic", "Germany", "Hungary", "Slovakia", "Slovenia", "Liechtenstein", "Italy"]}
+{"SubjectEntity": "United States", "Relation": "countryLandBordersCountry", "ObjectEntities": ["Canada", "Mexico", "Belize", "Guatemala"]}
+{"SubjectEntity": "Austria", "Relation": "countryLandBordersCountry", "ObjectEntities": ["Czech Republic", "Germany", "Hungary", "Liechtenstein", "Slovakia", "Slovenia", "Switzerland", "Italy"]}
 {"SubjectEntity": "Senegal", "Relation": "countryLandBordersCountry", "ObjectEntities": ["Guinea", "Guinea-Bissau", "Mali", "Mauritania"]}
 {"SubjectEntity": "South Sudan", "Relation": "countryLandBordersCountry", "ObjectEntities": ["Central African Republic", "Democratic Republic of the Congo", "Ethiopia", "Kenya", "Sudan", "Uganda"]}
-{"SubjectEntity": "Brazil", "Relation": "countryLandBordersCountry", "ObjectEntities": ["Bolivia", "Paraguay", "Argentina", "Uruguay", "Peru", "Colombia", "Venezuela", "Guyana", "Suriname", "French Guiana"]}
+{"SubjectEntity": "Brazil", "Relation": "countryLandBordersCountry", "ObjectEntities": ["Bolivia", "Paraguay", "Argentina", "Uruguay", "Guyana", "Suriname", "Venezuela", "Colombia", "Peru"]}
 {"SubjectEntity": "Kuwait", "Relation": "countryLandBordersCountry", "ObjectEntities": ["Iraq", "Saudi Arabia"]}
-{"SubjectEntity": "Japan", "Relation": "countryLandBordersCountry", "ObjectEntities": ["Russia", "China", "North Korea"]}
+{"SubjectEntity": "Japan", "Relation": "countryLandBordersCountry", "ObjectEntities": ["Russia", "North Korea", "South Korea"]}
 {"SubjectEntity": "Jamaica", "Relation": "countryLandBordersCountry", "ObjectEntities": ["Haiti"]}
-{"SubjectEntity": "Guatemala", "Relation": "countryLandBordersCountry", "ObjectEntities": ["Belize", "El Salvador", "Honduras", "Mexico", "Nicaragua"]}
-{"SubjectEntity": "Democratic Republic of the Congo", "Relation": "countryLandBordersCountry", "ObjectEntities": ["Angola", "Burundi", "Central African Republic", "Republic of the Congo", "Rwanda", "South Sudan", "Tanzania", "Uganda", "Zambia", "Zimbabwe"]}
-{"SubjectEntity": "People's Republic of China", "Relation": "countryLandBordersCountry", "ObjectEntities": ["Afghanistan", "Bhutan", "India", "Kazakhstan", "North Korea", "Kyrgyzstan", "Laos", "Mongolia", "Nepal", "Pakistan", "Russia", "Tajikistan", "Vietnam"]}
-{"SubjectEntity": "Algeria", "Relation": "countryLandBordersCountry", "ObjectEntities": ["Libya", "Tunisia", "Mauritania", "Mali", "Niger", "Chad"]}
+{"SubjectEntity": "Guatemala", "Relation": "countryLandBordersCountry", "ObjectEntities": ["Mexico", "Belize", "Honduras", "El Salvador", "Nicaragua"]}
+{"SubjectEntity": "Democratic Republic of the Congo", "Relation": "countryLandBordersCountry", "ObjectEntities": ["Angola", "Burundi", "Central African Republic", "Republic of the Congo", "Rwanda", "South Sudan", "Tanzania", "Uganda"]}
+{"SubjectEntity": "People's Republic of China", "Relation": "countryLandBordersCountry", "ObjectEntities": ["Afghanistan", "Bhutan", "India", "Kazakhstan", "Kyrgyzstan", "Laos", "Mongolia", "Nepal", "North Korea", "Pakistan", "Russia", "Tajikistan", "Vietnam"]}
+{"SubjectEntity": "Algeria", "Relation": "countryLandBordersCountry", "ObjectEntities": ["Libya", "Tunisia", "Mali", "Niger", "Mauritania", "Morocco"]}
 {"SubjectEntity": "Honduras", "Relation": "countryLandBordersCountry", "ObjectEntities": ["Guatemala", "El Salvador", "Nicaragua"]}
 {"SubjectEntity": "Saint Kitts and Nevis", "Relation": "countryLandBordersCountry", "ObjectEntities": []}
 {"SubjectEntity": "Laos", "Relation": "countryLandBordersCountry", "ObjectEntities": ["China", "Myanmar", "Thailand", "Cambodia", "Vietnam"]}
-{"SubjectEntity": "El Salvador", "Relation": "countryLandBordersCountry", "ObjectEntities": ["Guatemala", "Honduras", "Nicaragua"]}
+{"SubjectEntity": "El Salvador", "Relation": "countryLandBordersCountry", "ObjectEntities": ["Guatemala", "Honduras"]}
 {"SubjectEntity": "Czech Republic", "Relation": "countryLandBordersCountry", "ObjectEntities": ["Austria", "Germany", "Poland", "Slovakia"]}
 {"SubjectEntity": "Palau", "Relation": "countryLandBordersCountry", "ObjectEntities": []}
-{"SubjectEntity": "Kyrgyzstan", "Relation": "countryLandBordersCountry", "ObjectEntities": ["China", "Kazakhstan", "Tajikistan", "Uzbekistan"]}
-{"SubjectEntity": "Mali", "Relation": "countryLandBordersCountry", "ObjectEntities": ["Algeria", "Burkina Faso", "Chad", "Mauritania", "Niger", "Guinea", "Côte d'Ivoire", "Senegal", "Libya"]}
-{"SubjectEntity": "Slovakia", "Relation": "countryLandBordersCountry", "ObjectEntities": ["Czech Republic", "Poland", "Ukraine", "Hungary", "Austria", "Slovenia", "Croatia"]}
-{"SubjectEntity": "Federated States of Micronesia", "Relation": "countryLandBordersCountry", "ObjectEntities": ["Palau"]}
-{"SubjectEntity": "Slovenia", "Relation": "countryLandBordersCountry", "ObjectEntities": ["Austria", "Croatia", "Hungary", "Italy"]}
-{"SubjectEntity": "Trinidad and Tobago", "Relation": "countryLandBordersCountry", "ObjectEntities": []}
-{"SubjectEntity": "Nauru", "Relation": "countryLandBordersCountry", "ObjectEntities": []}
+{"SubjectEntity": "Kyrgyzstan", "Relation": "countryLandBordersCountry", "ObjectEntities": ["China", "Kazakhstan", "Tajikistan", "Uzbekistan", "Afghanistan"]}
+{"SubjectEntity": "Mali", "Relation": "countryLandBordersCountry", "ObjectEntities": ["Algeria", "Burkina Faso", "Chad", "Mauritania", "Niger"]}
+{"SubjectEntity": "Slovakia", "Relation": "countryLandBordersCountry", "ObjectEntities": ["Austria", "Czech Republic", "Germany", "Poland", "Ukraine", "Hungary"]}
+{"SubjectEntity": "Federated States of Micronesia", "Relation": "countryLandBordersCountry", "ObjectEntities": ["Papua New Guinea"]}
+{"SubjectEntity": "Slovenia", "Relation": "countryLandBordersCountry", "ObjectEntities": ["Austria", "Croatia", "Hungary", "Italy", "Serbia"]}
+{"SubjectEntity": "Trinidad and Tobago", "Relation": "countryLandBordersCountry", "ObjectEntities": ["Venezuela"]}
+{"SubjectEntity": "Nauru", "Relation": "countryLandBordersCountry", "ObjectEntities": ["Australia"]}
 {"SubjectEntity": "South Africa", "Relation": "countryLandBordersCountry", "ObjectEntities": ["Namibia", "Botswana", "Zimbabwe", "Mozambique", "Eswatini", "Lesotho"]}
 {"SubjectEntity": "San Marino", "Relation": "countryLandBordersCountry", "ObjectEntities": ["Italy"]}
-{"SubjectEntity": "Thailand", "Relation": "countryLandBordersCountry", "ObjectEntities": ["Laos", "Myanmar", "Cambodia", "Malaysia"]}
-{"SubjectEntity": "Yemen", "Relation": "countryLandBordersCountry", "ObjectEntities": ["Saudi Arabia", "Oman", "Djibouti"]}
-{"SubjectEntity": "Portugal", "Relation": "countryLandBordersCountry", "ObjectEntities": ["Spain", "Gibraltar", "Andorra", "France", "Switzerland", "Italy"]}
-{"SubjectEntity": "Kosovo", "Relation": "countryLandBordersCountry", "ObjectEntities": ["Albania", "Bulgaria", "North Macedonia", "Montenegro", "Serbia"]}
-{"SubjectEntity": "Iran", "Relation": "countryLandBordersCountry", "ObjectEntities": ["Armenia", "Azerbaijan", "Pakistan", "Turkey", "Turkmenistan", "Iraq", "Kuwait", "United Arab Emirates", "Oman"]}
+{"SubjectEntity": "Thailand", "Relation": "countryLandBordersCountry", "ObjectEntities": ["Laos", "Myanmar", "Cambodia"]}
+{"SubjectEntity": "Yemen", "Relation": "countryLandBordersCountry", "ObjectEntities": ["Saudi Arabia", "Oman"]}
+{"SubjectEntity": "Portugal", "Relation": "countryLandBordersCountry", "ObjectEntities": ["Spain", "Andorra"]}
+{"SubjectEntity": "Kosovo", "Relation": "countryLandBordersCountry", "ObjectEntities": ["Albania", "Macedonia", "Montenegro", "Serbia", "Bulgaria"]}
+{"SubjectEntity": "Iran", "Relation": "countryLandBordersCountry", "ObjectEntities": ["Armenia", "Azerbaijan", "Afghanistan", "Pakistan", "Turkey", "Iraq", "Turkmenistan", "Kuwait", "United Arab Emirates", "Oman"]}
 {"SubjectEntity": "Peru", "Relation": "countryLandBordersCountry", "ObjectEntities": ["Ecuador", "Colombia", "Brazil", "Bolivia", "Chile"]}
 {"SubjectEntity": "Ghana", "Relation": "countryLandBordersCountry", "ObjectEntities": ["Burkina Faso", "Côte d'Ivoire", "Togo"]}
 {"SubjectEntity": "Sweden", "Relation": "countryLandBordersCountry", "ObjectEntities": ["Norway", "Finland", "Russia"]}
-{"SubjectEntity": "Egypt", "Relation": "countryLandBordersCountry", "ObjectEntities": ["Libya", "Sudan", "South Sudan", "Ethiopia", "Eritrea", "Israel", "Jordan", "Saudi Arabia"]}
-{"SubjectEntity": "Zambia", "Relation": "countryLandBordersCountry", "ObjectEntities": ["Angola", "Botswana", "Democratic Republic of the Congo", "Malawi", "Mozambique", "Namibia", "Tanzania", "Zimbabwe"]}
+{"SubjectEntity": "Egypt", "Relation": "countryLandBordersCountry", "ObjectEntities": ["Libya", "Sudan", "Israel", "Jordan", "Saudi Arabia"]}
+{"SubjectEntity": "Zambia", "Relation": "countryLandBordersCountry", "ObjectEntities": ["Angola", "Democratic Republic of the Congo", "Malawi", "Mozambique", "Namibia", "Tanzania", "Zimbabwe"]}
 {"SubjectEntity": "Azerbaijan", "Relation": "countryLandBordersCountry", "ObjectEntities": ["Armenia", "Georgia", "Iran", "Russia", "Turkey"]}
 {"SubjectEntity": "Angola", "Relation": "countryLandBordersCountry", "ObjectEntities": ["Democratic Republic of the Congo", "Zambia", "Namibia", "Botswana"]}
-{"SubjectEntity": "Ad Gerritsen", "Relation": "personHasCityOfDeath", "ObjectEntities": []}
+{"SubjectEntity": "Ad Gerritsen", "Relation": "personHasCityOfDeath", "ObjectEntities": ["Amsterdam"]}
 {"SubjectEntity": "Mircea Costache II", "Relation": "personHasCityOfDeath", "ObjectEntities": []}
 {"SubjectEntity": "Kamal Əhmədov", "Relation": "personHasCityOfDeath", "ObjectEntities": []}
 {"SubjectEntity": "Maciej Moszew", "Relation": "personHasCityOfDeath", "ObjectEntities": []}
 {"SubjectEntity": "Edward K. Reedy", "Relation": "personHasCityOfDeath", "ObjectEntities": []}
 {"SubjectEntity": "Viktor Savinykh", "Relation": "personHasCityOfDeath", "ObjectEntities": []}
-{"SubjectEntity": "Jan Sandorski", "Relation": "personHasCityOfDeath", "ObjectEntities": ["Kraków"]}
+{"SubjectEntity": "Jan Sandorski", "Relation": "personHasCityOfDeath", "ObjectEntities": []}
 {"SubjectEntity": "Hans-Otto Wilhelm", "Relation": "personHasCityOfDeath", "ObjectEntities": ["Berlin"]}
 {"SubjectEntity": "Lajos Cs. Németh", "Relation": "personHasCityOfDeath", "ObjectEntities": []}
 {"SubjectEntity": "Gerard J. Foschini", "Relation": "personHasCityOfDeath", "ObjectEntities": []}
@@ -396,17 +396,17 @@
 {"SubjectEntity": "Gilles Villemure", "Relation": "personHasCityOfDeath", "ObjectEntities": []}
 {"SubjectEntity": "Anatoly Pavlenko", "Relation": "personHasCityOfDeath", "ObjectEntities": []}
 {"SubjectEntity": "Yury Yershov", "Relation": "personHasCityOfDeath", "ObjectEntities": ["Moscow"]}
-{"SubjectEntity": "Denis Law", "Relation": "personHasCityOfDeath", "ObjectEntities": ["Jaffa"]}
+{"SubjectEntity": "Denis Law", "Relation": "personHasCityOfDeath", "ObjectEntities": ["Eastbourne"]}
 {"SubjectEntity": "James L. Brooks", "Relation": "personHasCityOfDeath", "ObjectEntities": []}
 {"SubjectEntity": "Alevtina Fedulova", "Relation": "personHasCityOfDeath", "ObjectEntities": ["Moscow"]}
 {"SubjectEntity": "Giorgi Shkhvatsabaya", "Relation": "personHasCityOfDeath", "ObjectEntities": []}
 {"SubjectEntity": "Robby Müller", "Relation": "personHasCityOfDeath", "ObjectEntities": ["Amsterdam"]}
 {"SubjectEntity": "Claudie Hunzinger", "Relation": "personHasCityOfDeath", "ObjectEntities": []}
-{"SubjectEntity": "Imre Kozma", "Relation": "personHasCityOfDeath", "ObjectEntities": ["Budapest"]}
-{"SubjectEntity": "Lothar de Maizière", "Relation": "personHasCityOfDeath", "ObjectEntities": []}
+{"SubjectEntity": "Imre Kozma", "Relation": "personHasCityOfDeath", "ObjectEntities": []}
+{"SubjectEntity": "Lothar de Maizière", "Relation": "personHasCityOfDeath", "ObjectEntities": ["Potsdam"]}
 {"SubjectEntity": "Bohumil Doležal", "Relation": "personHasCityOfDeath", "ObjectEntities": ["Prague"]}
 {"SubjectEntity": "Bruce Chatwin", "Relation": "personHasCityOfDeath", "ObjectEntities": ["Nice"]}
-{"SubjectEntity": "George A. Romero", "Relation": "personHasCityOfDeath", "ObjectEntities": ["Sarasota"]}
+{"SubjectEntity": "George A. Romero", "Relation": "personHasCityOfDeath", "ObjectEntities": ["Toronto"]}
 {"SubjectEntity": "Jean-Paul Proust", "Relation": "personHasCityOfDeath", "ObjectEntities": ["Paris"]}
 {"SubjectEntity": "Gao Xingjian", "Relation": "personHasCityOfDeath", "ObjectEntities": []}
 {"SubjectEntity": "Tony Tan Keng Yam", "Relation": "personHasCityOfDeath", "ObjectEntities": []}
@@ -415,7 +415,7 @@
 {"SubjectEntity": "Antonio Brack Egg", "Relation": "personHasCityOfDeath", "ObjectEntities": []}
 {"SubjectEntity": "Anatolii Bondarchuk", "Relation": "personHasCityOfDeath", "ObjectEntities": ["Moscow"]}
 {"SubjectEntity": "Małgorzata Szpakowska", "Relation": "personHasCityOfDeath", "ObjectEntities": []}
-{"SubjectEntity": "Mary Ellen Mark", "Relation": "personHasCityOfDeath", "ObjectEntities": ["Bologna"]}
+{"SubjectEntity": "Mary Ellen Mark", "Relation": "personHasCityOfDeath", "ObjectEntities": ["San Francisco"]}
 {"SubjectEntity": "Krishnam Raju", "Relation": "personHasCityOfDeath", "ObjectEntities": []}
 {"SubjectEntity": "Petru Lucinschi", "Relation": "personHasCityOfDeath", "ObjectEntities": []}
 {"SubjectEntity": "Yüksel Pazarkaya", "Relation": "personHasCityOfDeath", "ObjectEntities": []}
@@ -432,7 +432,7 @@
 {"SubjectEntity": "Herbie Hancock", "Relation": "personHasCityOfDeath", "ObjectEntities": []}
 {"SubjectEntity": "Brian David Josephson", "Relation": "personHasCityOfDeath", "ObjectEntities": []}
 {"SubjectEntity": "Friedel Rausch", "Relation": "personHasCityOfDeath", "ObjectEntities": ["Munich"]}
-{"SubjectEntity": "Helga Reidemeister", "Relation": "personHasCityOfDeath", "ObjectEntities": ["Kiel"]}
+{"SubjectEntity": "Helga Reidemeister", "Relation": "personHasCityOfDeath", "ObjectEntities": ["Berlin"]}
 {"SubjectEntity": "Jim Roberts (ice hockey, born 1940)", "Relation": "personHasCityOfDeath", "ObjectEntities": []}
 {"SubjectEntity": "Alexei Fridman", "Relation": "personHasCityOfDeath", "ObjectEntities": []}
 {"SubjectEntity": "Petru Gherghel", "Relation": "personHasCityOfDeath", "ObjectEntities": []}
@@ -446,14 +446,14 @@
 {"SubjectEntity": "Nancy Pelosi", "Relation": "personHasCityOfDeath", "ObjectEntities": []}
 {"SubjectEntity": "Vladimir Zhitlov", "Relation": "personHasCityOfDeath", "ObjectEntities": []}
 {"SubjectEntity": "Katalin Sólyom", "Relation": "personHasCityOfDeath", "ObjectEntities": []}
-{"SubjectEntity": "Claude Piard", "Relation": "personHasCityOfDeath", "ObjectEntities": ["Strasbourg"]}
+{"SubjectEntity": "Claude Piard", "Relation": "personHasCityOfDeath", "ObjectEntities": []}
 {"SubjectEntity": "Vladimir (Ikim)", "Relation": "personHasCityOfDeath", "ObjectEntities": []}
-{"SubjectEntity": "Haing S. Ngor", "Relation": "personHasCityOfDeath", "ObjectEntities": ["New York City"]}
+{"SubjectEntity": "Haing S. Ngor", "Relation": "personHasCityOfDeath", "ObjectEntities": ["Los Angeles"]}
 {"SubjectEntity": "Helmut Denk", "Relation": "personHasCityOfDeath", "ObjectEntities": []}
 {"SubjectEntity": "Don Mischer", "Relation": "personHasCityOfDeath", "ObjectEntities": []}
 {"SubjectEntity": "Betty Elizalde", "Relation": "personHasCityOfDeath", "ObjectEntities": []}
 {"SubjectEntity": "J. H. Binford Peay III", "Relation": "personHasCityOfDeath", "ObjectEntities": []}
-{"SubjectEntity": "Peter Cartwright (lawyer)", "Relation": "personHasCityOfDeath", "ObjectEntities": ["Boonville"]}
+{"SubjectEntity": "Peter Cartwright (lawyer)", "Relation": "personHasCityOfDeath", "ObjectEntities": ["New Salem"]}
 {"SubjectEntity": "Jean Ichbiah", "Relation": "personHasCityOfDeath", "ObjectEntities": ["Paris"]}
 {"SubjectEntity": "Murali Mohan", "Relation": "personHasCityOfDeath", "ObjectEntities": []}
 {"SubjectEntity": "Mária Pozsonec", "Relation": "personHasCityOfDeath", "ObjectEntities": []}
@@ -468,8 +468,8 @@
 {"SubjectEntity": "Bob Mackie", "Relation": "personHasCityOfDeath", "ObjectEntities": []}
 {"SubjectEntity": "James E. Livingston", "Relation": "personHasCityOfDeath", "ObjectEntities": []}
 {"SubjectEntity": "Gillian Shephard", "Relation": "personHasCityOfDeath", "ObjectEntities": []}
-{"SubjectEntity": "Anson Chan", "Relation": "personHasCityOfDeath", "ObjectEntities": []}
+{"SubjectEntity": "Anson Chan", "Relation": "personHasCityOfDeath", "ObjectEntities": ["Hong Kong"]}
 {"SubjectEntity": "Uladzimir Basalyha", "Relation": "personHasCityOfDeath", "ObjectEntities": []}
 {"SubjectEntity": "Robert Saladrigas", "Relation": "personHasCityOfDeath", "ObjectEntities": []}
-{"SubjectEntity": "Janusz Kochanowski", "Relation": "personHasCityOfDeath", "ObjectEntities": ["Czarnolas"]}
+{"SubjectEntity": "Janusz Kochanowski", "Relation": "personHasCityOfDeath", "ObjectEntities": ["Wilno"]}
 {"SubjectEntity": "Svetlana Svetlichnaya", "Relation": "personHasCityOfDeath", "ObjectEntities": ["Moscow"]}

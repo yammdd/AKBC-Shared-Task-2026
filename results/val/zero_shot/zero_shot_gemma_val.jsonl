@@ -20,7 +20,7 @@
 {"SubjectEntity": "Hopen", "Relation": "hasArea", "ObjectEntities": ["15.4"]}
 {"SubjectEntity": "Lítla Dímun", "Relation": "hasArea", "ObjectEntities": ["15"]}
 {"SubjectEntity": "El Salvador", "Relation": "hasArea", "ObjectEntities": ["21040"]}
-{"SubjectEntity": "Coco Island", "Relation": "hasArea", "ObjectEntities": ["15.4"]}
+{"SubjectEntity": "Cocos Island, Costa Rica", "Relation": "hasArea", "ObjectEntities": ["97"]}
 {"SubjectEntity": "Leros", "Relation": "hasArea", "ObjectEntities": ["5556"]}
 {"SubjectEntity": "Vänern", "Relation": "hasArea", "ObjectEntities": ["5556"]}
 {"SubjectEntity": "Île Saint-Paul", "Relation": "hasArea", "ObjectEntities": ["15"]}
@@ -36,7 +36,7 @@
 {"SubjectEntity": "Ayon Island", "Relation": "hasArea", "ObjectEntities": ["15.4"]}
 {"SubjectEntity": "Misool Island", "Relation": "hasArea", "ObjectEntities": ["5556"]}
 {"SubjectEntity": "Crete", "Relation": "hasArea", "ObjectEntities": ["8336"]}
-{"SubjectEntity": "Basque Country", "Relation": "hasArea", "ObjectEntities": ["20.946"]}
+{"SubjectEntity": "Basque Country (greater region)", "Relation": "hasArea", "ObjectEntities": ["20.347"]}
 {"SubjectEntity": "Margarita Island", "Relation": "hasArea", "ObjectEntities": ["1540"]}
 {"SubjectEntity": "Terceira Island", "Relation": "hasArea", "ObjectEntities": ["5556"]}
 {"SubjectEntity": "İmralı", "Relation": "hasArea", "ObjectEntities": ["15.4"]}
@@ -45,20 +45,20 @@
 {"SubjectEntity": "Lake Wörther", "Relation": "hasArea", "ObjectEntities": ["15.4"]}
 {"SubjectEntity": "Lewis and Harris", "Relation": "hasArea", "ObjectEntities": ["5556"]}
 {"SubjectEntity": "Tortola", "Relation": "hasArea", "ObjectEntities": ["5556"]}
-{"SubjectEntity": "San Michele", "Relation": "hasArea", "ObjectEntities": ["15.4"]}
+{"SubjectEntity": "Isola di San Michele", "Relation": "hasArea", "ObjectEntities": ["1.5"]}
 {"SubjectEntity": "Rügen", "Relation": "hasArea", "ObjectEntities": ["926"]}
 {"SubjectEntity": "Dongting Lake", "Relation": "hasArea", "ObjectEntities": ["5556"]}
 {"SubjectEntity": "Flinders Island", "Relation": "hasArea", "ObjectEntities": ["1540"]}
 {"SubjectEntity": "Lake Zaysan", "Relation": "hasArea", "ObjectEntities": ["5556"]}
 {"SubjectEntity": "Hong Kong Island", "Relation": "hasArea", "ObjectEntities": ["110.9"]}
-{"SubjectEntity": "Lake Prespa", "Relation": "hasArea", "ObjectEntities": ["5556"]}
+{"SubjectEntity": "Great Prespa Lake", "Relation": "hasArea", "ObjectEntities": ["5556"]}
 {"SubjectEntity": "Seram", "Relation": "hasArea", "ObjectEntities": ["5556"]}
 {"SubjectEntity": "Djurgården", "Relation": "hasArea", "ObjectEntities": ["278"]}
 {"SubjectEntity": "Eysturoy", "Relation": "hasArea", "ObjectEntities": ["5556"]}
 {"SubjectEntity": "Seychelles", "Relation": "hasArea", "ObjectEntities": ["455"]}
 {"SubjectEntity": "Fuerteventura", "Relation": "hasArea", "ObjectEntities": ["1560"]}
 {"SubjectEntity": "Khortytsia", "Relation": "hasArea", "ObjectEntities": ["5556"]}
-{"SubjectEntity": "Yell", "Relation": "hasArea", "ObjectEntities": ["5556"]}
+{"SubjectEntity": "Yell", "Relation": "hasArea", "ObjectEntities": ["15.4"]}
 {"SubjectEntity": "Island of Ireland", "Relation": "hasArea", "ObjectEntities": ["84360"]}
 {"SubjectEntity": "Lake Eğirdir", "Relation": "hasArea", "ObjectEntities": ["5556"]}
 {"SubjectEntity": "Kenya", "Relation": "hasArea", "ObjectEntities": ["580367"]}
@@ -77,7 +77,7 @@
 {"SubjectEntity": "Lake Bohinj", "Relation": "hasArea", "ObjectEntities": ["15.4"]}
 {"SubjectEntity": "Mafia Island", "Relation": "hasArea", "ObjectEntities": ["5556"]}
 {"SubjectEntity": "Borðoy", "Relation": "hasArea", "ObjectEntities": ["5556"]}
-{"SubjectEntity": "Mainland", "Relation": "hasArea", "ObjectEntities": ["15.4"]}
+{"SubjectEntity": "Mainland, Orkney", "Relation": "hasArea", "ObjectEntities": ["5556"]}
 {"SubjectEntity": "Lake Alakol", "Relation": "hasArea", "ObjectEntities": ["5556"]}
 {"SubjectEntity": "La Digue", "Relation": "hasArea", "ObjectEntities": ["15.4"]}
 {"SubjectEntity": "Costa Rica", "Relation": "hasArea", "ObjectEntities": ["51100"]}
@@ -92,18 +92,17 @@
 {"SubjectEntity": "Maldives", "Relation": "hasArea", "ObjectEntities": ["298"]}
 {"SubjectEntity": "Markermeer", "Relation": "hasArea", "ObjectEntities": ["154"]}
 {"SubjectEntity": "Ambrym", "Relation": "hasArea", "ObjectEntities": ["5556"]}
-{"SubjectEntity": "Lough Erne", "Relation": "hasArea", "ObjectEntities": ["5556"]}
+{"SubjectEntity": "Lower Lough Erne", "Relation": "hasArea", "ObjectEntities": ["5556"]}
 {"SubjectEntity": "Santorini", "Relation": "hasArea", "ObjectEntities": ["556"]}
 {"SubjectEntity": "Maui", "Relation": "hasArea", "ObjectEntities": ["1883"]}
-{"SubjectEntity": "Grande Terre", "Relation": "hasArea", "ObjectEntities": ["1542"]}
+{"SubjectEntity": "Grande Terre (New Caledonia)", "Relation": "hasArea", "ObjectEntities": ["18576"]}
 {"SubjectEntity": "Nusa Penida", "Relation": "hasArea", "ObjectEntities": ["5556"]}
 {"SubjectEntity": "Belgium", "Relation": "hasArea", "ObjectEntities": ["30528"]}
 {"SubjectEntity": "Estádio Gileno de Carli in Pernambuco", "Relation": "hasCapacity", "ObjectEntities": ["40000"]}
-{"SubjectEntity": "University Stadium in Georgia", "Relation": "hasCapacity", "ObjectEntities": ["92746"]}
 {"SubjectEntity": "Bakhshi Stadium in Srinagar", "Relation": "hasCapacity", "ObjectEntities": ["30000"]}
 {"SubjectEntity": "Melaleuca Field in Idaho", "Relation": "hasCapacity", "ObjectEntities": ["5000"]}
 {"SubjectEntity": "Cove Road Stadium in Ontario", "Relation": "hasCapacity", "ObjectEntities": ["5000"]}
-{"SubjectEntity": "Brookvale Oval in New South Wales", "Relation": "hasCapacity", "ObjectEntities": ["10500"]}
+{"SubjectEntity": "Brookvale Oval in New South Wales", "Relation": "hasCapacity", "ObjectEntities": ["10000"]}
 {"SubjectEntity": "Baker Bowl in Philadelphia", "Relation": "hasCapacity", "ObjectEntities": ["10000"]}
 {"SubjectEntity": "Jinshan Sports Centre in Shanghai", "Relation": "hasCapacity", "ObjectEntities": ["18000"]}
 {"SubjectEntity": "Nuevo Estadio Azul in Mexico City", "Relation": "hasCapacity", "ObjectEntities": ["55000"]}
@@ -133,7 +132,7 @@
 {"SubjectEntity": "Pompano Beach Municipal Stadium in Florida", "Relation": "hasCapacity", "ObjectEntities": ["5000"]}
 {"SubjectEntity": "National Heroes Stadium in Lusaka", "Relation": "hasCapacity", "ObjectEntities": ["60000"]}
 {"SubjectEntity": "Martyr Muhammad Al-Durrah Stadium in Gaza Strip", "Relation": "hasCapacity", "ObjectEntities": ["12000"]}
-{"SubjectEntity": "Estadio Olímpico Atahualpa in Quito", "Relation": "hasCapacity", "ObjectEntities": ["36750"]}
+{"SubjectEntity": "Estadio Olímpico Atahualpa in Quito", "Relation": "hasCapacity", "ObjectEntities": ["36700"]}
 {"SubjectEntity": "Meihu Sports Centre in Yiwu", "Relation": "hasCapacity", "ObjectEntities": ["18000"]}
 {"SubjectEntity": "UCLA Drake Track and Field Stadium in California", "Relation": "hasCapacity", "ObjectEntities": ["10000"]}
 {"SubjectEntity": "Mewata Stadium in Alberta", "Relation": "hasCapacity", "ObjectEntities": ["5000"]}
@@ -157,13 +156,12 @@
 {"SubjectEntity": "Aleppo 7 April Stadium in Aleppo", "Relation": "hasCapacity", "ObjectEntities": ["35000"]}
 {"SubjectEntity": "Washington–Grizzly Stadium in Montana", "Relation": "hasCapacity", "ObjectEntities": ["25000"]}
 {"SubjectEntity": "Punjab Stadium in Lahore", "Relation": "hasCapacity", "ObjectEntities": ["25000"]}
-{"SubjectEntity": "League Park in Ohio", "Relation": "hasCapacity", "ObjectEntities": ["12000"]}
 {"SubjectEntity": "Galen Center in Los Angeles", "Relation": "hasCapacity", "ObjectEntities": ["10250"]}
 {"SubjectEntity": "Lubbers Stadium in Michigan", "Relation": "hasCapacity", "ObjectEntities": ["30000"]}
 {"SubjectEntity": "Qinhuangdao Olympic Sports Center Stadium in Qinhuangdao", "Relation": "hasCapacity", "ObjectEntities": ["50000"]}
 {"SubjectEntity": "Stade Pierre de Coubertin in Paris", "Relation": "hasCapacity", "ObjectEntities": ["20000"]}
 {"SubjectEntity": "Parque Abraham Paladino in Montevideo", "Relation": "hasCapacity", "ObjectEntities": ["25000"]}
-{"SubjectEntity": "Luciana Aymar Stadium in Rosario Department", "Relation": "hasCapacity", "ObjectEntities": ["40000"]}
+{"SubjectEntity": "Luciana Aymar Stadium in Rosario Department", "Relation": "hasCapacity", "ObjectEntities": ["42000"]}
 {"SubjectEntity": "Golden Bear Stadium in Massachusetts", "Relation": "hasCapacity", "ObjectEntities": ["30000"]}
 {"SubjectEntity": "California Memorial Stadium in California", "Relation": "hasCapacity", "ObjectEntities": ["62500"]}
 {"SubjectEntity": "Haskell Memorial Stadium in Kansas", "Relation": "hasCapacity", "ObjectEntities": ["30000"]}
@@ -197,7 +195,6 @@
 {"SubjectEntity": "Zayyarthiri Stadium in Naypyidaw", "Relation": "hasCapacity", "ObjectEntities": ["30000"]}
 {"SubjectEntity": "Bailey Memorial Stadium in South Carolina", "Relation": "hasCapacity", "ObjectEntities": ["10000"]}
 {"SubjectEntity": "Taichung Baseball Field in Taichung", "Relation": "hasCapacity", "ObjectEntities": ["10000"]}
-{"SubjectEntity": "Tiger Stadium in Texas", "Relation": "hasCapacity", "ObjectEntities": ["100321"]}
 {"SubjectEntity": "honorary doctor of Stockholm University", "Relation": "awardWonBy", "ObjectEntities": ["Nelson Mandela", "Desmond Tutu", "Wangari Maathai", "Malala Yousafzai", "Greta Thunberg", "Angela Merkel", "Kofi Annan", "Shirin Ebadi", "Muhammad Yunus", "Aung San Suu Kyi", "Jimmy Carter", "The Dalai Lama", "Mikhail Gorbachev", "Henry Kissinger", "Carl Bildt", "Jacques Chirac", "Mario Vargas Llosa", "George Soros", "Jane Goodall", "Stephen Hawking", "Peter Gabriel", "Al Gore", "Ban Ki-moon", "Barack Obama", "Bill Clinton", "Queen Silvia", "Queen Margrethe II", "Prince Charles", "Prince Albert II", "Prince Felipe", "King Carl XVI Gustaf", "King Harald V", "King Felipe VI", "King Willem-Alexander", "Queen Elizabeth II", "Pope Francis", "Pope John Paul II", "The Nobel Peace Prize Laureates", "The Nobel Prize Laureates in Literature", "The Nobel Prize Laureates in Physics", "The Nobel Prize Laureates in Chemistry", "The Nobel Prize Laureates in Physiology or Medicine", "The Nobel Prize Laureates in Economics", "The Nobel Prize Laureates in Peace"]}
 {"SubjectEntity": "Grammy Award for Best Rock Album", "Relation": "awardWonBy", "ObjectEntities": ["Led Zeppelin", "The Eagles", "Fleetwood Mac", "Pink Floyd", "The Rolling Stones", "Bruce Springsteen", "Tom Petty and the Heartbreakers", "U2", "Red Hot Chili Peppers", "Foo Fighters", "The White Stripes", "The Killers", "Arctic Monkeys", "The Black Keys", "Beck", "Alabama Shakes", "David Bowie", "Radiohead", "Cage the Elephant", "Greta Van Fleet", "Chris Stapleton", "The Strokes", "Brandi Carlile", "Tame Impala", "Paul McCartney", "The War on Drugs", "St. Vincent", "Jack White", "Olivia Rodrigo", "Wet Leg"]}
 {"SubjectEntity": "honorary doctor of the Yale University", "Relation": "awardWonBy", "ObjectEntities": ["Ronaldinho", "Alfredo Di Stéfano"]}
@@ -210,7 +207,7 @@
 {"SubjectEntity": "American Library Association Honorary Membership", "Relation": "awardWonBy", "ObjectEntities": ["Melvil Dewey", "John Cotton Dana", "Andrew Carnegie", "Lillian H. Smith", "Frederick Rudolph", "James Michener", "Daniel J. Boorstin", "Esther J. Schor", "Robert Maynard Hutchins", "John Y. Cole", "Mildred Taft", "John F. Kennedy", "Eleanor Roosevelt", "John Dewey", "Margaret Sanger"]}
 {"SubjectEntity": "Bharti Airtel", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["National Stock Exchange of India", "Bombay Stock Exchange"]}
 {"SubjectEntity": "RPS Group", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["London Stock Exchange"]}
-{"SubjectEntity": "United Wire Factories Co.", "Relation": "companyTradesAtStockExchange", "ObjectEntities": []}
+{"SubjectEntity": "United Wire Factories Co.", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["NASDAQ"]}
 {"SubjectEntity": "Onex Corporation", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["Toronto Stock Exchange"]}
 {"SubjectEntity": "ekoka", "Relation": "companyTradesAtStockExchange", "ObjectEntities": []}
 {"SubjectEntity": "Cylon Controls Ltd.", "Relation": "companyTradesAtStockExchange", "ObjectEntities": []}
@@ -247,7 +244,7 @@
 {"SubjectEntity": "Infosys", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["National Stock Exchange of India", "BSE Limited", "NYSE"]}
 {"SubjectEntity": "Calpine", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["NYSE"]}
 {"SubjectEntity": "Skycity Entertainment Group", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["NZX"]}
-{"SubjectEntity": "Medtronic plc", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["New York Stock Exchange"]}
+{"SubjectEntity": "Medtronic plc", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["New York Stock Exchange", "Irish Stock Exchange"]}
 {"SubjectEntity": "Gebrüder Späth", "Relation": "companyTradesAtStockExchange", "ObjectEntities": []}
 {"SubjectEntity": "Arduino", "Relation": "companyTradesAtStockExchange", "ObjectEntities": []}
 {"SubjectEntity": "Toei Animation", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["Tokyo Stock Exchange"]}
@@ -263,7 +260,7 @@
 {"SubjectEntity": "KONČAR Group", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["Zagreb Stock Exchange"]}
 {"SubjectEntity": "Londonderry and Enniskillen Railway", "Relation": "companyTradesAtStockExchange", "ObjectEntities": []}
 {"SubjectEntity": "Nike", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["New York Stock Exchange"]}
-{"SubjectEntity": "BDO", "Relation": "companyTradesAtStockExchange", "ObjectEntities": []}
+{"SubjectEntity": "BDO Unibank", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["Philippine Stock Exchange"]}
 {"SubjectEntity": "Comindico", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["Frankfurt Stock Exchange"]}
 {"SubjectEntity": "DRDGOLD Limited", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["JSE Limited"]}
 {"SubjectEntity": "J. C. Penney", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["New York Stock Exchange"]}
@@ -285,7 +282,7 @@
 {"SubjectEntity": "IBOS", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["NASDAQ"]}
 {"SubjectEntity": "FirstBank Holding Co", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["NASDAQ"]}
 {"SubjectEntity": "Kajima Corporation", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["Tokyo Stock Exchange"]}
-{"SubjectEntity": "Toho", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["Tokyo Stock Exchange"]}
+{"SubjectEntity": "Toho Co., Ltd.", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["Tokyo Stock Exchange"]}
 {"SubjectEntity": "Ashot - Ashkelon Industries Ltd.", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["Tel Aviv Stock Exchange"]}
 {"SubjectEntity": "Kintetsu Real Estate", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["Tokyo Stock Exchange"]}
 {"SubjectEntity": "Automatic Data Processing", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["New York Stock Exchange"]}
@@ -302,7 +299,7 @@
 {"SubjectEntity": "Enel Generación Chile", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["Bolsa de Comercio de Santiago"]}
 {"SubjectEntity": "Stadtwerke Greifswald", "Relation": "companyTradesAtStockExchange", "ObjectEntities": []}
 {"SubjectEntity": "Pštrossova 24", "Relation": "companyTradesAtStockExchange", "ObjectEntities": []}
-{"SubjectEntity": "Orbis", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["London Stock Exchange"]}
+{"SubjectEntity": "Orbis S.A. (hotel group)", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["Warsaw Stock Exchange"]}
 {"SubjectEntity": "Mercedes-Benz Group", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["Frankfurt Stock Exchange", "Stuttgart Stock Exchange"]}
 {"SubjectEntity": "Harte", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["NYSE"]}
 {"SubjectEntity": "Hilton Grand Vacations", "Relation": "companyTradesAtStockExchange", "ObjectEntities": ["NYSE"]}
@@ -388,7 +385,7 @@
 {"SubjectEntity": "Toshihide Maskawa", "Relation": "personHasCityOfDeath", "ObjectEntities": ["Kyoto"]}
 {"SubjectEntity": "Adrien Zeller", "Relation": "personHasCityOfDeath", "ObjectEntities": ["Paris"]}
 {"SubjectEntity": "Christoph Eschenbach", "Relation": "personHasCityOfDeath", "ObjectEntities": []}
-{"SubjectEntity": "Erich Bethe", "Relation": "personHasCityOfDeath", "ObjectEntities": ["New York"]}
+{"SubjectEntity": "Erich Bethe (philanthropist)", "Relation": "personHasCityOfDeath", "ObjectEntities": ["New York"]}
 {"SubjectEntity": "Hubert Burda", "Relation": "personHasCityOfDeath", "ObjectEntities": ["Hamburg"]}
 {"SubjectEntity": "Evi Nemeth", "Relation": "personHasCityOfDeath", "ObjectEntities": ["Budapest"]}
 {"SubjectEntity": "Augusto Fantozzi", "Relation": "personHasCityOfDeath", "ObjectEntities": ["Milan"]}
@@ -399,7 +396,7 @@
 {"SubjectEntity": "Yvonne Blake", "Relation": "personHasCityOfDeath", "ObjectEntities": ["London"]}
 {"SubjectEntity": "Ursula Krinzinger", "Relation": "personHasCityOfDeath", "ObjectEntities": ["Vienna"]}
 {"SubjectEntity": "Asaf Duraković", "Relation": "personHasCityOfDeath", "ObjectEntities": ["Sarajevo"]}
-{"SubjectEntity": "Bernard Shaw", "Relation": "personHasCityOfDeath", "ObjectEntities": ["Ayot St Lawrence"]}
+{"SubjectEntity": "Bernard Shaw (journalist)", "Relation": "personHasCityOfDeath", "ObjectEntities": ["London"]}
 {"SubjectEntity": "Vito Acconci", "Relation": "personHasCityOfDeath", "ObjectEntities": ["New York"]}
 {"SubjectEntity": "Alexandru Repan", "Relation": "personHasCityOfDeath", "ObjectEntities": ["Bucharest"]}
 {"SubjectEntity": "László Vitézy", "Relation": "personHasCityOfDeath", "ObjectEntities": ["Budapest"]}
@@ -410,8 +407,8 @@
 {"SubjectEntity": "Jon Elster", "Relation": "personHasCityOfDeath", "ObjectEntities": ["Oslo"]}
 {"SubjectEntity": "John Mahoney", "Relation": "personHasCityOfDeath", "ObjectEntities": ["Chicago"]}
 {"SubjectEntity": "Cecily Corti", "Relation": "personHasCityOfDeath", "ObjectEntities": ["London"]}
-{"SubjectEntity": "Sultan Khan", "Relation": "personHasCityOfDeath", "ObjectEntities": ["London"]}
-{"SubjectEntity": "Peter Gregg", "Relation": "personHasCityOfDeath", "ObjectEntities": ["Daytona Beach"]}
+{"SubjectEntity": "Sultan Khan (musician)", "Relation": "personHasCityOfDeath", "ObjectEntities": ["London"]}
+{"SubjectEntity": "Peter Gregg (racing driver)", "Relation": "personHasCityOfDeath", "ObjectEntities": ["Daytona Beach"]}
 {"SubjectEntity": "Hennadii Dolzhenko", "Relation": "personHasCityOfDeath", "ObjectEntities": ["Kyiv"]}
 {"SubjectEntity": "Adalberto Giazotto", "Relation": "personHasCityOfDeath", "ObjectEntities": ["Milan"]}
 {"SubjectEntity": "Oleh Panasovskyi", "Relation": "personHasCityOfDeath", "ObjectEntities": ["Kyiv"]}
@@ -426,9 +423,9 @@
 {"SubjectEntity": "Maria Mazziotti Gillan", "Relation": "personHasCityOfDeath", "ObjectEntities": ["Philadelphia"]}
 {"SubjectEntity": "J. M. Coetzee", "Relation": "personHasCityOfDeath", "ObjectEntities": ["Cape Town"]}
 {"SubjectEntity": "Chuck Norris", "Relation": "personHasCityOfDeath", "ObjectEntities": []}
-{"SubjectEntity": "Terry Harper", "Relation": "personHasCityOfDeath", "ObjectEntities": ["London"]}
+{"SubjectEntity": "Terry Harper (ice hockey)", "Relation": "personHasCityOfDeath", "ObjectEntities": ["Toronto"]}
 {"SubjectEntity": "Pilar Mercedes Miró Romero", "Relation": "personHasCityOfDeath", "ObjectEntities": ["Barcelona"]}
-{"SubjectEntity": "Thomas Köhler", "Relation": "personHasCityOfDeath", "ObjectEntities": ["Berlin"]}
+{"SubjectEntity": "Thomas Köhler (luger)", "Relation": "personHasCityOfDeath", "ObjectEntities": []}
 {"SubjectEntity": "Viktor Ivannikov", "Relation": "personHasCityOfDeath", "ObjectEntities": ["Moscow"]}
 {"SubjectEntity": "Canali Akbarov", "Relation": "personHasCityOfDeath", "ObjectEntities": ["Moscow"]}
 {"SubjectEntity": "Norbert Tadeusz", "Relation": "personHasCityOfDeath", "ObjectEntities": ["Warsaw"]}
@@ -448,10 +445,10 @@
 {"SubjectEntity": "Per Egil Hegge", "Relation": "personHasCityOfDeath", "ObjectEntities": ["Oslo"]}
 {"SubjectEntity": "Notker Wolf", "Relation": "personHasCityOfDeath", "ObjectEntities": []}
 {"SubjectEntity": "Bob Hewitt", "Relation": "personHasCityOfDeath", "ObjectEntities": ["Johannesburg"]}
-{"SubjectEntity": "James Caan", "Relation": "personHasCityOfDeath", "ObjectEntities": ["Los Angeles"]}
+{"SubjectEntity": "James Caan (actor)", "Relation": "personHasCityOfDeath", "ObjectEntities": ["Los Angeles"]}
 {"SubjectEntity": "Sherko Bekas", "Relation": "personHasCityOfDeath", "ObjectEntities": ["Erbil"]}
 {"SubjectEntity": "Jack Nicklaus", "Relation": "personHasCityOfDeath", "ObjectEntities": ["Naples"]}
-{"SubjectEntity": "Peter Diamond", "Relation": "personHasCityOfDeath", "ObjectEntities": ["Cambridge"]}
+{"SubjectEntity": "Peter Diamond (economist)", "Relation": "personHasCityOfDeath", "ObjectEntities": ["Cambridge"]}
 {"SubjectEntity": "Max Mosley", "Relation": "personHasCityOfDeath", "ObjectEntities": ["London"]}
 {"SubjectEntity": "Ani Bakalova", "Relation": "personHasCityOfDeath", "ObjectEntities": ["Sofia"]}
 {"SubjectEntity": "Gogi Kavtaradze", "Relation": "personHasCityOfDeath", "ObjectEntities": ["Tbilisi"]}
@@ -459,7 +456,7 @@
 {"SubjectEntity": "Al Jarreau", "Relation": "personHasCityOfDeath", "ObjectEntities": ["Los Angeles"]}
 {"SubjectEntity": "Aleksandr Anipkin", "Relation": "personHasCityOfDeath", "ObjectEntities": ["Moscow"]}
 {"SubjectEntity": "Béla Éless", "Relation": "personHasCityOfDeath", "ObjectEntities": ["Budapest"]}
-{"SubjectEntity": "Vitaly Efimov", "Relation": "personHasCityOfDeath", "ObjectEntities": ["Moscow"]}
+{"SubjectEntity": "Vitaly Efimov (politician)", "Relation": "personHasCityOfDeath", "ObjectEntities": ["Moscow"]}
 {"SubjectEntity": "Alina Pokrovskaya", "Relation": "personHasCityOfDeath", "ObjectEntities": ["Moscow"]}
 {"SubjectEntity": "Natalya Gramolina", "Relation": "personHasCityOfDeath", "ObjectEntities": ["Moscow"]}
 {"SubjectEntity": "Klaus Zehelein", "Relation": "personHasCityOfDeath", "ObjectEntities": ["Berlin"]}
@@ -474,5 +471,5 @@
 {"SubjectEntity": "Mojca Senčar", "Relation": "personHasCityOfDeath", "ObjectEntities": ["Ljubljana"]}
 {"SubjectEntity": "H. R. Giger", "Relation": "personHasCityOfDeath", "ObjectEntities": ["Zürich"]}
 {"SubjectEntity": "Vaino Vahing", "Relation": "personHasCityOfDeath", "ObjectEntities": ["Tallinn"]}
-{"SubjectEntity": "Vladimir Vasiliev", "Relation": "personHasCityOfDeath", "ObjectEntities": ["Moscow"]}
+{"SubjectEntity": "Vladimir Vasiliev (dancer)", "Relation": "personHasCityOfDeath", "ObjectEntities": ["Moscow"]}
 {"SubjectEntity": "Tabaré Vázquez", "Relation": "personHasCityOfDeath", "ObjectEntities": ["Montevideo"]}
