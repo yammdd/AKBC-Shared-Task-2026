@@ -45,6 +45,7 @@ Instructions:
 - Island nations surrounded entirely by sea have NO land borders -> answer NONE.
 - Use common English country names.
 - Do NOT include {subject} itself.
+- CRITICAL: You MUST output the exact word "BORDERS:" immediately before listing the countries.
 
 Example: Sierra Leone -> Guinea, Liberia
 
@@ -154,6 +155,7 @@ STEP 3 - RECALL DEATH CITY: If confirmed deceased, recall the specific official 
    - Recall the exact official city or town name where the individual passed away.
    - State "Passed away in CityName".
 STEP 4 - CITY EXTRACT: Extract the specific CITY or TOWN name (e.g. "Haarlemmermeer", "Strasbourg", "Vienna", "Budapest", "Tokyo", "Cromer").
+   - Please ensure you only output the municipality name, without appending the state or country (e.g., use "Los Angeles", not "Los Angeles, California").
 STEP 5 - OUTPUT:
    - If {{subject}} is ALIVE TODAY -> output FINAL_ANSWER: []
    - If {{subject}} is confirmed deceased AND death city/town is known -> output FINAL_ANSWER: ["CityName"]
@@ -199,6 +201,7 @@ Example of PRIVATE/NON-TRADED entities:
 
 STEP 3 - RECALL STOCK EXCHANGES: If confirmed public, recall all active primary and secondary listings using full official names.
    Use these standard full names: New York Stock Exchange, Nasdaq, London Stock Exchange, Hong Kong Stock Exchange, Toronto Stock Exchange, Frankfurt Stock Exchange, Bombay Stock Exchange, National Stock Exchange of India, Euronext Amsterdam, SIX Swiss Exchange, B3, Korea Exchange, Johannesburg Stock Exchange, Saudi Exchange, Warsaw Stock Exchange, Borsa Italiana, Santiago Stock Exchange, Indonesia Stock Exchange, Prague Stock Exchange, Tel Aviv Stock Exchange, Kuala Lumpur Stock Exchange, OTC Markets Group, Zagreb Stock Exchange.
+   - Be exhaustive and carefully check for international or secondary listings (like OTC Markets Group or Frankfurt) if the company trades globally.
 STEP 4 - OUTPUT full official exchange names. Do NOT use abbreviations (not NYSE, not LSE).
 
 Example 1 (Public):
