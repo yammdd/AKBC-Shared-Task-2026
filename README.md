@@ -1,4 +1,4 @@
-# REAP: Relation-Aware Elicitation and Parsing for Closed-Book Knowledge Base Construction
+# REAP: Relation-Aware Elicitation and Parsing for Closed-Book Knowledge Base Construction from LLMs
 
 Official repository for our submission to the **[AKBC / LM-KBC Shared Task 2026](https://lm-kbc.github.io/challenge2026/)** (co-located with EMNLP 2026).
 
