@@ -173,3 +173,36 @@ Outputs are saved in JSONL format with standard fields:
 | `hasArea` | Total surface area (land + inland water) in $\text{km}^2$ (Wikidata P2046) |
 
 ---
+
+## 8. License
+
+This project is licensed under the **Apache License 2.0** - see the [LICENSE](LICENSE) file for details.
+
+---
+
+## 9. Citation
+
+If you use this code, please cite our paper:
+
+```bibtex
+@inproceedings{reap2026,
+  title     = {{REAP}: Relation-Aware Elicitation and Parsing for Closed-Book Knowledge Base Construction from {LLM}s},
+  author    = {Bui, Thanh-Dan and Do, Thanh-Trung and Nguyen, Tuan-Phong},
+  booktitle = {Proceedings of the 10th Workshop on Automated Knowledge Base Construction (AKBC) at EMNLP 2026},
+  year      = {2026},
+  publisher = {Association for Computational Linguistics}
+}
+```
+
+Please also cite the AKBC 2026 shared task:
+
+```bibtex
+@inproceedings{kalo-etal-2026-akbc-shared-task,
+  author    = {Kalo, Jan-Christoph and Nguyen, Tuan-Phong and Razniewski, Simon and Zhang, Bohui},
+  title     = {{AKBC Shared Task 2026}: Predicting Complete Knowledge Base Entries from Language Models},
+  booktitle = {Proceedings of the 10th Workshop on Automated Knowledge Base Construction (AKBC) at EMNLP 2026},
+  year      = {2026},
+  publisher = {Association for Computational Linguistics},
+  url       = {https://lm-kbc.github.io/challenge2026/}
+}
+```

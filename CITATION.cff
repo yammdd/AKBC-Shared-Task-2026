@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below, and consider also citing the AKBC 2026 shared task paper referenced in the Citation section of the README."
+title: "REAP: Relation-Aware Elicitation and Parsing for Closed-Book Knowledge Base Construction from LLMs"
+type: software
+authors:
+  - family-names: "Bui"
+    given-names: "Thanh-Dan"
+    affiliation: "VNU University of Engineering and Technology, Hanoi, Vietnam"
+    email: "23020342@vnu.edu.vn"
+  - family-names: "Do"
+    given-names: "Thanh-Trung"
+    affiliation: "VNU University of Engineering and Technology, Hanoi, Vietnam"
+    email: "24022472@vnu.edu.vn"
+  - family-names: "Nguyen"
+    given-names: "Tuan-Phong"
+    affiliation: "VNU University of Engineering and Technology, Hanoi, Vietnam"
+    email: "tuanphong@vnu.edu.vn"
+license: Apache-2.0
+version: 1.0.0
+date-released: "2026-08-10"
+url: "https://github.com/yammdd/AKBC-Shared-Task-2026"
+preferred-citation:
+  type: conference-paper
+  title: "REAP: Relation-Aware Elicitation and Parsing for Closed-Book Knowledge Base Construction from LLMs"
+  authors:
+    - family-names: "Bui"
+      given-names: "Thanh-Dan"
+    - family-names: "Do"
+      given-names: "Thanh-Trung"
+    - family-names: "Nguyen"
+      given-names: "Tuan-Phong"
+  collection-title: "Proceedings of the 10th Workshop on Automated Knowledge Base Construction (AKBC) at EMNLP 2026"
+  publisher:
+    name: "Association for Computational Linguistics"
+  year: 2026
